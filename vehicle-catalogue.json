@@ -9470,16 +9470,18 @@
   {
     "slug": "mahindra-be-6-sporteq",
     "brand": "Mahindra",
-    "name": "BE 6 Sporteq",
+    "name": "BE 6 SPORTEQ",
     "type": "car",
-    "body": "Car",
-    "range": "Confirm with seller",
+    "body": "SUV",
+    "range": "573–708 km (MIDC P1+P2)",
     "battery": "59–79 kWh",
-    "price": "₹15.45 lakh – ₹27.70 lakh",
-    "officialUrl": "https://www.carwale.com/mahindra-cars/be-6-sporteq/",
-    "sourceLabel": "CarWale",
+    "price": "₹19.45 lakh – ₹26.95 lakh",
+    "officialUrl": "https://www.mahindraelectricsuv.com/esuvs/mbe6",
+    "sourceLabel": "Mahindra",
     "sources": [
-      "https://www.carwale.com/mahindra-cars/be-6-sporteq/"
+      "https://auto.mahindra.com/press-release/mahindra-introduces-the-be-6-sporteq.html",
+      "https://www.mahindraelectricsuv.com/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/dw29074cb2/MBE6/BE6_SPORTEQ_BROCHURE.pdf#page=7",
+      "https://www.mahindraelectricsuv.com/faq.html"
     ],
     "benefits": [
       "Seating Capacity: 5.",
@@ -9487,130 +9489,70 @@
       "Drivetrain: RWD."
     ],
     "facts": [
-      "Specification examples refer to One 59.0 kWh No Charger. Other variants can have different equipment and performance.",
-      "The source lists 20 variants. Review the variant table and confirm the exact model year before booking."
+      "Mahindra’s brochure lists 573 km, 652 km and 708 km MIDC P1+P2 for the 59, 70 and 79 kWh packs respectively. Confirm the current figure for your chosen variant.",
+      "The prices shown include the battery. Mahindra also offers separate battery financing (BaaS / dual loan), not included in these prices. Ask for an itemised quote for a wall charger and installation."
     ],
-    "availabilityNote": "Listed as available in CarWale’s India catalogue, checked 14 October 2026. Confirm local stock, variant and delivery dates.",
+    "availabilityNote": "Listed by Mahindra in India. Confirm your chosen configuration, local stock and delivery timing before booking.",
     "variants": [
       {
-        "name": "One 59.0 kWh No Charger",
+        "name": "One · 59 kWh · No wall charger",
         "battery": "59 kWh",
-        "range": "Confirm with seller",
-        "price": 1545000
-      },
-      {
-        "name": "Two 59.0 kWh No Charger",
-        "battery": "59 kWh",
-        "range": "Confirm with seller",
-        "price": 1695000
-      },
-      {
-        "name": "Three 59.0 kWh No Charger",
-        "battery": "59 kWh",
-        "range": "Confirm with seller",
-        "price": 1795000
-      },
-      {
-        "name": "Three 70.0 kWh No Charger",
-        "battery": "70 kWh",
-        "range": "Confirm with seller",
-        "price": 1845000
-      },
-      {
-        "name": "Three Plus 70.0 kWh No Charger",
-        "battery": "70 kWh",
-        "range": "Confirm with seller",
+        "range": "573 km (MIDC P1+P2)",
         "price": 1945000
       },
       {
-        "name": "FE 79.0 kWh No Charger",
-        "battery": "79 kWh",
-        "range": "Confirm with seller",
-        "price": 1945000
-      },
-      {
-        "name": "Three Plus 79.0 kWh No Charger",
-        "battery": "79 kWh",
-        "range": "Confirm with seller",
-        "price": 1995000
-      },
-      {
-        "name": "One 59.0 kWh 11.2kW Charger",
+        "name": "Two · 59 kWh · No wall charger",
         "battery": "59 kWh",
-        "range": "Confirm with seller",
-        "price": 2020000
+        "range": "573 km (MIDC P1+P2)",
+        "price": 2095000
       },
       {
-        "name": "Two 59.0 kWh 11.2kW Charger",
+        "name": "Three · 59 kWh · No wall charger",
         "battery": "59 kWh",
-        "range": "Confirm with seller",
-        "price": 2170000
-      },
-      {
-        "name": "FE Four 79.0 kWh No Charger",
-        "battery": "79 kWh",
-        "range": "Confirm with seller",
+        "range": "573 km (MIDC P1+P2)",
         "price": 2195000
       },
       {
-        "name": "Four 79.0 kWh No Charger",
-        "battery": "79 kWh",
-        "range": "Confirm with seller",
-        "price": 2195000
-      },
-      {
-        "name": "Launch Edition 79.0 kWh No Charger",
-        "battery": "79 kWh",
-        "range": "Confirm with seller",
-        "price": 2195000
-      },
-      {
-        "name": "Three 59.0 kWh 11.2kW Charger",
-        "battery": "59 kWh",
-        "range": "Confirm with seller",
-        "price": 2270000
-      },
-      {
-        "name": "Three 70.0 kWh 11.2kW Charger",
+        "name": "Three · 70 kWh · No wall charger",
         "battery": "70 kWh",
-        "range": "Confirm with seller",
-        "price": 2370000
+        "range": "652 km (MIDC P1+P2)",
+        "price": 2295000
       },
       {
-        "name": "Three Plus 70.0 kWh 11.2kW Charger",
+        "name": "Three Plus · 70 kWh · No wall charger",
         "battery": "70 kWh",
-        "range": "Confirm with seller",
-        "price": 2470000
+        "range": "652 km (MIDC P1+P2)",
+        "price": 2395000
       },
       {
-        "name": "FE 79.0 kWh 11.2kW Charger",
+        "name": "FE · 79 kWh · No wall charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller",
-        "price": 2520000
+        "range": "708 km (MIDC P1+P2)",
+        "price": 2445000
       },
       {
-        "name": "Three Plus 79.0 kWh 11.2kW Charger",
+        "name": "Three Plus · 79 kWh · No wall charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller",
-        "price": 2570000
+        "range": "708 km (MIDC P1+P2)",
+        "price": 2495000
       },
       {
-        "name": "FE Four 79.0 kWh 11.2kW Charger",
+        "name": "FE Four · 79 kWh · No wall charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller",
-        "price": 2770000
+        "range": "708 km (MIDC P1+P2)",
+        "price": 2695000
       },
       {
-        "name": "Launch Edition 79.0 kWh 11.2kW Charger",
+        "name": "Four · 79 kWh · No wall charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller",
-        "price": 2770000
+        "range": "708 km (MIDC P1+P2)",
+        "price": 2695000
       },
       {
-        "name": "Four 79.0 kWh 11.2kW Charger",
+        "name": "Launch Edition · 79 kWh · No wall charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller",
-        "price": 2770000
+        "range": "708 km (MIDC P1+P2)",
+        "price": 2695000
       }
     ],
     "images": [
@@ -9639,24 +9581,27 @@
         "sourceUrl": "https://www.carwale.com/mahindra-cars/be-6-sporteq/"
       }
     ],
-    "priceMin": 1545000,
-    "priceMax": 2770000,
-    "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote.",
-    "priceChecked": "14 October 2026"
+    "priceMin": 1945000,
+    "priceMax": 2695000,
+    "priceNote": "Mahindra ex-showroom prices with the battery included, excluding the wall charger and installation. Confirm your local quote.",
+    "priceChecked": "2 December 2026",
+    "verifiedOn": "2026-12-02"
   },
   {
     "slug": "mahindra-xev-9e",
     "brand": "Mahindra",
     "name": "XEV 9e",
     "type": "car",
-    "body": "Car",
-    "range": "542–656 km (listed; varies by variant)",
+    "body": "SUV",
+    "range": "542–656 km (MIDC P1+P2, Mahindra range terms)",
     "battery": "59–79 kWh",
-    "price": "₹17.85 lakh – ₹31.25 lakh",
-    "officialUrl": "https://www.carwale.com/mahindra-cars/xev-9e/",
-    "sourceLabel": "CarWale",
+    "price": "₹21.90 lakh – ₹30.50 lakh",
+    "officialUrl": "https://www.mahindraelectricsuv.com/esuvs/mxv9",
+    "sourceLabel": "Mahindra",
     "sources": [
-      "https://www.carwale.com/mahindra-cars/xev-9e/"
+      "https://www.mahindraelectricsuv.com/tnc.html",
+      "https://www.mahindraelectricsuv.com/press-releases/PR-Mahindra-elevates-luxury-with-the-exclusive-XEV-9e-Cineluxe-Edition.html",
+      "https://www.mahindraelectricsuv.com/faq.html"
     ],
     "benefits": [
       "Seating Capacity: 5.",
@@ -9664,112 +9609,46 @@
       "Drivetrain: RWD."
     ],
     "facts": [
-      "Specification examples refer to Pack One 59.0 kWh No Charger. Other variants can have different equipment and performance.",
-      "The source lists 17 variants. Review the variant table and confirm the exact model year before booking."
+      "Mahindra’s range terms list 542 km MIDC P1+P2 for the 59 kWh pack and 656 km for the 79 kWh pack. Its FAQ lists 522 km for 59 kWh, so confirm the certified range for the exact variant you are quoted.",
+      "The prices shown include the battery. Separate battery financing is not included in this comparison. Ask for an itemised quote if adding a wall charger or installation."
     ],
-    "availabilityNote": "Listed as available in CarWale’s India catalogue, checked 14 October 2026. Confirm local stock, variant and delivery dates.",
+    "availabilityNote": "Listed by Mahindra in India. Confirm your chosen configuration, local stock and delivery timing before booking.",
     "variants": [
       {
-        "name": "Pack One 59.0 kWh No Charger",
+        "name": "Pack One · 59 kWh · No wall charger",
         "battery": "59 kWh",
-        "range": "Confirm with seller",
-        "price": 1784846
+        "range": "542 km (MIDC P1+P2)",
+        "price": 2190000
       },
       {
-        "name": "Pack Two 79.0 kWh No Charger",
-        "battery": "79 kWh",
-        "range": "Confirm with seller",
-        "price": 2144393
-      },
-      {
-        "name": "Pack One 59.0 kWh 7.2kW Charger",
+        "name": "Pack Two · 59 kWh · No wall charger",
         "battery": "59 kWh",
-        "range": "Confirm with seller",
-        "price": 2240000
-      },
-      {
-        "name": "Pack One 59.0 kWh 11.2kW Charger",
-        "battery": "59 kWh",
-        "range": "Confirm with seller",
-        "price": 2265001
-      },
-      {
-        "name": "Cineluxe Edition  79.0 kWh No Charger",
-        "battery": "79 kWh",
-        "range": "656 km",
-        "price": 2430890
-      },
-      {
-        "name": "Pack Two 59.0 kWh No Charger",
-        "battery": "59 kWh",
-        "range": "Confirm with seller",
+        "range": "542 km (MIDC P1+P2)",
         "price": 2490000
       },
       {
-        "name": "Pack Two 59.0 kWh 7.2kW Charger",
-        "battery": "59 kWh",
-        "range": "Confirm with seller",
-        "price": 2540000
-      },
-      {
-        "name": "Pack Three 79.0 kWh No Charger",
+        "name": "Pack Two · 79 kWh · No wall charger",
         "battery": "79 kWh",
-        "range": "656 km",
-        "price": 2543558
+        "range": "656 km (MIDC P1+P2)",
+        "price": 2650000
       },
       {
-        "name": "Pack Two 59.0 kWh 11.2kW Charger",
+        "name": "Pack Three Select · 59 kWh · No wall charger",
         "battery": "59 kWh",
-        "range": "Confirm with seller",
-        "price": 2565000
-      },
-      {
-        "name": "Pack Two 79.0 kWh 7.2kW Charger",
-        "battery": "79 kWh",
-        "range": "Confirm with seller",
-        "price": 2700000
-      },
-      {
-        "name": "Pack Two 79.0 kWh 11.2kW Charger",
-        "battery": "79 kWh",
-        "range": "Confirm with seller",
-        "price": 2725000
-      },
-      {
-        "name": "Pack Three 59.0 kWh No Charger",
-        "battery": "59 kWh",
-        "range": "542 km",
+        "range": "542 km (MIDC P1+P2)",
         "price": 2790000
       },
       {
-        "name": "Pack Three Select 59.0 kWh 7.2kW Charger",
-        "battery": "59 kWh",
-        "range": "542 km",
-        "price": 2840000
+        "name": "Cineluxe Edition · 79 kWh · No wall charger",
+        "battery": "79 kWh",
+        "range": "656 km (MIDC P1+P2)",
+        "price": 2935000
       },
       {
-        "name": "Pack Three Select 59.0 kWh 11.2kW Charger",
+        "name": "Pack Three · 79 kWh · No wall charger",
         "battery": "79 kWh",
-        "range": "656 km",
-        "price": 2865000
-      },
-      {
-        "name": "Cineluxe Edition  79.0 kWh 11.2kW Charger",
-        "battery": "79 kWh",
-        "range": "656 km",
-        "price": 3010000
-      },
-      {
-        "name": "Pack Three 79.0 kWh 7.2kW Charger",
-        "battery": "79 kWh",
-        "range": "656 km",
-        "price": 3100000
-      },
-      {
-        "name": "Pack Three 79.0 kWh 11.2kW Charger",
-        "battery": "79 kWh",
-        "range": "656 km",
-        "price": 3125000
+        "range": "656 km (MIDC P1+P2)",
+        "price": 3050000
       }
     ],
     "images": [
@@ -9798,10 +9677,11 @@
         "sourceUrl": "https://www.carwale.com/mahindra-cars/xev-9e/"
       }
     ],
-    "priceMin": 1784846,
-    "priceMax": 3125000,
-    "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote.",
-    "priceChecked": "14 October 2026"
+    "priceMin": 2190000,
+    "priceMax": 3050000,
+    "priceNote": "Mahindra ex-showroom prices with the battery included, excluding the wall charger and installation. Confirm your local quote.",
+    "priceChecked": "2 December 2026",
+    "verifiedOn": "2026-12-02"
   },
   {
     "slug": "mahindra-xev-9s",
@@ -9811,13 +9691,11 @@
     "body": "SUV",
     "range": "521–679 km (MIDC P1+P2)",
     "battery": "59–79 kWh",
-    "price": "₹16.63 lakh – ₹30.90 lakh",
-    "officialUrl": "https://www.carwale.com/mahindra-cars/xev-9s/",
-    "sourceLabel": "CarWale (prices); Mahindra and Bharat NCAP (specifications and safety)",
+    "price": "₹21.40 lakh – ₹30.90 lakh",
+    "officialUrl": "https://www.mahindraelectricsuv.com/faq.html",
+    "sourceLabel": "Mahindra and Bharat NCAP",
     "sources": [
-      "https://www.carwale.com/mahindra-cars/xev-9s/",
-      "https://www.bncap.in/vehicle/mahindra-xev-9s/",
-      "https://www.mahindraelectricsuv.com/faq.html"
+      "https://www.bncap.in/vehicle/mahindra-xev-9s/"
     ],
     "benefits": [
       "Seating Capacity: 6 / 7.",
@@ -9826,127 +9704,67 @@
     ],
     "facts": [
       "Bharat NCAP’s November 2026 assessment awarded five stars for adult and child protection: 31.15/32 adult and 45.00/49 child. The tested versions were Pack 2 Above six-seat and Pack 3 Above seven-seat, both 79 kWh. Check the fact-sheet annexure for variant applicability.",
-      "Specification examples refer to Pack One Above 59.0 kWh 7 STR No Charger. Other variants can have different equipment and performance.",
-      "The source lists 20 variants. Review the variant table and confirm the exact model year before booking."
+      "This site compares the configurations for which Mahindra publishes current prices with the 11.2 kW wall charger. Mahindra also offers a no-wall-charger option; confirm its exact price with a dealer.",
+      "Separate battery financing (BaaS / dual loan) is not included in the displayed prices."
     ],
-    "availabilityNote": "Listed as available in CarWale’s India catalogue, checked 14 October 2026. Confirm local stock, variant and delivery dates.",
+    "availabilityNote": "Listed by Mahindra in India. Confirm your chosen configuration, local stock and delivery timing before booking.",
     "variants": [
       {
-        "name": "Pack One Above 59.0 kWh 7 STR No Charger",
-        "battery": "59 kWh",
-        "range": "521 km (MIDC P1+P2)",
-        "price": 1663165
-      },
-      {
-        "name": "Pack One Above 79.0 kWh 7 STR No Charger",
-        "battery": "79 kWh",
-        "range": "679 km (MIDC P1+P2)",
-        "price": 1762706
-      },
-      {
-        "name": "Pack Two Above 70.0 kWh 7 STR No Charger",
-        "battery": "70 kWh",
-        "range": "600 km (MIDC P1+P2)",
-        "price": 2052936
-      },
-      {
-        "name": "Pack Two Above 79.0 kWh 7 STR No Charger",
-        "battery": "79 kWh",
-        "range": "679 km (MIDC P1+P2)",
-        "price": 2092706
-      },
-      {
-        "name": "Pack One Above 59.0 kWh 7 STR 11.2kW Charger",
+        "name": "Pack One Above · 7 seats · 59 kWh · 11.2 kW wall charger",
         "battery": "59 kWh",
         "range": "521 km (MIDC P1+P2)",
         "price": 2140000
       },
       {
-        "name": "Pack Three 79.0 kWh 7 STR No Charger",
-        "battery": "79 kWh",
-        "range": "679 km (MIDC P1+P2)",
-        "price": 2282706
-      },
-      {
-        "name": "Pack One Above 79.0 kWh 7 STR 11.2kW Charger",
+        "name": "Pack One Above · 7 seats · 79 kWh · 11.2 kW wall charger",
         "battery": "79 kWh",
         "range": "679 km (MIDC P1+P2)",
         "price": 2340000
       },
       {
-        "name": "Pack Three Above 79.0 kWh 7 STR No Charger",
-        "battery": "79 kWh",
-        "range": "679 km (MIDC P1+P2)",
-        "price": 2492706
-      },
-      {
-        "name": "Pack Two Above 70.0 kWh 6 STR No Charger",
-        "battery": "70 kWh",
-        "range": "600 km (MIDC P1+P2)",
-        "price": 2525000
-      },
-      {
-        "name": "Pack Two Above 70.0 kWh 7 STR 11.2kW Charger",
+        "name": "Pack Two Above · 7 seats · 70 kWh · 11.2 kW wall charger",
         "battery": "70 kWh",
         "range": "600 km (MIDC P1+P2)",
         "price": 2580000
       },
       {
-        "name": "Pack Two Above 70.0 kWh 6 STR 11.2kW Charger",
+        "name": "Pack Two Above · 6 seats · 70 kWh · 11.2 kW wall charger",
         "battery": "70 kWh",
         "range": "600 km (MIDC P1+P2)",
         "price": 2600000
       },
       {
-        "name": "Pack Two Above 79.0 kWh 6 STR No Charger",
-        "battery": "79 kWh",
-        "range": "679 km (MIDC P1+P2)",
-        "price": 2615000
-      },
-      {
-        "name": "Pack Two Above 79.0 kWh 7 STR 11.2kW Charger",
+        "name": "Pack Two Above · 7 seats · 79 kWh · 11.2 kW wall charger",
         "battery": "79 kWh",
         "range": "679 km (MIDC P1+P2)",
         "price": 2670000
       },
       {
-        "name": "Pack Two Above 79.0 kWh 6 STR 11.2kW Charger",
+        "name": "Pack Two Above · 6 seats · 79 kWh · 11.2 kW wall charger",
         "battery": "79 kWh",
         "range": "679 km (MIDC P1+P2)",
         "price": 2690000
       },
       {
-        "name": "Pack Three 79.0 kWh 6 STR No Charger",
-        "battery": "79 kWh",
-        "range": "679 km (MIDC P1+P2)",
-        "price": 2805000
-      },
-      {
-        "name": "Pack Three 79.0 kWh 7 STR 11.2kW Charger",
-        "battery": "79 kWh",
-        "range": "679 km (MIDC P1+P2)",
-        "price": 2860000
-      },
-      {
-        "name": "Pack Three 79.0 kWh 6 STR 11.2kW Charger",
+        "name": "Pack Three · 7 seats · 79 kWh · 11.2 kW wall charger",
         "battery": "79 kWh",
         "range": "679 km (MIDC P1+P2)",
         "price": 2880000
       },
       {
-        "name": "Pack Three Above 79.0 kWh 6 STR No Charger",
+        "name": "Pack Three · 6 seats · 79 kWh · 11.2 kW wall charger",
         "battery": "79 kWh",
         "range": "679 km (MIDC P1+P2)",
-        "price": 3015000
+        "price": 2880000
       },
       {
-        "name": "Pack Three Above 79.0 kWh 7 STR 11.2kW Charger",
+        "name": "Pack Three Above · 7 seats · 79 kWh · 11.2 kW wall charger",
         "battery": "79 kWh",
         "range": "679 km (MIDC P1+P2)",
         "price": 3070000
       },
       {
-        "name": "Pack Three Above 79.0 kWh 6 STR 11.2kW Charger",
+        "name": "Pack Three Above · 6 seats · 79 kWh · 11.2 kW wall charger",
         "battery": "79 kWh",
         "range": "679 km (MIDC P1+P2)",
         "price": 3090000
@@ -9978,10 +9796,10 @@
         "sourceUrl": "https://www.carwale.com/mahindra-cars/xev-9s/"
       }
     ],
-    "priceMin": 1663165,
+    "priceMin": 2140000,
     "priceMax": 3090000,
-    "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote.",
-    "priceChecked": "14 October 2026",
+    "priceNote": "Mahindra ex-showroom prices with the battery and 11.2 kW wall charger included. Ask the dealer for a no-wall-charger quote.",
+    "priceChecked": "2 December 2026",
     "verifiedOn": "2026-12-02"
   },
   {
