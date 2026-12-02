@@ -11,7 +11,9 @@ def meta(a):return '<div class="news-meta"><span>'+e(' · '.join(a['categories']
 for f in dist.rglob('*.html'):
  if f.parent.name in ('news','government-schemes'):continue
  s=f.read_text()
- s=s.replace('<a href="/about/"', '<a href="/news/" target="_self">News</a><a href="/about/"') if 'href="/news/"' not in re.search(r'<header>.*?</header>',s).group() else s
+ nav=re.search(r'<header>.*?</header>',s,re.S)
+ if not nav:continue
+ s=s.replace('<a href="/about/"', '<a href="/news/" target="_self">News</a><a href="/about/"') if 'href="/news/"' not in nav.group() else s
  f.write_text(s)
 home=dist/'index.html';s=home.read_text()
 featured=[a for a in stories if a['featured']][:3]
@@ -32,5 +34,5 @@ body+='</div><div class="news-search-row"><label class="search"><span aria-hidde
 for a in stories:
  body+='<article id="'+a['id']+'" class="news-story" data-categories="'+e('|'.join(a['categories']),quote=True)+'" data-date="'+a['date']+'">'+meta(a)+'<h2>'+e(a['title'])+'</h2><p class="story-deck">'+e(a['summary'])+'</p><p>'+e(a['detail'])+'</p><div class="news-bottom"><span>'+e(a['source'])+'</span><a href="'+e(a['url'],quote=True)+'" target="_self" rel="noopener">Read original reporting ↗</a></div></article>'
 body+='</div><div id="news-empty" class="news-empty" hidden><h2>No stories found</h2><p>Try another search or topic.</p><button class="button" id="news-reset" type="button">Show all news</button></div><p class="micro news-disclosure">Publication dates belong to the original reporting. Summaries are not full reproductions of the source articles. This is a curated edition; automatic daily updates are not yet enabled.</p></section>'
-(dist/'news/index.html').write_text('<!doctype html><html lang="en">'+head+'<body><a class="skip" href="#main" target="_self">Skip to content</a>'+header+'<main id="main">'+body+'</main>'+footer+'<script src="/navigation.js"></script><script src="/news.js"></script></body></html>')
+(dist/'news/index.html').write_text('<!doctype html><html lang="en">'+head+'<body><a class="skip" href="#main" target="_self">Skip to content</a>'+header+'<main id="main">'+body+'</main>'+footer+'<script src="/news.js"></script></body></html>')
 print('Rendered',len(stories),'stories and',len(featured),'homepage highlights')

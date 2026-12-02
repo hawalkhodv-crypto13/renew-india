@@ -6373,11 +6373,12 @@
     "body": "Scooters",
     "range": "114–212 km (listed; varies by variant)",
     "battery": "2.3–5.3 kWh",
-    "price": "₹1.19 lakh – ₹1.76 lakh",
+    "price": "₹1.19 lakh – ₹1.90 lakh",
     "officialUrl": "https://www.bikewale.com/tvs-bikes/iqube/",
     "sourceLabel": "BikeWale",
     "sources": [
-      "https://www.bikewale.com/tvs-bikes/iqube/"
+      "https://www.bikewale.com/tvs-bikes/iqube/",
+      "https://nsearchives.nseindia.com/corporate/TVSMOTOR_02122026115546_NSEBSEiQubeAndroid_SD.pdf#page=2"
     ],
     "benefits": [
       "Top Speed: 68 kmph.",
@@ -6385,6 +6386,7 @@
       "Mobile Phone Connectivity: Bluetooth."
     ],
     "facts": [
+      "TVS announced the new iQube ST with Android Auto on 2 December: a 5.3 kWh battery, 212 km IDC claimed range and an 8-inch screen. The launch price was ₹1,89,544 ex-showroom Karnataka. Gallery photos represent the iQube model family.",
       "Specification examples refer to 2.3 kWh. Other variants can have different equipment and performance.",
       "The source lists 6 variants. Review the variant table and confirm the exact model year before booking."
     ],
@@ -6425,6 +6427,12 @@
         "battery": "5.3 kWh",
         "range": "212 km",
         "price": 175750
+      },
+      {
+        "name": "ST Android Auto 5.3 kWh (Karnataka)",
+        "battery": "5.3 kWh",
+        "range": "212 km (IDC)",
+        "price": 189544
       }
     ],
     "images": [
@@ -6454,9 +6462,10 @@
       }
     ],
     "priceMin": 119450,
-    "priceMax": 175750,
-    "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote. Available with Battery as a Service option - costs up to Rs. 59,999/-.",
-    "priceChecked": "14 October 2026"
+    "priceMax": 189544,
+    "priceNote": "Earlier prices are source-listed averages; the new ST Android Auto upper price is TVS’s Karnataka ex-showroom launch quote. Confirm exact variant, battery ownership, any incentives, and the current city quote.",
+    "priceChecked": "14 October 2026",
+    "verifiedOn": "2026-12-02"
   },
   {
     "slug": "tvs-orbiter",
@@ -7856,13 +7865,14 @@
     "name": "i5 LWB",
     "type": "car",
     "body": "Sedan",
-    "range": "669 km (listed; varies by variant)",
-    "battery": "81.6 kWh",
+    "range": "669 km (MIDC)",
+    "battery": "81.6 kWh (gross)",
     "price": "₹79.60 lakh",
     "officialUrl": "https://www.carwale.com/bmw-cars/i5-lwb/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/bmw-cars/i5-lwb/"
+      "https://www.carwale.com/bmw-cars/i5-lwb/",
+      "https://www.press.bmwgroup.com/india/article/detail/T0460524EN/the-calm-to-your-storm%3A-the-first-ever-bmw-i5-long-wheelbase-launched-in-india"
     ],
     "benefits": [
       "Transmission Type: Automatic.",
@@ -7870,6 +7880,7 @@
       "Motor Power: 271 bhp."
     ],
     "facts": [
+      "BMW India lists a gross 81.6 kWh battery, 669 km MIDC, up to 160 kW DC and about 33 minutes from 10% to 80% under suitable conditions. The launch price was ₹79.60 lakh ex-showroom.",
       "Specification examples refer to eDrive35L M Sport  81.6 kWh First Edition. Other variants can have different equipment and performance.",
       "The source lists 2 variants. Review the variant table and confirm the exact model year before booking."
     ],
@@ -7877,14 +7888,14 @@
     "variants": [
       {
         "name": "eDrive35L M Sport  81.6 kWh First Edition",
-        "battery": "81.6 kWh",
-        "range": "669 km",
+        "battery": "81.6 kWh (gross)",
+        "range": "669 km (MIDC)",
         "price": 7960000
       },
       {
         "name": "eDrive35L M Sport  81.6 kWh",
-        "battery": "81.6 kWh",
-        "range": "Confirm with seller",
+        "battery": "81.6 kWh (gross)",
+        "range": "669 km (MIDC)",
         "price": 7960000
       }
     ],
@@ -7917,7 +7928,8 @@
     "priceMin": 7960000,
     "priceMax": 7960000,
     "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote.",
-    "priceChecked": "14 October 2026"
+    "priceChecked": "14 October 2026",
+    "verifiedOn": "2026-12-02"
   },
   {
     "slug": "bmw-i5",
@@ -9796,14 +9808,16 @@
     "brand": "Mahindra",
     "name": "XEV 9S",
     "type": "car",
-    "body": "Compact SUV",
-    "range": "Confirm with seller",
+    "body": "SUV",
+    "range": "521–679 km (MIDC P1+P2)",
     "battery": "59–79 kWh",
     "price": "₹16.63 lakh – ₹30.90 lakh",
     "officialUrl": "https://www.carwale.com/mahindra-cars/xev-9s/",
-    "sourceLabel": "CarWale",
+    "sourceLabel": "CarWale (prices); Mahindra and Bharat NCAP (specifications and safety)",
     "sources": [
-      "https://www.carwale.com/mahindra-cars/xev-9s/"
+      "https://www.carwale.com/mahindra-cars/xev-9s/",
+      "https://www.bncap.in/vehicle/mahindra-xev-9s/",
+      "https://www.mahindraelectricsuv.com/faq.html"
     ],
     "benefits": [
       "Seating Capacity: 6 / 7.",
@@ -9811,6 +9825,7 @@
       "Drivetrain: RWD."
     ],
     "facts": [
+      "Bharat NCAP’s November 2026 assessment awarded five stars for adult and child protection: 31.15/32 adult and 45.00/49 child. The tested versions were Pack 2 Above six-seat and Pack 3 Above seven-seat, both 79 kWh. Check the fact-sheet annexure for variant applicability.",
       "Specification examples refer to Pack One Above 59.0 kWh 7 STR No Charger. Other variants can have different equipment and performance.",
       "The source lists 20 variants. Review the variant table and confirm the exact model year before booking."
     ],
@@ -9819,121 +9834,121 @@
       {
         "name": "Pack One Above 59.0 kWh 7 STR No Charger",
         "battery": "59 kWh",
-        "range": "Confirm with seller",
+        "range": "521 km (MIDC P1+P2)",
         "price": 1663165
       },
       {
         "name": "Pack One Above 79.0 kWh 7 STR No Charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller",
+        "range": "679 km (MIDC P1+P2)",
         "price": 1762706
       },
       {
         "name": "Pack Two Above 70.0 kWh 7 STR No Charger",
         "battery": "70 kWh",
-        "range": "Confirm with seller",
+        "range": "600 km (MIDC P1+P2)",
         "price": 2052936
       },
       {
         "name": "Pack Two Above 79.0 kWh 7 STR No Charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller",
+        "range": "679 km (MIDC P1+P2)",
         "price": 2092706
       },
       {
         "name": "Pack One Above 59.0 kWh 7 STR 11.2kW Charger",
         "battery": "59 kWh",
-        "range": "Confirm with seller",
+        "range": "521 km (MIDC P1+P2)",
         "price": 2140000
       },
       {
         "name": "Pack Three 79.0 kWh 7 STR No Charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller",
+        "range": "679 km (MIDC P1+P2)",
         "price": 2282706
       },
       {
         "name": "Pack One Above 79.0 kWh 7 STR 11.2kW Charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller",
+        "range": "679 km (MIDC P1+P2)",
         "price": 2340000
       },
       {
         "name": "Pack Three Above 79.0 kWh 7 STR No Charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller",
+        "range": "679 km (MIDC P1+P2)",
         "price": 2492706
       },
       {
         "name": "Pack Two Above 70.0 kWh 6 STR No Charger",
         "battery": "70 kWh",
-        "range": "Confirm with seller",
+        "range": "600 km (MIDC P1+P2)",
         "price": 2525000
       },
       {
         "name": "Pack Two Above 70.0 kWh 7 STR 11.2kW Charger",
         "battery": "70 kWh",
-        "range": "Confirm with seller",
+        "range": "600 km (MIDC P1+P2)",
         "price": 2580000
       },
       {
         "name": "Pack Two Above 70.0 kWh 6 STR 11.2kW Charger",
         "battery": "70 kWh",
-        "range": "Confirm with seller",
+        "range": "600 km (MIDC P1+P2)",
         "price": 2600000
       },
       {
         "name": "Pack Two Above 79.0 kWh 6 STR No Charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller",
+        "range": "679 km (MIDC P1+P2)",
         "price": 2615000
       },
       {
         "name": "Pack Two Above 79.0 kWh 7 STR 11.2kW Charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller",
+        "range": "679 km (MIDC P1+P2)",
         "price": 2670000
       },
       {
         "name": "Pack Two Above 79.0 kWh 6 STR 11.2kW Charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller",
+        "range": "679 km (MIDC P1+P2)",
         "price": 2690000
       },
       {
         "name": "Pack Three 79.0 kWh 6 STR No Charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller",
+        "range": "679 km (MIDC P1+P2)",
         "price": 2805000
       },
       {
         "name": "Pack Three 79.0 kWh 7 STR 11.2kW Charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller",
+        "range": "679 km (MIDC P1+P2)",
         "price": 2860000
       },
       {
         "name": "Pack Three 79.0 kWh 6 STR 11.2kW Charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller",
+        "range": "679 km (MIDC P1+P2)",
         "price": 2880000
       },
       {
         "name": "Pack Three Above 79.0 kWh 6 STR No Charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller",
+        "range": "679 km (MIDC P1+P2)",
         "price": 3015000
       },
       {
         "name": "Pack Three Above 79.0 kWh 7 STR 11.2kW Charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller",
+        "range": "679 km (MIDC P1+P2)",
         "price": 3070000
       },
       {
         "name": "Pack Three Above 79.0 kWh 6 STR 11.2kW Charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller",
+        "range": "679 km (MIDC P1+P2)",
         "price": 3090000
       }
     ],
@@ -9966,7 +9981,8 @@
     "priceMin": 1663165,
     "priceMax": 3090000,
     "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote.",
-    "priceChecked": "14 October 2026"
+    "priceChecked": "14 October 2026",
+    "verifiedOn": "2026-12-02"
   },
   {
     "slug": "mahindra-xuv-3xo-ev",
@@ -11008,11 +11024,12 @@
     "body": "MUV/MPV",
     "range": "331–449 km (listed; varies by variant)",
     "battery": "38–52.9 kWh",
-    "price": "₹12.36 lakh – ₹17.89 lakh",
+    "price": "₹12.36 lakh – ₹18.00 lakh",
     "officialUrl": "https://www.carwale.com/mg-cars/windsor-ev/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/mg-cars/windsor-ev/"
+      "https://www.carwale.com/mg-cars/windsor-ev/",
+      "https://www.mgmotor.co.in/media-center/newsroom/india-s-no--1-ev--is-now-ready-to-indulge-"
     ],
     "benefits": [
       "Seating Capacity: 5.",
@@ -11020,6 +11037,7 @@
       "Drivetrain: FWD."
     ],
     "facts": [
+      "MG launched the Windsor INDULGE edition on 14 October 2026. It has a 38 kWh battery, 332 km certified range, and 100 kW / 200 Nm. The launch price was ₹17,99,800 ex-showroom. The gallery shows the Windsor model family.",
       "Specification examples refer to Excite 38.0 kWh. Other variants can have different equipment and performance.",
       "The source lists 6 variants. Review the variant table and confirm the exact model year before booking."
     ],
@@ -11058,8 +11076,8 @@
       {
         "name": "Indulge Edition 38.0 kWh",
         "battery": "38 kWh",
-        "range": "331 km",
-        "price": 1788900
+        "range": "332 km (certified)",
+        "price": 1799800
       }
     ],
     "images": [
@@ -11089,9 +11107,10 @@
       }
     ],
     "priceMin": 1235973,
-    "priceMax": 1788900,
-    "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote. Available with Battery as a Service option - starting at Rs 9.99 Lakh, with an additional charge Rs 3.99/km battery rental charge.",
-    "priceChecked": "14 October 2026"
+    "priceMax": 1799800,
+    "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote. Available with Battery as a Service option - starting at Rs 9.99 Lakh, with an additional charge Rs 3.99/km battery rental charge. The INDULGE upper price is the manufacturer’s India launch quote.",
+    "priceChecked": "14 October 2026",
+    "verifiedOn": "2026-12-02"
   },
   {
     "slug": "mg-zs-ev",
@@ -11198,68 +11217,62 @@
     "name": "Cooper SE",
     "type": "car",
     "body": "Hatchback",
-    "range": "270 km (listed; varies by variant)",
-    "battery": "32.6 kWh",
-    "price": "₹53.50 lakh – ₹55.00 lakh",
-    "officialUrl": "https://www.carwale.com/mini-cars/cooper-se/",
-    "sourceLabel": "CarWale",
-    "sources": [
-      "https://www.carwale.com/mini-cars/cooper-se/"
-    ],
+    "range": "402 km (WLTP)",
+    "battery": "54.2 kWh (gross)",
+    "price": "₹53.90 lakh",
+    "officialUrl": "https://newsroom.bmwgroup.com/apac/en-in/the-new-all-electric-mini-cooper-launched-in-india/",
+    "sourceLabel": "BMW Group India",
+    "sources": [],
     "benefits": [
-      "Transmission Type: Automatic.",
-      "Drivetrain: FWD.",
-      "Motor Power: 181 bhp."
+      "Front-wheel drive with 160 kW and 330 Nm.",
+      "Round OLED display and MINI Operating System 9.",
+      "Panoramic glass roof and 17-inch alloy wheels."
     ],
     "facts": [
-      "Specification examples refer to 3-Door. Other variants can have different equipment and performance.",
-      "The source lists 2 variants. Review the variant table and confirm the exact model year before booking."
+      "The new-generation J01 replaces the 32.6 kWh Cooper SE in this listing.",
+      "BMW quotes 10–80% in about 30 minutes at up to 95 kW DC. Range and charging depend on conditions.",
+      "The gallery shows the same generation and trim overseas. The blue pictured car is not one of the India launch colours."
     ],
-    "availabilityNote": "Listed as available in CarWale’s India catalogue, checked 14 October 2026. Confirm local stock, variant and delivery dates.",
+    "availabilityNote": "Launched in India on 27 November 2026. MINI said bookings and deliveries began at launch; confirm local stock.",
     "variants": [
       {
-        "name": "3-Door",
-        "battery": "32.6 kWh",
-        "range": "270 km",
-        "price": 5350000
-      },
-      {
-        "name": "Charged Edition",
-        "battery": "32.6 kWh",
-        "range": "270 km",
-        "price": 5500000
+        "name": "Favoured",
+        "battery": "54.2 kWh (gross)",
+        "range": "402 km (WLTP)",
+        "price": 5390000
       }
     ],
     "images": [
       {
         "path": "/assets/vehicles/mini-cooper-se/1.jpg",
-        "url": "https://imgd.aeplcdn.com/664x374/n/cw/ec/108863/cooper-se-exterior-right-front-three-quarter-40.png?isig=0&q=80",
-        "alt": "Mini Cooper SE Right Front Three Quarter",
-        "sourceUrl": "https://www.carwale.com/mini-cars/cooper-se/"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/MINI_J01_Cooper_SE_Favoured_Blazing_Blue_%281%29.jpg",
+        "alt": "MINI Cooper SE Favoured front three-quarter view (overseas model)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:MINI_J01_Cooper_SE_Favoured_Blazing_Blue_%281%29.jpg",
+        "credit": {
+          "author": "Damian B Oh",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "changes": "Resized for the web"
+        }
       },
       {
         "path": "/assets/vehicles/mini-cooper-se/2.jpg",
-        "url": "https://imgd.aeplcdn.com/664x374/n/cw/ec/108863/cooper-se-exterior-right-rear-three-quarter.jpeg?isig=0&q=80",
-        "alt": "Mini Cooper SE Right Rear Three Quarter",
-        "sourceUrl": "https://www.carwale.com/mini-cars/cooper-se/"
-      },
-      {
-        "path": "/assets/vehicles/mini-cooper-se/3.jpg",
-        "url": "https://imgd.aeplcdn.com/664x374/n/cw/ec/108863/cooper-se-interior-dashboard.jpeg?isig=0&q=80",
-        "alt": "Mini Cooper SE Dashboard",
-        "sourceUrl": "https://www.carwale.com/mini-cars/cooper-se/"
-      },
-      {
-        "path": "/assets/vehicles/mini-cooper-se/4.jpg",
-        "url": "https://imgd.aeplcdn.com/664x374/n/cw/ec/108863/cooper-se-exterior-right-side-view-2.jpeg?isig=0&q=80",
-        "alt": "Mini Cooper SE Right Side View",
-        "sourceUrl": "https://www.carwale.com/mini-cars/cooper-se/"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/MINI_J01_Cooper_SE_Favoured_Vescin_Beige_%282%29.jpg",
+        "alt": "MINI Cooper SE Favoured interior with Vescin Beige seats",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:MINI_J01_Cooper_SE_Favoured_Vescin_Beige_%282%29.jpg",
+        "credit": {
+          "author": "Damian B Oh",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "changes": "Resized for the web"
+        }
       }
     ],
-    "priceMin": 5350000,
-    "priceMax": 5500000,
-    "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote.",
-    "priceChecked": "14 October 2026"
+    "priceMin": 5390000,
+    "priceMax": 5390000,
+    "priceNote": "India launch ex-showroom price for Favoured; on-road charges are extra.",
+    "priceChecked": "2 December 2026",
+    "verifiedOn": "2026-12-02"
   },
   {
     "slug": "mini-countryman-electric",
@@ -11354,7 +11367,8 @@
     "officialUrl": "https://www.carwale.com/porsche-cars/cayenne-electric/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/porsche-cars/cayenne-electric/"
+      "https://www.carwale.com/porsche-cars/cayenne-electric/",
+      "https://pnr-prd2-pub2.newsroom.porsche.com/en_PME/2026/products/porsche-india-cayenne-electric-43378.html"
     ],
     "benefits": [
       "Transmission Type: Automatic.",
@@ -11362,22 +11376,23 @@
       "Motor Power: 436 bhp."
     ],
     "facts": [
+      "Porsche India lists the Cayenne Electric and Cayenne Turbo Electric separately in its launch price table. The standard Cayenne and Turbo equipment differ; confirm current pricing and delivery with the dealer.",
       "Specification examples refer to Base. Other variants can have different equipment and performance.",
       "The source lists 2 variants. Review the variant table and confirm the exact model year before booking."
     ],
     "availabilityNote": "Listed as available in CarWale’s India catalogue, checked 14 October 2026. Confirm local stock, variant and delivery dates.",
     "variants": [
       {
-        "name": "Base",
+        "name": "Cayenne Electric",
         "battery": "113 kWh",
         "range": "Confirm with seller",
-        "price": 17726897
+        "price": 17727000
       },
       {
-        "name": "Turbo",
+        "name": "Cayenne Turbo Electric",
         "battery": "113 kWh",
         "range": "Confirm with seller",
-        "price": 22750897
+        "price": 22751000
       }
     ],
     "images": [
@@ -11406,10 +11421,11 @@
         "sourceUrl": "https://www.carwale.com/porsche-cars/cayenne-electric/"
       }
     ],
-    "priceMin": 17726897,
-    "priceMax": 22750897,
-    "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote.",
-    "priceChecked": "14 October 2026"
+    "priceMin": 17727000,
+    "priceMax": 22751000,
+    "priceNote": "Manufacturer launch prices including statutory taxes as listed by Porsche India; confirm a current quote.",
+    "priceChecked": "2 December 2026",
+    "verifiedOn": "2026-12-02"
   },
   {
     "slug": "porsche-macan-electric",
@@ -11918,7 +11934,8 @@
     "officialUrl": "https://www.carwale.com/tata-cars/punch-ev/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/tata-cars/punch-ev/"
+      "https://www.carwale.com/tata-cars/punch-ev/",
+      "https://www.bncap.in/vehicle/tata-punch-ev-2026/"
     ],
     "benefits": [
       "Seating Capacity: 5.",
@@ -11926,6 +11943,7 @@
       "Drivetrain: FWD."
     ],
     "facts": [
+      "Bharat NCAP lists five stars for adult and child protection for the 2026 Punch.ev, with scores of 31.09/32 and 45.00/49 respectively. Refer to the fact sheet for tested versions and applicability.",
       "Specification examples refer to Smart 30.0 kWh. Other variants can have different equipment and performance.",
       "The source lists 6 variants. Review the variant table and confirm the exact model year before booking."
     ],
@@ -11997,21 +12015,24 @@
     "priceMin": 817194,
     "priceMax": 1299000,
     "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote. Available with Battery as a Service option - costs approx. Rs 3.2 Lakh less, with an additional charge Rs 2.6/km battery rental charge.",
-    "priceChecked": "14 October 2026"
+    "priceChecked": "14 October 2026",
+    "verifiedOn": "2026-12-02"
   },
   {
     "slug": "tata-sierra-ev",
     "brand": "Tata",
     "name": "Sierra EV",
     "type": "car",
-    "body": "Compact SUV",
-    "range": "535–665 km (listed; varies by variant)",
+    "body": "SUV",
+    "range": "535–665 km (MIDC P1+P2)",
     "battery": "63–75 kWh",
     "price": "₹15.33 lakh – ₹26.48 lakh",
     "officialUrl": "https://www.carwale.com/tata-cars/sierra-ev/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/tata-cars/sierra-ev/"
+      "https://www.carwale.com/tata-cars/sierra-ev/",
+      "https://www.bncap.in/vehicle/tata-sierra-ev/",
+      "https://prod-ev.tatamotors.com/support.html"
     ],
     "benefits": [
       "Seating Capacity: 5.",
@@ -12019,6 +12040,7 @@
       "Drivetrain: RWD."
     ],
     "facts": [
+      "Bharat NCAP’s November 2026 assessment awarded five stars for adult and child protection: 30.62/32 adult and 45.00/49 child. Check variant and VIN applicability in the official fact sheet. Bharat NCAP lists applicability from VIN MAT879029TAF90381.",
       "Specification examples refer to Pure 2WD 63.0 kWh No Charger. Other variants can have different equipment and performance.",
       "The source lists 16 variants. Review the variant table and confirm the exact model year before booking."
     ],
@@ -12027,97 +12049,97 @@
       {
         "name": "Pure 2WD 63.0 kWh No Charger",
         "battery": "63 kWh",
-        "range": "535 km",
+        "range": "535 km (MIDC P1+P2)",
         "price": 1532593
       },
       {
         "name": "Pure 2WD 63.0 kWh 7.2kW Charger",
         "battery": "63 kWh",
-        "range": "535 km",
+        "range": "535 km (MIDC P1+P2)",
         "price": 1928000
       },
       {
         "name": "Pure S 2WD 63.0 kWh No Charger",
         "battery": "63 kWh",
-        "range": "535 km",
+        "range": "535 km (MIDC P1+P2)",
         "price": 1999000
       },
       {
         "name": "Pure S 2WD 63.0 kWh 7.2kW Charger",
         "battery": "63 kWh",
-        "range": "535 km",
+        "range": "535 km (MIDC P1+P2)",
         "price": 2048000
       },
       {
         "name": "Adventure 2WD 63.0 kWh No Charger",
         "battery": "63 kWh",
-        "range": "535 km",
+        "range": "535 km (MIDC P1+P2)",
         "price": 2099000
       },
       {
         "name": "Adventure 2WD 63.0 kWh 7.2kW Charger",
         "battery": "63 kWh",
-        "range": "535 km",
+        "range": "535 km (MIDC P1+P2)",
         "price": 2148000
       },
       {
         "name": "Adventure 2WD 75.0 kWh No Charger",
         "battery": "75 kWh",
-        "range": "665 km",
+        "range": "665 km (MIDC P1+P2)",
         "price": 2219000
       },
       {
         "name": "Adventure 2WD 75.0 kWh 7.2kW Charger",
         "battery": "75 kWh",
-        "range": "665 km",
+        "range": "665 km (MIDC P1+P2)",
         "price": 2268000
       },
       {
         "name": "Empowered 2WD 63.0 kWh No Charger",
         "battery": "63 kWh",
-        "range": "535 km",
+        "range": "535 km (MIDC P1+P2)",
         "price": 2279000
       },
       {
         "name": "Empowered 2WD 63.0 kWh 7.2kW Charger",
         "battery": "63 kWh",
-        "range": "535 km",
+        "range": "535 km (MIDC P1+P2)",
         "price": 2328000
       },
       {
         "name": "Empowered 2WD 75.0 kWh No Charger",
         "battery": "75 kWh",
-        "range": "665 km",
+        "range": "665 km (MIDC P1+P2)",
         "price": 2379000
       },
       {
         "name": "Empowered 2WD 75.0 kWh 7.2kW Charger",
         "battery": "75 kWh",
-        "range": "665 km",
+        "range": "665 km (MIDC P1+P2)",
         "price": 2428000
       },
       {
         "name": "Empowered A 2WD 75.0 kWh No Charger",
         "battery": "75 kWh",
-        "range": "665 km",
+        "range": "665 km (MIDC P1+P2)",
         "price": 2479000
       },
       {
         "name": "Empowered A 2WD 75.0 kWh 7.2kW Charger",
         "battery": "75 kWh",
-        "range": "665 km",
+        "range": "665 km (MIDC P1+P2)",
         "price": 2528000
       },
       {
         "name": "Empowered A AWD 75.0 kWh No Charger",
         "battery": "75 kWh",
-        "range": "624 km",
+        "range": "624 km (MIDC P1+P2)",
         "price": 2599000
       },
       {
         "name": "Empowered A AWD 75.0 kWh 7.2kW Charger",
         "battery": "75 kWh",
-        "range": "624 km",
+        "range": "624 km (MIDC P1+P2)",
         "price": 2648000
       }
     ],
@@ -12150,7 +12172,8 @@
     "priceMin": 1532593,
     "priceMax": 2648000,
     "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote. Available with Battery as a Service option - costs approx. Rs 6.8 Lakh less, with an additional charge Rs 5.5/km battery rental charge.",
-    "priceChecked": "14 October 2026"
+    "priceChecked": "14 October 2026",
+    "verifiedOn": "2026-12-02"
   },
   {
     "slug": "tata-tiago-ev",
@@ -12942,7 +12965,8 @@
     "officialUrl": "https://www.bajajauto.com/three-wheelers/wego/wego-p70",
     "sourceLabel": "Bajaj manufacturer; price source linked",
     "sources": [
-      "https://www.bajajauto.com/three-wheelers/wego/wego-p70"
+      "https://www.bajajauto.com/three-wheelers/wego/wego-p70",
+      "https://www.bajajauto.com/news-media/press-releases/bajaj-wego-sets-a-record-of-a-single-charge"
     ],
     "benefits": [
       "Passenger electric three-wheeler for local commercial journeys.",
@@ -12950,6 +12974,7 @@
       "Confirm local service support and commercial registration requirements."
     ],
     "facts": [
+      "Bajaj reported a separate 394.2 km single-charge WEGO run in November 2026. The announcement does not give the exact variant. This trip record does not change the certified range listed here.",
       "Range is a manufacturer test/typical claim, not a guarantee; load, route, speed and charging conditions matter.",
       "Commercial insurance, permits and fitness requirements need a local dealer/RTO quote."
     ],
@@ -12981,7 +13006,8 @@
         "alt": "Bajaj WEGO P7012 — manufacturer image 3",
         "sourceUrl": "https://www.bajajauto.com/three-wheelers/wego/wego-p70"
       }
-    ]
+    ],
+    "verifiedOn": "2026-12-02"
   },
   {
     "slug": "bajaj-wego-p50",
@@ -13000,7 +13026,8 @@
     "officialUrl": "https://www.bajajauto.com/three-wheelers/wego/wego-p50",
     "sourceLabel": "Bajaj manufacturer; price source linked",
     "sources": [
-      "https://www.bajajauto.com/three-wheelers/wego/wego-p50"
+      "https://www.bajajauto.com/three-wheelers/wego/wego-p50",
+      "https://www.bajajauto.com/news-media/press-releases/bajaj-wego-sets-a-record-of-a-single-charge"
     ],
     "benefits": [
       "Passenger electric three-wheeler for local commercial journeys.",
@@ -13008,6 +13035,7 @@
       "Confirm local service support and commercial registration requirements."
     ],
     "facts": [
+      "Bajaj reported a separate 394.2 km single-charge WEGO run in November 2026. The announcement does not give the exact variant. This trip record does not change the certified range listed here.",
       "Range is a manufacturer test/typical claim, not a guarantee; load, route, speed and charging conditions matter.",
       "Commercial insurance, permits and fitness requirements need a local dealer/RTO quote."
     ],
@@ -13039,6 +13067,204 @@
         "alt": "Bajaj WEGO P5012 — manufacturer image 3",
         "sourceUrl": "https://www.bajajauto.com/three-wheelers/wego/wego-p50"
       }
-    ]
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "slug": "mercedes-benz-glc-electric",
+    "brand": "Mercedes-Benz",
+    "name": "GLC Electric",
+    "type": "car",
+    "body": "SUV",
+    "range": "Up to 711 km (WLTP)",
+    "battery": "94 kWh (usable)",
+    "price": "₹78.50 lakh",
+    "officialUrl": "https://www.mercedes-benz.co.in/passengercars/models/suv/glc-electric/overview.html",
+    "sourceLabel": "Mercedes-Benz India",
+    "sources": [
+      "https://www.mercedes-benz.co.in/passengercars/brand/all-new-electric-glc.html",
+      "https://www.mercedes-benz.co.in/passengercars/models/suv.html"
+    ],
+    "benefits": [
+      "Dual-motor all-wheel drive with 360 kW and 800 Nm.",
+      "Dedicated electric platform and assembly in Chakan, Pune.",
+      "Mercedes-Benz lists 0–100 km/h in 4.3 seconds."
+    ],
+    "facts": [
+      "The manufacturer quotes up to 330 kW DC on a compatible charging station of at least 800 V.",
+      "The listed 10–80% time is about 22 minutes under suitable conditions; ordinary chargers may take longer.",
+      "Gallery photographs show the electric GLC outside India. Confirm the equipment of the local car."
+    ],
+    "availabilityNote": "Launched on 4 November 2026. Check delivery timing with a Mercedes-Benz franchise partner.",
+    "variants": [
+      {
+        "name": "400 4MATIC Electric",
+        "battery": "94 kWh (usable)",
+        "range": "Up to 711 km (WLTP)",
+        "price": 7850000
+      }
+    ],
+    "images": [
+      {
+        "path": "/assets/vehicles/mercedes-benz-glc-electric/1.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mercedes-Benz_GLC_400_4MATIC_mit_EQ-Technologie_AMG_Line_%28X_540%29_%E2%80%93_f_12042026.jpg",
+        "alt": "Mercedes-Benz GLC 400 4MATIC Electric front three-quarter view",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLC_400_4MATIC_mit_EQ-Technologie_AMG_Line_%28X_540%29_%E2%80%93_f_12042026.jpg",
+        "credit": {
+          "author": "M 93",
+          "license": "CC BY-SA 3.0 de",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+          "changes": "Resized for the web"
+        }
+      },
+      {
+        "path": "/assets/vehicles/mercedes-benz-glc-electric/2.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Mercedes-Benz_GLC_with_EQ_Technology_IAA_2025_DSC_1870.jpg",
+        "alt": "Mercedes-Benz electric GLC at IAA 2025",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLC_with_EQ_Technology_IAA_2025_DSC_1870.jpg",
+        "credit": {
+          "author": "Alexander-93",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "changes": "Resized for the web"
+        }
+      }
+    ],
+    "priceMin": 7850000,
+    "priceMax": 7850000,
+    "priceNote": "Manufacturer-listed starting price for the electric GLC; confirm local ex-showroom and on-road quotes.",
+    "priceChecked": "2 December 2026",
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "slug": "denza-d9",
+    "brand": "Denza",
+    "name": "D9",
+    "type": "car",
+    "body": "MPV",
+    "range": "730 km (NEDC)",
+    "battery": "115.07 kWh",
+    "price": "₹90.00 lakh",
+    "officialUrl": "https://www.denza.com/in/car/d9",
+    "sourceLabel": "Denza India; India launch reporting",
+    "sources": [
+      "https://www.denza.com/material/__CN/denza-site/in/brochure/DENZA_D9_Brochure%20%282%29.pdf#page=16",
+      "https://www.denza.com/in/news",
+      "https://www.autocarindia.com/car-news/denza-d9-launched-in-india-at-rs-90-lakh-441320/"
+    ],
+    "benefits": [
+      "Three rows with seven seats.",
+      "Front-wheel drive with 340 kW and 365 Nm in the India brochure.",
+      "LFP Blade Battery."
+    ],
+    "facts": [
+      "The 730 km value is a brochure NEDC claim rather than a real-world range test.",
+      "This listing is for the all-electric D9, not the plug-in hybrid offered in some other countries. Photos show an overseas D9 EV."
+    ],
+    "availabilityNote": "Introduced in India on 13 November 2026. Confirm dealer availability and delivery timing.",
+    "variants": [
+      {
+        "name": "All-electric",
+        "battery": "115.07 kWh",
+        "range": "730 km (NEDC)",
+        "price": 9000000
+      }
+    ],
+    "images": [
+      {
+        "path": "/assets/vehicles/denza-d9/1.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Parked_Denza_D9_EV_front.jpg",
+        "alt": "Denza D9 EV front view (overseas model)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parked_Denza_D9_EV_front.jpg",
+        "credit": {
+          "author": "Ominae",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "changes": "Resized for the web"
+        }
+      },
+      {
+        "path": "/assets/vehicles/denza-d9/2.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Parked_Denza_D9_EV_back.jpg",
+        "alt": "Denza D9 EV rear view (overseas model)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parked_Denza_D9_EV_back.jpg",
+        "credit": {
+          "author": "Ominae",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "changes": "Resized for the web"
+        }
+      }
+    ],
+    "priceMin": 9000000,
+    "priceMax": 9000000,
+    "priceNote": "Announced India launch ex-showroom price; confirm current quote.",
+    "priceChecked": "2 December 2026",
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "slug": "denza-z9gt",
+    "brand": "Denza",
+    "name": "Z9GT",
+    "type": "car",
+    "body": "Shooting brake",
+    "range": "Up to 670 km (manufacturer claim)",
+    "battery": "122.49 kWh",
+    "price": "₹1.568 crore",
+    "officialUrl": "https://www.denza.com/in/car/z9gt",
+    "sourceLabel": "Denza India; India launch reporting",
+    "sources": [
+      "https://www.denza.com/in/news",
+      "https://timesofindia.indiatimes.com/auto/cars/denza-enters-india-with-z9-gt-and-d9-priced-from-rs-90-lakh/amp_articleshow/135797465.cms"
+    ],
+    "benefits": [
+      "Tri-motor electric powertrain rated at approximately 850 kW.",
+      "Manufacturer-quoted 0–100 km/h time of 2.7 seconds.",
+      "Active rear steering and a shooting-brake body."
+    ],
+    "facts": [
+      "Denza’s India model page lists the top driving range; actual range depends on conditions.",
+      "The gallery shows the battery-electric Z9 GT at an overseas preview, not an India-spec delivery car."
+    ],
+    "availabilityNote": "Introduced in India on 13 November 2026. Confirm dealer availability and delivery timing.",
+    "variants": [
+      {
+        "name": "All-electric",
+        "battery": "122.49 kWh",
+        "range": "Up to 670 km (manufacturer claim)",
+        "price": 15680000
+      }
+    ],
+    "images": [
+      {
+        "path": "/assets/vehicles/denza-z9gt/1.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Denza_Z9_GT_Rime_Gold_preview_01.jpg",
+        "alt": "Denza Z9 GT BEV at an overseas preview, view one",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denza_Z9_GT_Rime_Gold_preview_01.jpg",
+        "credit": {
+          "author": "Ethan Llamas",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "changes": "Resized for the web"
+        }
+      },
+      {
+        "path": "/assets/vehicles/denza-z9gt/2.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Denza_Z9_GT_Rime_Gold_preview_02.jpg",
+        "alt": "Denza Z9 GT BEV at an overseas preview, view two",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denza_Z9_GT_Rime_Gold_preview_02.jpg",
+        "credit": {
+          "author": "Ethan Llamas",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "changes": "Resized for the web"
+        }
+      }
+    ],
+    "priceMin": 15680000,
+    "priceMax": 15680000,
+    "priceNote": "Announced India launch ex-showroom price; confirm current quote.",
+    "priceChecked": "2 December 2026",
+    "verifiedOn": "2026-12-02"
   }
 ]

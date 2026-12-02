@@ -1,6 +1,178 @@
 {
-  "updated": "2026-10-13",
+  "updated": "2026-12-02",
   "stories": [
+    {
+      "id": "honda-alpha-india-launch",
+      "title": "Honda launches its ALPHA electric SUV in India",
+      "date": "2026-12-02",
+      "categories": [
+        "EVs"
+      ],
+      "source": "Honda Cars India",
+      "url": "https://www.hondacarindia.com/press-release/honda-partners-with-leading-charging-infrastructure-players",
+      "summary": "The made-in-India model starts at ₹18.99 lakh with the battery; deliveries are planned for January.",
+      "detail": "Honda lists introductory ex-showroom Delhi prices of ₹18.99 lakh for Core, ₹19.99 lakh for Pro and ₹20.99 lakh for Ultra. The 51.3 kWh LFP battery offers a certified range of up to 502 km (ARAI MIDC P1+P2), depending on grade. The alternative ₹10.89 lakh entry price uses separate battery financing; ₹3.89/km is an illustrative effective cost, not a simple per-kilometre fee.",
+      "featured": true
+    },
+    {
+      "id": "tvs-iqube-st-android-auto",
+      "title": "TVS adds Android Auto to a new iQube ST variant",
+      "date": "2026-12-02",
+      "categories": [
+        "EVs"
+      ],
+      "source": "TVS Motor / NSE",
+      "url": "https://nsearchives.nseindia.in/corporate/TVSMOTOR_02122026115546_NSEBSEiQubeAndroid_SD.pdf#page=2",
+      "summary": "The new top-end iQube ST adds an 8-inch display and smartphone connectivity.",
+      "detail": "The variant uses a 5.3 kWh battery and has a claimed 212 km IDC range. TVS announced ₹1,89,544 ex-showroom in Karnataka and availability through authorised dealers. It is a new iQube variant rather than a separate model.",
+      "featured": false
+    },
+    {
+      "id": "tata-passenger-ev-sales-november",
+      "title": "Tata reports 15,892 passenger EV sales in November",
+      "date": "2026-12-01",
+      "categories": [
+        "EVs"
+      ],
+      "source": "Tata Motors / NSE",
+      "url": "https://nsearchives.nseindia.in/corporate/TATAMOTORSSJS_01122026125935_NSEBSEINTIMATION.pdf#page=2",
+      "summary": "Tata’s passenger EV sales roughly doubled year on year, according to its exchange filing.",
+      "detail": "The manufacturer reported 15,892 passenger EVs across domestic and international markets, versus 7,911 in November 2025. It also reported crossing 400,000 cumulative EV sales. These are company sales, not India-wide retail registrations.",
+      "featured": false
+    },
+    {
+      "id": "tvs-electric-sales-november",
+      "title": "TVS reports 58,950 electric two-wheeler sales in November",
+      "date": "2026-12-01",
+      "categories": [
+        "EVs"
+      ],
+      "source": "TVS Motor / NSE",
+      "url": "https://nsearchives.nseindia.in/corporate/TVSMOTOR_01122026125810_TVSMNOVPRESSRELEASESGD.pdf#page=2",
+      "summary": "TVS reports 54% year-on-year growth in electric two-wheelers.",
+      "detail": "TVS said electric two-wheeler sales rose from 38,307 in November 2025 to 58,950 in November 2026. These are manufacturer-reported sales, not a count of Indian retail registrations.",
+      "featured": false
+    },
+    {
+      "id": "mini-cooper-se-favoured-launch",
+      "title": "The new MINI Cooper SE goes on sale in India",
+      "date": "2026-11-27",
+      "categories": [
+        "EVs"
+      ],
+      "source": "BMW Group India",
+      "url": "https://newsroom.bmwgroup.com/apac/en-in/the-new-all-electric-mini-cooper-launched-in-india/",
+      "summary": "The new-generation hatchback launches in Favoured trim at ₹53.90 lakh ex-showroom.",
+      "detail": "BMW lists 54.2 kWh gross battery capacity, 402 km of WLTP range and a 10–80% time of about 30 minutes at a suitable DC charger. It said dealer bookings and deliveries began at launch.",
+      "featured": false
+    },
+    {
+      "id": "bajaj-wego-distance-record",
+      "title": "Bajaj reports a 394.2 km single-charge WEGO run",
+      "date": "2026-11-27",
+      "categories": [
+        "EVs"
+      ],
+      "source": "Bajaj Auto",
+      "url": "https://www.bajajauto.com/news-media/press-releases/bajaj-wego-sets-a-record-of-a-single-charge",
+      "summary": "The Namakkal-to-Tirunelveli trip was reported separately from a nine-day, 4,023 km expedition.",
+      "detail": "Bajaj’s announcement describes the single-charge trip as a record. It does not name the exact trim, and neither journey changes the certified range of any WEGO variant.",
+      "featured": false
+    },
+    {
+      "id": "pm-kusum-financial-close-december",
+      "title": "PM-KUSUM extends financing deadline for eligible projects",
+      "date": "2026-11-25",
+      "categories": [
+        "Solar farming",
+        "Government schemes"
+      ],
+      "source": "Ministry of New and Renewable Energy",
+      "url": "https://apipmk.mnre.gov.in/api/Master_Document_Landing/SliderImage?docid=216&docspid=41",
+      "summary": "Eligible Component A and C projects have until 31 December 2026 to complete financial closure.",
+      "detail": "The notice extends the financing milestone from 30 November. The completion milestone remains 31 March 2027 for eligible projects with a power purchase agreement signed or notice to proceed issued by 31 December 2025. The notice does not open a new application window.",
+      "featured": true
+    },
+    {
+      "id": "pm-surya-ghar-inactive-applications",
+      "title": "PM Surya Ghar schedules archiving for certain inactive applications",
+      "date": "2026-11-23",
+      "categories": [
+        "Solar",
+        "Government schemes"
+      ],
+      "source": "Ministry of New and Renewable Energy / UPCL",
+      "url": "https://cdnbbsr.s3waas.gov.in/s303412aef4dcdee4f934f7bf599f89783/uploads/2026/11/202611271811745424.pdf#page=2",
+      "summary": "The ministry scheduled a first archiving pass for 30 November, followed by 10, 20 and 30 December.",
+      "detail": "The notice covers applications outside the utility-led model that did not take a bank loan through JanSamarth. The inactivity thresholds are 15 days to select a vendor and 45 days from selection to complete installation. The schedule does not confirm that a specific application was archived. Affected applicants may apply fresh, subject to portal intake.",
+      "featured": true
+    },
+    {
+      "id": "rooftop-net-metering-revised-draft",
+      "title": "Ministry seeks comments on proposed rooftop solar rule changes",
+      "date": "2026-11-23",
+      "categories": [
+        "Solar",
+        "Government schemes"
+      ],
+      "source": "Ministry of Power",
+      "url": "https://www.powermin.gov.in/static/uploads/2026/11/91cbea9d2d77a3f233f8cfce17c3329a.pdf",
+      "summary": "A revised draft proposes changes concerning net metering and larger rooftop systems.",
+      "detail": "The draft proposes that state regulators set applicable net-metering charges and exemption thresholds, and contemplates storage requirements for systems above specified capacity. Comments are sought through 23 December. The draft is not in force and does not change today’s bill calculations.",
+      "featured": false
+    },
+    {
+      "id": "xev-9s-bharat-ncap",
+      "title": "Mahindra XEV 9S earns five stars from Bharat NCAP",
+      "date": "2026-11-17",
+      "categories": [
+        "EVs"
+      ],
+      "source": "Mahindra / Bharat NCAP",
+      "url": "https://www.mahindra.com/news-room/press-release/en/mahindra-xev-9s-becomes-indias-safest-7-seater-suv-first-7-seater-ev-to-achieve-a-5-star-bharat-ncap-rating",
+      "summary": "The electric SUV scores 31.15/32 for adult and 45/49 for child protection.",
+      "detail": "Bharat NCAP lists two tested 79 kWh configurations: the six-seat Pack 2 Above and seven-seat Pack 3 Above. Check the programme’s fact sheet for the full set of covered variants.",
+      "featured": false
+    },
+    {
+      "id": "denza-india-electric-launch",
+      "title": "Denza enters India with the electric D9 and Z9 GT",
+      "date": "2026-11-13",
+      "categories": [
+        "EVs"
+      ],
+      "source": "Autocar India / Denza India",
+      "url": "https://www.autocarindia.com/car-news/denza-d9-launched-in-india-at-rs-90-lakh-441320/",
+      "summary": "The brand’s first India line-up includes an electric MPV and an electric shooting brake.",
+      "detail": "The D9 launched at ₹90 lakh ex-showroom. Denza’s India model pages identify both cars as battery-electric and list their technical details. Other markets also get plug-in hybrid Denza models; the India entries here refer to the electric versions.",
+      "featured": false
+    },
+    {
+      "id": "mercedes-glc-electric-india",
+      "title": "Mercedes-Benz launches the electric GLC in India",
+      "date": "2026-11-04",
+      "categories": [
+        "EVs"
+      ],
+      "source": "Mercedes-Benz India",
+      "url": "https://www.mercedes-benz.co.in/passengercars/brand/all-new-electric-glc.html",
+      "summary": "The GLC 400 4MATIC electric is assembled in Chakan and starts at ₹78.50 lakh.",
+      "detail": "Mercedes quotes up to 711 km of WLTP range from a 94 kWh usable battery. Its 330 kW peak DC charging rating requires a compatible high-voltage station; it is not a rate you should expect at every charger.",
+      "featured": false
+    },
+    {
+      "id": "maserati-folgore-india-refresh",
+      "title": "Maserati refreshes its Folgore electric line-up in India",
+      "date": "2026-10-30",
+      "categories": [
+        "EVs"
+      ],
+      "source": "Maserati / Stellantis",
+      "url": "https://www.media.stellantis.com/em-en/maserati/press/a-new-chapter-for-maserati-in-india-santo-ficili-alfa-romeo-ceo-maserati-ceo-makes-first-visit-as-new-line-up-and-navnit-group-partnership-are-unveiled",
+      "summary": "The Mumbai event introduced updates to the Grecale, GranTurismo and GranCabrio ranges.",
+      "detail": "Folgore is Maserati’s battery-electric line. Check a dedicated model and market specification before comparing ranges: the latest global model pages mark certain figures as provisional pending homologation.",
+      "featured": false
+    },
     {
       "id": "ev-sales-september",
       "title": "India’s EV market reaches a new monthly high",
