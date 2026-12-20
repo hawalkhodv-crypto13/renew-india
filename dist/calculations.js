@@ -1,5 +1,10 @@
 // Pure calculation functions shared by the interfaces and regression checks.
 (function(root){
+const indiaCalendar=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Kolkata',year:'numeric',month:'2-digit',day:'2-digit'});
+function indiaDate(date){
+ const parts=Object.fromEntries(indiaCalendar.formatToParts(date).map(({type,value})=>[type,value]));
+ return parts.year+'-'+parts.month+'-'+parts.day;
+}
 const api={
  solar(v){
   const generation=v.kw*v.sun*v.performance/100*365;
@@ -21,7 +26,7 @@ const api={
    if(v.type==='car'){const rate=v.price<=1000000?.05:v.price<=2500000?.08:.10;tax=Math.round(v.price*rate*1.11);note+=' Car estimate includes 11% cess on the road tax; RTO invoice value may differ from the entered ex-showroom value.';}
    else if(v.type==='scooter'||v.type==='motorcycle'||v.type==='three-wheeler')tax=0;
   }
-  const today=v.asOf||new Date().toISOString().slice(0,10);
+  const today=v.asOf||(rule.validUntil?indiaDate(new Date()):'');
   if(rule.validUntil&&today>rule.validUntil){tax=null;note='The checked policy period has ended. A fresh rate or exemption must be confirmed.';}
   if(v.override!==null)tax=v.override;
   const tcs=v.price>1000000?Math.round(v.price*.01):0;

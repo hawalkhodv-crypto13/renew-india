@@ -9635,16 +9635,17 @@
   {
     "slug": "mahindra-xev-9e",
     "brand": "Mahindra",
-    "name": "XEV 9e",
+    "name": "XEV 9e (outgoing)",
     "type": "car",
     "body": "Car",
     "range": "542–656 km (listed; varies by variant)",
     "battery": "59–79 kWh",
-    "price": "₹17.85 lakh – ₹31.25 lakh",
+    "price": "No current list price",
     "officialUrl": "https://www.carwale.com/mahindra-cars/xev-9e/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/mahindra-cars/xev-9e/"
+      "https://www.carwale.com/mahindra-cars/xev-9e/",
+      "https://www.mahindraelectricsuv.com/press-releases/Mahindra-introduces-an-all-new-series-XEV-9e-STILUXE.html"
     ],
     "benefits": [
       "Seating Capacity: 5.",
@@ -9653,111 +9654,94 @@
     ],
     "facts": [
       "Specification examples refer to Pack One 59.0 kWh No Charger. Other variants can have different equipment and performance.",
-      "The source lists 17 variants. Review the variant table and confirm the exact model year before booking."
+      "The variant table describes the outgoing range. See Mahindra’s December 2026 announcement for its replacement."
     ],
-    "availabilityNote": "Listed as available in CarWale’s India catalogue, checked 14 October 2026. Confirm local stock, variant and delivery dates.",
+    "availabilityNote": "Historical model record, not a current offer. The specifications and photos below show the outgoing XEV 9e, not STILUXE.",
     "variants": [
       {
         "name": "Pack One 59.0 kWh No Charger",
         "battery": "59 kWh",
-        "range": "Confirm with seller",
-        "price": 1784846
+        "range": "Confirm with seller"
       },
       {
         "name": "Pack Two 79.0 kWh No Charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller",
-        "price": 2144393
+        "range": "Confirm with seller"
       },
       {
         "name": "Pack One 59.0 kWh 7.2kW Charger",
         "battery": "59 kWh",
-        "range": "Confirm with seller",
-        "price": 2240000
+        "range": "Confirm with seller"
       },
       {
         "name": "Pack One 59.0 kWh 11.2kW Charger",
         "battery": "59 kWh",
-        "range": "Confirm with seller",
-        "price": 2265001
+        "range": "Confirm with seller"
       },
       {
         "name": "Cineluxe Edition  79.0 kWh No Charger",
         "battery": "79 kWh",
-        "range": "656 km",
-        "price": 2430890
+        "range": "656 km"
       },
       {
         "name": "Pack Two 59.0 kWh No Charger",
         "battery": "59 kWh",
-        "range": "Confirm with seller",
-        "price": 2490000
+        "range": "Confirm with seller"
       },
       {
         "name": "Pack Two 59.0 kWh 7.2kW Charger",
         "battery": "59 kWh",
-        "range": "Confirm with seller",
-        "price": 2540000
+        "range": "Confirm with seller"
       },
       {
         "name": "Pack Three 79.0 kWh No Charger",
         "battery": "79 kWh",
-        "range": "656 km",
-        "price": 2543558
+        "range": "656 km"
       },
       {
         "name": "Pack Two 59.0 kWh 11.2kW Charger",
         "battery": "59 kWh",
-        "range": "Confirm with seller",
-        "price": 2565000
+        "range": "Confirm with seller"
       },
       {
         "name": "Pack Two 79.0 kWh 7.2kW Charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller",
-        "price": 2700000
+        "range": "Confirm with seller"
       },
       {
         "name": "Pack Two 79.0 kWh 11.2kW Charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller",
-        "price": 2725000
+        "range": "Confirm with seller"
       },
       {
         "name": "Pack Three 59.0 kWh No Charger",
         "battery": "59 kWh",
-        "range": "542 km",
-        "price": 2790000
+        "range": "542 km"
       },
       {
         "name": "Pack Three Select 59.0 kWh 7.2kW Charger",
         "battery": "59 kWh",
-        "range": "542 km",
-        "price": 2840000
+        "range": "542 km"
       },
       {
         "name": "Pack Three Select 59.0 kWh 11.2kW Charger",
         "battery": "79 kWh",
-        "range": "656 km",
-        "price": 2865000
+        "range": "656 km"
       },
       {
         "name": "Cineluxe Edition  79.0 kWh 11.2kW Charger",
         "battery": "79 kWh",
-        "range": "656 km",
-        "price": 3010000
+        "range": "656 km"
       },
       {
         "name": "Pack Three 79.0 kWh 7.2kW Charger",
         "battery": "79 kWh",
-        "range": "656 km",
-        "price": 3100000
+        "range": "656 km"
       },
       {
         "name": "Pack Three 79.0 kWh 11.2kW Charger",
         "battery": "79 kWh",
-        "range": "656 km",
-        "price": 3125000
+        "range": "656 km"
       }
     ],
     "images": [
@@ -9786,9 +9770,9 @@
         "sourceUrl": "https://www.carwale.com/mahindra-cars/xev-9e/"
       }
     ],
-    "priceMin": 1784846,
+    "priceMin": null,
     "priceMax": 3125000,
-    "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote.",
+    "priceNote": "Outgoing XEV 9e shown. Mahindra replaced it with XEV 9e STILUXE in December 2026.",
     "priceChecked": "14 October 2026"
   },
   {

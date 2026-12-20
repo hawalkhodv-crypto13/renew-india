@@ -1,6 +1,99 @@
 {
-  "updated": "2026-10-13",
+  "updated": "2026-12-20",
   "stories": [
+    {
+      "id": "pm-surya-ghar-pauses-fresh-direct-applications",
+      "title": "PM Surya Ghar pauses fresh direct household applications",
+      "date": "2026-12-18",
+      "categories": [
+        "Solar",
+        "Government schemes"
+      ],
+      "source": "Ministry of New and Renewable Energy / PIB",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351419&lang=1&reg=3",
+      "summary": "The ministry says fresh direct household applications are paused. Check the national portal for new slots.",
+      "detail": "The direct channel reached 72 lakh active applications. States and Union Territories can still submit households under sanctioned utility-led allocations. The ministry may release new direct slots as inactive cases are removed; its 18 December notice did not give a reopening date. If you already applied, check your case through the national portal.",
+      "featured": true
+    },
+    {
+      "id": "mahindra-beacon-name-reveal",
+      "title": "Mahindra names its seven-seat electric SUV Beacon",
+      "date": "2026-12-18",
+      "categories": [
+        "EVs"
+      ],
+      "source": "Mahindra Electric Origin SUVs",
+      "url": "https://www.mahindraelectricsuv.com/press-releases/Mahindra-names-its-all-new-flagship-electric-SUV-BEACON.html",
+      "summary": "The model previously known as BE.07 is due to be unveiled on 11 January 2027 in Udaipur.",
+      "detail": "Mahindra says the electric SUV uses its INGLO platform, seats seven and measures more than 4.7 metres long. This is a naming announcement, not the start of sales. The notice did not give a price, battery size, range or delivery date.",
+      "featured": true
+    },
+    {
+      "id": "tata-passenger-vehicles-january-2027-price-revision",
+      "title": "Tata announces January price increases across its car range",
+      "date": "2026-12-17",
+      "categories": [
+        "EVs"
+      ],
+      "source": "Tata Motors Passenger Vehicles / NSE filing",
+      "url": "https://nsearchives.nseindia.in/corporate/TATAMOTORSSJS_17122026155446_NSEBSEPriceHike.pdf#page=2",
+      "summary": "Tata says the January 2027 price revision includes electric cars.",
+      "detail": "The filing puts the increase at up to ₹35,000 across Tata’s passenger vehicles, including combustion and electric models. That is a portfolio-wide ceiling. Tata did not publish revised prices by model or variant in this filing.",
+      "featured": false
+    },
+    {
+      "id": "mahindra-xev-9e-stiluxe-launch",
+      "title": "Mahindra replaces the XEV 9e range with STILUXE",
+      "date": "2026-12-08",
+      "categories": [
+        "EVs"
+      ],
+      "source": "Mahindra Electric Origin SUVs",
+      "url": "https://www.mahindraelectricsuv.com/press-releases/Mahindra-introduces-an-all-new-series-XEV-9e-STILUXE.html",
+      "summary": "The new series starts at ₹22.75 lakh including the battery, before charger and installation charges.",
+      "detail": "Mahindra announced 70 and 79 kWh batteries across four trims, at ₹22.75–30.45 lakh ex-showroom before the wall charger and installation. Bookings opened on 8 December and deliveries are scheduled from January 2027. The ₹13.65 lakh entry figure is for a separate battery financing plan.",
+      "featured": false
+    },
+    {
+      "id": "honda-alpha-india-launch",
+      "title": "Honda launches the ALPHA electric SUV in India",
+      "date": "2026-12-02",
+      "categories": [
+        "EVs"
+      ],
+      "source": "Honda Cars India",
+      "url": "https://www.hondacarindia.com/press-release/honda-alpha-makes-global-debut-in-india-heralding-electric-mobility",
+      "summary": "Honda’s first India-made electric SUV starts at an introductory ₹18.99 lakh ex-showroom in Delhi.",
+      "detail": "The ₹18.99 lakh starting price includes the battery. Honda separately offers a battery-financing option; its advertised entry price and running-cost assumptions are not the outright purchase price.",
+      "featured": true
+    },
+    {
+      "id": "fada-november-2026-electric-passenger-retail",
+      "title": "Electric models account for 7.34% of November passenger-vehicle retail",
+      "date": "2026-12-07",
+      "categories": [
+        "EVs"
+      ],
+      "source": "FADA",
+      "url": "https://fada.in/images/press-release/16b1629a8e2526FADA%20Releases%20November%202026%20Vehicle%20Retail%20Data.pdf#page=5",
+      "summary": "The share was 4.12% a year earlier, according to FADA’s registration-based retail report.",
+      "detail": "FADA recorded 473,673 passenger vehicles across all fuels in November. Electric models accounted for 7.34%, compared with 7.30% in October and 4.12% in November 2025. The figures are retail registrations, not automaker dispatches.",
+      "featured": false
+    },
+    {
+      "id": "pm-kusum-december-2026-financial-closure",
+      "title": "MNRE extends financing deadline for eligible PM-KUSUM projects",
+      "date": "2026-11-25",
+      "categories": [
+        "Solar farming",
+        "Government schemes"
+      ],
+      "source": "Ministry of New and Renewable Energy",
+      "url": "https://mnre.gov.in/static/uploads/2026/12/489e528f9cdb91c1248287fe7312fee4.pdf#page=5",
+      "summary": "The revised deadline for financial closure under Components A and C is 31 December 2026.",
+      "detail": "The change concerns eligible existing projects, not new applications. Projects with a power purchase agreement signed or a notice to proceed issued by 31 December 2025 still have a 31 March 2027 completion deadline.",
+      "featured": false
+    },
     {
       "id": "ev-sales-september",
       "title": "India’s EV market reaches a new monthly high",

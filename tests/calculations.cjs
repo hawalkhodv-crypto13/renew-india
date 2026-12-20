@@ -11,6 +11,16 @@ assert.equal(c.road({...base,type:'scooter'},rules.bengaluru).tax,0);
 assert.equal(c.road({...base,type:'three-wheeler'},rules.mumbai).incomplete,true);
 assert.equal(c.road({...base,insurance:0},rules.mumbai).incomplete,true);
 assert.equal(c.road({...base,asOf:'2027-01-01'},rules.hyderabad).tax,null);
+for (const [now,tax] of [['2026-12-31T18:29:59Z',0],['2026-12-31T18:30:00Z',null]]) {
+ const frozen={Date:class extends Date {constructor(){super(now);}},module:{exports:{}}};
+ vm.runInNewContext(fs.readFileSync(__dirname+'/../dist/calculations.js','utf8'),frozen);
+ const road=frozen.module.exports.road, noDate={...base,asOf:undefined};
+ assert.equal(road(noDate,rules.hyderabad).tax,tax);
+ assert.equal(road(noDate,rules.hyderabad).incomplete,tax===null);
+ assert.equal(road({...noDate,override:12345},rules.hyderabad).tax,12345);
+ assert.equal(road(noDate,rules.bengaluru).tax,106560);
+ assert.equal(road(base,rules.hyderabad).tax,0);
+}
 const s={kw:2,sun:5,performance:80,self:50,units:240,tariff:8,exportRate:0,maintenance:1300,cost:130000,eligible:false,special:false,roof:200};
 r=c.solar(s);assert.equal(r.generation,2920);assert.equal(r.direct,1460);assert.equal(r.exported,1460);assert.equal(r.netSaving,10380);assert.equal(r.subsidy,0);
 assert.equal(c.solar({...s,eligible:true}).subsidy,60000);assert.equal(c.solar({...s,kw:3,eligible:true}).subsidy,78000);assert.equal(c.solar({...s,kw:5,eligible:true}).subsidy,78000);assert.equal(c.solar({...s,kw:3,eligible:true,special:true}).subsidy,85800);assert.equal(c.solar({...s,kw:1.5,eligible:true}).subsidy,45000);
