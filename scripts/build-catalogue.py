@@ -52,7 +52,10 @@ for v in models:
  for i,u in enumerate(sources):
   if u:body+='<li>'+link(u,('Model specifications' if i==0 else 'Additional model information')+' ↗')+'</li>'
  body+='</ul><details><summary>Photo sources ('+str(len(imgs))+')</summary><ol>'
- for img in imgs:body+='<li>'+link(img.get('sourceUrl') or img.get('url'),e(img['alt'])+' ↗')+'</li>'
+ for img in imgs:
+  credit=img.get('credit')
+  attribution=(' · '+e(credit['author'])+' · '+link(credit['licenseUrl'],e(credit['license']))+' · '+e(credit['changes'])) if credit else ''
+  body+='<li>'+link(img.get('sourceUrl') or img.get('url'),e(img['alt'])+' ↗')+attribution+'</li>'
  body+='</ol></details></section></section><dialog id="photo-dialog" class="photo-dialog"><div class="photo-dialog-toolbar"><span id="dialog-count"></span><button type="button" id="dialog-close" aria-label="Close photo gallery">Close ✕</button></div><img id="dialog-image" alt=""><div class="photo-dialog-controls"><button type="button" id="dialog-prev" aria-label="Previous photo">← Previous</button><span id="dialog-caption"></span><button type="button" id="dialog-next" aria-label="Next photo">Next →</button></div></dialog>'
  path=dist/'explore-evs'/v['slug']/'index.html';path.parent.mkdir(parents=True,exist_ok=True)
  image_json=json.dumps([{'src':x['path'],'alt':x['alt']} for x in imgs],ensure_ascii=False).replace('<','\\u003c')

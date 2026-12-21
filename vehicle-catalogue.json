@@ -8584,11 +8584,12 @@
     "body": "Compact SUV",
     "range": "420–510 km (listed; varies by variant)",
     "battery": "42–51.4 kWh",
-    "price": "₹14.53 lakh – ₹25.22 lakh",
+    "price": "From ₹18.03 lakh",
     "officialUrl": "https://www.carwale.com/hyundai-cars/creta-electric/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/hyundai-cars/creta-electric/"
+      "https://www.carwale.com/hyundai-cars/creta-electric/",
+      "https://www.hyundai.com/in/en/find-a-car/creta-electric/price"
     ],
     "benefits": [
       "Seating Capacity: 5.",
@@ -8605,175 +8606,147 @@
         "name": "Executive 42.0 kWh",
         "battery": "42 kWh",
         "range": "420 km",
-        "price": 1452852
+        "price": 1802800
       },
       {
         "name": "Executive Tech 42.0 kWh",
         "battery": "42 kWh",
-        "range": "420 km",
-        "price": 1899900
+        "range": "420 km"
       },
       {
         "name": "Premium 42.0 kWh",
         "battery": "42 kWh",
-        "range": "420 km",
-        "price": 1999900
+        "range": "420 km"
       },
       {
         "name": "Executive (O) LR 51.4 kWh",
         "battery": "51.4 kWh",
-        "range": "510 km",
-        "price": 1999900
+        "range": "510 km"
       },
       {
         "name": "Premium 42.0 kWh Dual Tone",
         "battery": "42 kWh",
-        "range": "420 km",
-        "price": 2015500
+        "range": "420 km"
       },
       {
         "name": "Premium 42.0 kWh (HC)",
         "battery": "42 kWh",
-        "range": "420 km",
-        "price": 2073500
+        "range": "420 km"
       },
       {
         "name": "Premium 42.0 kWh Dual Tone (HC)",
         "battery": "42 kWh",
-        "range": "420 km",
-        "price": 2088500
+        "range": "420 km"
       },
       {
         "name": "Excellence 42.0 kWh",
         "battery": "42 kWh",
-        "range": "420 km",
-        "price": 2130500
+        "range": "420 km"
       },
       {
         "name": "Excellence Knight Edition 42.0 kWh",
         "battery": "42 kWh",
-        "range": "420 km",
-        "price": 2145400
+        "range": "420 km"
       },
       {
         "name": "Excellence 42.0 kWh Dual Tone",
         "battery": "42 kWh",
-        "range": "420 km",
-        "price": 2145500
+        "range": "420 km"
       },
       {
         "name": "Smart (O) LR 51.4 kWh",
         "battery": "51.4 kWh",
-        "range": "510 km",
-        "price": 2153700
+        "range": "510 km"
       },
       {
         "name": "Excellence Knight Edition 42.0 kWh Dual Tone",
         "battery": "42 kWh",
-        "range": "420 km",
-        "price": 2160400
+        "range": "420 km"
       },
       {
         "name": "Excellence 42.0 kWh (HC)",
         "battery": "42 kWh",
-        "range": "420 km",
-        "price": 2203500
+        "range": "420 km"
       },
       {
         "name": "Excellence Knight Edition 42.0 kWh (HC)",
         "battery": "42 kWh",
-        "range": "420 km",
-        "price": 2218400
+        "range": "420 km"
       },
       {
         "name": "Excellence 51.4 kWh Dual Tone",
         "battery": "51.4 kWh",
-        "range": "510 km",
-        "price": 2218500
+        "range": "510 km"
       },
       {
         "name": "Smart (O) LR 51.4 kWh (HC)",
         "battery": "51.4 kWh",
-        "range": "510 km",
-        "price": 2226700
+        "range": "510 km"
       },
       {
         "name": "Excellence Knight Edition 42.0 kWh Dual Tone (HC)",
         "battery": "42 kWh",
-        "range": "420 km",
-        "price": 2233400
+        "range": "420 km"
       },
       {
         "name": "Excellence LR 51.4 kWh",
         "battery": "51.4 kWh",
-        "range": "510 km",
-        "price": 2367200
+        "range": "510 km"
       },
       {
         "name": "Excellence LR Knight Edition 51.4 kWh",
         "battery": "51.4 kWh",
-        "range": "510 km",
-        "price": 2382100
+        "range": "510 km"
       },
       {
         "name": "Excellence LR 51.4 kWh Dual Tone",
         "battery": "51.4 kWh",
-        "range": "510 km",
-        "price": 2382200
+        "range": "510 km"
       },
       {
         "name": "Excellence LR 51.4 kWh Dual Tone Knight Edition",
         "battery": "51.4 kWh",
-        "range": "510 km",
-        "price": 2397100
+        "range": "510 km"
       },
       {
         "name": "Excellence LR 51.4 kWh Lounge Edition",
         "battery": "51.4 kWh",
-        "range": "510 km",
-        "price": 2434100
+        "range": "510 km"
       },
       {
         "name": "Excellence LR 51.4 kWh (HC)",
         "battery": "51.4 kWh",
-        "range": "510 km",
-        "price": 2440200
+        "range": "510 km"
       },
       {
         "name": "Excellence LR 51.4 kWh Dual Tone Lounge Edition",
         "battery": "51.4 kWh",
-        "range": "510 km",
-        "price": 2449100
+        "range": "510 km"
       },
       {
         "name": "Excellence LR Knight Edition 51.4 kWh (HC)",
         "battery": "51.4 kWh",
-        "range": "510 km",
-        "price": 2455100
+        "range": "510 km"
       },
       {
         "name": "Excellence LR 51.4 kWh Dual Tone (HC)",
         "battery": "51.4 kWh",
-        "range": "510 km",
-        "price": 2455200
+        "range": "510 km"
       },
       {
         "name": "Excellence LR 51.4 kWh Dual Tone (HC) Knight Edition",
         "battery": "51.4 kWh",
-        "range": "510 km",
-        "price": 2470100
+        "range": "510 km"
       },
       {
         "name": "Excellence LR Lounge Edition 51.4 kWh (HC)",
         "battery": "51.4 kWh",
-        "range": "510 km",
-        "price": 2507100
+        "range": "510 km"
       },
       {
         "name": "Excellence LR Lounge Edition 51.4 kWh Dual Tone (HC)",
         "battery": "51.4 kWh",
-        "range": "510 km",
-        "price": 2522100
+        "range": "510 km"
       }
     ],
     "images": [
@@ -8802,10 +8775,10 @@
         "sourceUrl": "https://www.carwale.com/hyundai-cars/creta-electric/"
       }
     ],
-    "priceMin": 1452852,
-    "priceMax": 2522100,
-    "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote.",
-    "priceChecked": "14 October 2026"
+    "priceMin": 1802800,
+    "priceMax": null,
+    "priceNote": "Hyundai India’s battery-inclusive ex-showroom starting price. Confirm the exact trim, paint and charger quote with Hyundai; other variant prices are not prefilled.",
+    "priceChecked": "21 December 2026"
   },
   {
     "slug": "hyundai-ioniq-5",
@@ -9463,11 +9436,13 @@
     "body": "Car",
     "range": "Confirm with seller",
     "battery": "59–79 kWh",
-    "price": "₹15.45 lakh – ₹27.70 lakh",
+    "price": "₹19.45 lakh – ₹26.95 lakh",
     "officialUrl": "https://www.carwale.com/mahindra-cars/be-6-sporteq/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/mahindra-cars/be-6-sporteq/"
+      "https://www.carwale.com/mahindra-cars/be-6-sporteq/",
+      "https://www.mahindraelectricsuv.com/faq.html",
+      "https://www.mahindraelectricsuv.com/press-releases/Mahindra-expands-BE-6-SPORTEQ-and-XEV-9S-portfolio.html"
     ],
     "benefits": [
       "Seating Capacity: 5.",
@@ -9484,121 +9459,104 @@
         "name": "One 59.0 kWh No Charger",
         "battery": "59 kWh",
         "range": "Confirm with seller",
-        "price": 1545000
+        "price": 1945000
       },
       {
         "name": "Two 59.0 kWh No Charger",
         "battery": "59 kWh",
-        "range": "Confirm with seller",
-        "price": 1695000
+        "range": "Confirm with seller"
       },
       {
         "name": "Three 59.0 kWh No Charger",
         "battery": "59 kWh",
-        "range": "Confirm with seller",
-        "price": 1795000
+        "range": "Confirm with seller"
       },
       {
         "name": "Three 70.0 kWh No Charger",
         "battery": "70 kWh",
-        "range": "Confirm with seller",
-        "price": 1845000
+        "range": "Confirm with seller"
       },
       {
         "name": "Three Plus 70.0 kWh No Charger",
         "battery": "70 kWh",
-        "range": "Confirm with seller",
-        "price": 1945000
+        "range": "Confirm with seller"
       },
       {
         "name": "FE 79.0 kWh No Charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller",
-        "price": 1945000
+        "range": "Confirm with seller"
       },
       {
         "name": "Three Plus 79.0 kWh No Charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller",
-        "price": 1995000
+        "range": "Confirm with seller"
       },
       {
         "name": "One 59.0 kWh 11.2kW Charger",
         "battery": "59 kWh",
-        "range": "Confirm with seller",
-        "price": 2020000
+        "range": "Confirm with seller"
       },
       {
         "name": "Two 59.0 kWh 11.2kW Charger",
         "battery": "59 kWh",
-        "range": "Confirm with seller",
-        "price": 2170000
+        "range": "Confirm with seller"
       },
       {
         "name": "FE Four 79.0 kWh No Charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller",
-        "price": 2195000
+        "range": "Confirm with seller"
       },
       {
         "name": "Four 79.0 kWh No Charger",
         "battery": "79 kWh",
         "range": "Confirm with seller",
-        "price": 2195000
+        "price": 2695000
       },
       {
         "name": "Launch Edition 79.0 kWh No Charger",
         "battery": "79 kWh",
         "range": "Confirm with seller",
-        "price": 2195000
+        "price": 2695000
       },
       {
         "name": "Three 59.0 kWh 11.2kW Charger",
         "battery": "59 kWh",
-        "range": "Confirm with seller",
-        "price": 2270000
+        "range": "Confirm with seller"
       },
       {
         "name": "Three 70.0 kWh 11.2kW Charger",
         "battery": "70 kWh",
-        "range": "Confirm with seller",
-        "price": 2370000
+        "range": "Confirm with seller"
       },
       {
         "name": "Three Plus 70.0 kWh 11.2kW Charger",
         "battery": "70 kWh",
-        "range": "Confirm with seller",
-        "price": 2470000
+        "range": "Confirm with seller"
       },
       {
         "name": "FE 79.0 kWh 11.2kW Charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller",
-        "price": 2520000
+        "range": "Confirm with seller"
       },
       {
         "name": "Three Plus 79.0 kWh 11.2kW Charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller",
-        "price": 2570000
+        "range": "Confirm with seller"
       },
       {
         "name": "FE Four 79.0 kWh 11.2kW Charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller",
-        "price": 2770000
+        "range": "Confirm with seller"
       },
       {
         "name": "Launch Edition 79.0 kWh 11.2kW Charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller",
-        "price": 2770000
+        "range": "Confirm with seller"
       },
       {
         "name": "Four 79.0 kWh 11.2kW Charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller",
-        "price": 2770000
+        "range": "Confirm with seller"
       }
     ],
     "images": [
@@ -9627,10 +9585,10 @@
         "sourceUrl": "https://www.carwale.com/mahindra-cars/be-6-sporteq/"
       }
     ],
-    "priceMin": 1545000,
-    "priceMax": 2770000,
-    "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote.",
-    "priceChecked": "14 October 2026"
+    "priceMin": 1945000,
+    "priceMax": 2695000,
+    "priceNote": "December battery-inclusive ex-showroom prices before optional charger. Mahindra lists ₹19.85–27.45 lakh from 1 January 2027, excluding wall charger and installation. Unverified trim quotes are not prefilled.",
+    "priceChecked": "21 December 2026"
   },
   {
     "slug": "mahindra-xev-9e",
@@ -9781,13 +9739,15 @@
     "name": "XEV 9S",
     "type": "car",
     "body": "Compact SUV",
-    "range": "Confirm with seller",
+    "range": "521–679 km (MIDC P1+P2)",
     "battery": "59–79 kWh",
-    "price": "₹16.63 lakh – ₹30.90 lakh",
+    "price": "₹21.40 lakh – ₹30.90 lakh",
     "officialUrl": "https://www.carwale.com/mahindra-cars/xev-9s/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/mahindra-cars/xev-9s/"
+      "https://www.carwale.com/mahindra-cars/xev-9s/",
+      "https://www.mahindraelectricsuv.com/faq.html",
+      "https://www.mahindraelectricsuv.com/press-releases/Mahindra-expands-BE-6-SPORTEQ-and-XEV-9S-portfolio.html"
     ],
     "benefits": [
       "Seating Capacity: 6 / 7.",
@@ -9795,129 +9755,69 @@
       "Drivetrain: RWD."
     ],
     "facts": [
-      "Specification examples refer to Pack One Above 59.0 kWh 7 STR No Charger. Other variants can have different equipment and performance.",
-      "The source lists 20 variants. Review the variant table and confirm the exact model year before booking."
+      "The December price table covers the configurations with the 11.2 kW charger. Prices for seven-seat and six-seat versions can differ.",
+      "See Mahindra’s separate 1 January 2027 table for the new ex-showroom prices and battery options."
     ],
     "availabilityNote": "Listed as available in CarWale’s India catalogue, checked 14 October 2026. Confirm local stock, variant and delivery dates.",
     "variants": [
       {
-        "name": "Pack One Above 59.0 kWh 7 STR No Charger",
-        "battery": "59 kWh",
-        "range": "Confirm with seller",
-        "price": 1663165
-      },
-      {
-        "name": "Pack One Above 79.0 kWh 7 STR No Charger",
-        "battery": "79 kWh",
-        "range": "Confirm with seller",
-        "price": 1762706
-      },
-      {
-        "name": "Pack Two Above 70.0 kWh 7 STR No Charger",
-        "battery": "70 kWh",
-        "range": "Confirm with seller",
-        "price": 2052936
-      },
-      {
-        "name": "Pack Two Above 79.0 kWh 7 STR No Charger",
-        "battery": "79 kWh",
-        "range": "Confirm with seller",
-        "price": 2092706
-      },
-      {
         "name": "Pack One Above 59.0 kWh 7 STR 11.2kW Charger",
         "battery": "59 kWh",
-        "range": "Confirm with seller",
+        "range": "521 km (MIDC P1+P2)",
         "price": 2140000
-      },
-      {
-        "name": "Pack Three 79.0 kWh 7 STR No Charger",
-        "battery": "79 kWh",
-        "range": "Confirm with seller",
-        "price": 2282706
       },
       {
         "name": "Pack One Above 79.0 kWh 7 STR 11.2kW Charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller",
+        "range": "679 km (MIDC P1+P2)",
         "price": 2340000
-      },
-      {
-        "name": "Pack Three Above 79.0 kWh 7 STR No Charger",
-        "battery": "79 kWh",
-        "range": "Confirm with seller",
-        "price": 2492706
-      },
-      {
-        "name": "Pack Two Above 70.0 kWh 6 STR No Charger",
-        "battery": "70 kWh",
-        "range": "Confirm with seller",
-        "price": 2525000
       },
       {
         "name": "Pack Two Above 70.0 kWh 7 STR 11.2kW Charger",
         "battery": "70 kWh",
-        "range": "Confirm with seller",
+        "range": "600 km (MIDC P1+P2)",
         "price": 2580000
       },
       {
         "name": "Pack Two Above 70.0 kWh 6 STR 11.2kW Charger",
         "battery": "70 kWh",
-        "range": "Confirm with seller",
+        "range": "600 km (MIDC P1+P2)",
         "price": 2600000
-      },
-      {
-        "name": "Pack Two Above 79.0 kWh 6 STR No Charger",
-        "battery": "79 kWh",
-        "range": "Confirm with seller",
-        "price": 2615000
       },
       {
         "name": "Pack Two Above 79.0 kWh 7 STR 11.2kW Charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller",
+        "range": "679 km (MIDC P1+P2)",
         "price": 2670000
       },
       {
         "name": "Pack Two Above 79.0 kWh 6 STR 11.2kW Charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller",
+        "range": "679 km (MIDC P1+P2)",
         "price": 2690000
-      },
-      {
-        "name": "Pack Three 79.0 kWh 6 STR No Charger",
-        "battery": "79 kWh",
-        "range": "Confirm with seller",
-        "price": 2805000
       },
       {
         "name": "Pack Three 79.0 kWh 7 STR 11.2kW Charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller",
-        "price": 2860000
+        "range": "679 km (MIDC P1+P2)",
+        "price": 2880000
       },
       {
         "name": "Pack Three 79.0 kWh 6 STR 11.2kW Charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller",
+        "range": "679 km (MIDC P1+P2)",
         "price": 2880000
-      },
-      {
-        "name": "Pack Three Above 79.0 kWh 6 STR No Charger",
-        "battery": "79 kWh",
-        "range": "Confirm with seller",
-        "price": 3015000
       },
       {
         "name": "Pack Three Above 79.0 kWh 7 STR 11.2kW Charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller",
+        "range": "679 km (MIDC P1+P2)",
         "price": 3070000
       },
       {
         "name": "Pack Three Above 79.0 kWh 6 STR 11.2kW Charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller",
+        "range": "679 km (MIDC P1+P2)",
         "price": 3090000
       }
     ],
@@ -9947,10 +9847,10 @@
         "sourceUrl": "https://www.carwale.com/mahindra-cars/xev-9s/"
       }
     ],
-    "priceMin": 1663165,
+    "priceMin": 2140000,
     "priceMax": 3090000,
-    "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote.",
-    "priceChecked": "14 October 2026"
+    "priceNote": "December battery-inclusive ex-showroom prices include the 11.2 kW charger. From 1 January 2027, Mahindra lists ₹22.35–30.85 lakh for seven-seat trims, excluding wall charger and installation.",
+    "priceChecked": "21 December 2026"
   },
   {
     "slug": "mahindra-xuv-3xo-ev",
@@ -10128,11 +10028,12 @@
     "body": "Compact SUV",
     "range": "440–543 km (listed; varies by variant)",
     "battery": "49–61 kWh",
-    "price": "₹13.61 lakh – ₹17.46 lakh",
+    "price": "₹16.19 lakh – ₹19.99 lakh",
     "officialUrl": "https://www.carwale.com/maruti-suzuki-cars/e-vitara/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/maruti-suzuki-cars/e-vitara/"
+      "https://www.carwale.com/maruti-suzuki-cars/e-vitara/",
+      "https://www.nexaexperience.com/e-vitara/price-in-new-delhi"
     ],
     "benefits": [
       "Seating Capacity: 5.",
@@ -10149,25 +10050,24 @@
         "name": "Delta 49.0 kWh",
         "battery": "49 kWh",
         "range": "440 km",
-        "price": 1361137
+        "price": 1619000
       },
       {
         "name": "Zeta 61.0 kWh",
         "battery": "61 kWh",
         "range": "543 km",
-        "price": 1513635
+        "price": 1794000
       },
       {
         "name": "Alpha 61.0 kWh",
         "battery": "61 kWh",
         "range": "543 km",
-        "price": 1724000
+        "price": 1999000
       },
       {
         "name": "Alpha 61.0 kWh Dual Tone",
         "battery": "61 kWh",
-        "range": "543 km",
-        "price": 1746000
+        "range": "543 km"
       }
     ],
     "images": [
@@ -10196,10 +10096,10 @@
         "sourceUrl": "https://www.carwale.com/maruti-suzuki-cars/e-vitara/"
       }
     ],
-    "priceMin": 1361137,
-    "priceMax": 1746000,
-    "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote. Available with Battery as a Service option - starting at Rs 10.99 Lakh, with an additional charge Rs 3.99/km battery rental charge.",
-    "priceChecked": "14 October 2026"
+    "priceMin": 1619000,
+    "priceMax": 1999000,
+    "priceNote": "New Delhi ex-showroom prices for standard colours with the battery included. Optional paint and separate battery-financing terms are not included.",
+    "priceChecked": "21 December 2026"
   },
   {
     "slug": "mercedes-benz-amg-eqs",
@@ -10840,13 +10740,14 @@
     "name": "Hector Tomahawk EV",
     "type": "car",
     "body": "Compact SUV",
-    "range": "517 km (listed; varies by variant)",
+    "range": "517 km (MIDC P1+P2)",
     "battery": "69.2 kWh",
-    "price": "₹16.74 lakh – ₹20.49 lakh",
+    "price": "₹20.25 lakh – ₹24.25 lakh",
     "officialUrl": "https://www.carwale.com/mg-cars/hector-tomahawk-ev/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/mg-cars/hector-tomahawk-ev/"
+      "https://www.carwale.com/mg-cars/hector-tomahawk-ev/",
+      "https://s7ap1.scene7.com/is/content/mgmotor/mgmotor/documents/MG%20Hector%20Tomahawk%20EV%20-%20Brochure.pdf#page=31"
     ],
     "benefits": [
       "Seating Capacity: 5 / 7.",
@@ -10862,26 +10763,26 @@
       {
         "name": "Excite 69.2 kWh 7 STR",
         "battery": "69.2 kWh",
-        "range": "517 km",
-        "price": 1674000
+        "range": "517 km (MIDC P1+P2)",
+        "price": 2024800
       },
       {
         "name": "Exclusive 69.2 kWh 7 STR",
         "battery": "69.2 kWh",
-        "range": "517 km",
-        "price": 1899000
+        "range": "517 km (MIDC P1+P2)",
+        "price": 2274800
       },
       {
         "name": "Essence 69.2 kWh 5 STR",
         "battery": "69.2 kWh",
-        "range": "517 km",
-        "price": 1999000
+        "range": "517 km (MIDC P1+P2)",
+        "price": 2374800
       },
       {
         "name": "Essence 69.2 kWh 7 STR",
         "battery": "69.2 kWh",
-        "range": "517 km",
-        "price": 2049000
+        "range": "517 km (MIDC P1+P2)",
+        "price": 2424800
       }
     ],
     "images": [
@@ -10910,10 +10811,10 @@
         "sourceUrl": "https://www.carwale.com/mg-cars/hector-tomahawk-ev/"
       }
     ],
-    "priceMin": 1674000,
-    "priceMax": 2049000,
-    "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote.",
-    "priceChecked": "14 October 2026"
+    "priceMin": 2024800,
+    "priceMax": 2424800,
+    "priceNote": "Battery-inclusive ex-showroom list from 1 November 2026; 7.4 kW wallbox and standard installation up to 10 m included. Dual-tone paint is ₹10,000 extra.",
+    "priceChecked": "21 December 2026"
   },
   {
     "slug": "mg-m9",
@@ -11896,13 +11797,14 @@
     "name": "Punch EV",
     "type": "car",
     "body": "Car",
-    "range": "355–468 km (listed; varies by variant)",
+    "range": "Up to 468 km (40 kWh, MIDC P1+P2)",
     "battery": "30–40 kWh",
-    "price": "₹8.17 lakh – ₹12.99 lakh",
+    "price": "₹9.79 lakh – ₹12.99 lakh",
     "officialUrl": "https://www.carwale.com/tata-cars/punch-ev/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/tata-cars/punch-ev/"
+      "https://www.carwale.com/tata-cars/punch-ev/",
+      "https://www.autocarindia.com/cars/tata/punch-ev/price-in-delhi"
     ],
     "benefits": [
       "Seating Capacity: 5.",
@@ -11918,37 +11820,37 @@
       {
         "name": "Smart 30.0 kWh",
         "battery": "30 kWh",
-        "range": "355 km",
-        "price": 817194
+        "range": "Confirm certified range with Tata",
+        "price": 979000
       },
       {
         "name": "Smart Plus 30.0 kWh",
         "battery": "30 kWh",
-        "range": "355 km",
+        "range": "Confirm certified range with Tata",
         "price": 1039000
       },
       {
         "name": "Smart Plus 40.0 kWh",
         "battery": "40 kWh",
-        "range": "468 km",
+        "range": "468 km (MIDC P1+P2)",
         "price": 1119000
       },
       {
         "name": "Adventure 40.0 kWh",
         "battery": "40 kWh",
-        "range": "468 km",
+        "range": "468 km (MIDC P1+P2)",
         "price": 1194000
       },
       {
         "name": "Empowered  40.0 kWh",
         "battery": "40 kWh",
-        "range": "468 km",
+        "range": "468 km (MIDC P1+P2)",
         "price": 1269000
       },
       {
         "name": "Empowered Plus S 40.0 kWh",
         "battery": "40 kWh",
-        "range": "468 km",
+        "range": "468 km (MIDC P1+P2)",
         "price": 1299000
       }
     ],
@@ -11978,10 +11880,10 @@
         "sourceUrl": "https://www.carwale.com/tata-cars/punch-ev/"
       }
     ],
-    "priceMin": 817194,
+    "priceMin": 979000,
     "priceMax": 1299000,
-    "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote. Available with Battery as a Service option - costs approx. Rs 3.2 Lakh less, with an additional charge Rs 2.6/km battery rental charge.",
-    "priceChecked": "14 October 2026"
+    "priceNote": "December New Delhi battery-inclusive ex-showroom reference. Separate battery financing, offers and January revisions are not included.",
+    "priceChecked": "21 December 2026"
   },
   {
     "slug": "tata-sierra-ev",
@@ -13024,5 +12926,70 @@
         "sourceUrl": "https://www.bajajauto.com/three-wheelers/wego/wego-p50"
       }
     ]
+  },
+  {
+    "slug": "mercedes-benz-glc-electric",
+    "brand": "Mercedes-Benz",
+    "name": "GLC Electric",
+    "type": "car",
+    "body": "SUV",
+    "range": "Up to 711 km (WLTP)",
+    "battery": "94 kWh (usable)",
+    "price": "₹78.50 lakh",
+    "officialUrl": "https://www.mercedes-benz.co.in/passengercars/models/suv/glc-electric/overview.html",
+    "sourceLabel": "Mercedes-Benz India",
+    "sources": [
+      "https://www.mercedes-benz.co.in/passengercars/models/electric.html",
+      "https://www.mercedes-benz.co.in/passengercars/brand/all-new-electric-glc.html",
+      "https://www.mercedes-benz.co.in/passengercars/models/suv.html"
+    ],
+    "benefits": [
+      "Dual-motor all-wheel drive with 360 kW and 800 Nm."
+    ],
+    "facts": [
+      "The manufacturer quotes up to 330 kW DC on a compatible charging station of at least 800 V.",
+      "The listed 10–80% time is about 22 minutes under suitable conditions; ordinary chargers may take longer.",
+      "Gallery photographs show the electric GLC outside India. Confirm the equipment of the local car."
+    ],
+    "availabilityNote": "Launched on 4 November 2026. Check delivery timing with a Mercedes-Benz franchise partner.",
+    "variants": [
+      {
+        "name": "400 4MATIC Electric",
+        "battery": "94 kWh (usable)",
+        "range": "Up to 711 km (WLTP)",
+        "price": 7850000
+      }
+    ],
+    "images": [
+      {
+        "path": "/assets/vehicles/mercedes-benz-glc-electric/1.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mercedes-Benz_GLC_400_4MATIC_mit_EQ-Technologie_AMG_Line_%28X_540%29_%E2%80%93_f_12042026.jpg",
+        "alt": "Mercedes-Benz GLC 400 4MATIC Electric front three-quarter view",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLC_400_4MATIC_mit_EQ-Technologie_AMG_Line_%28X_540%29_%E2%80%93_f_12042026.jpg",
+        "credit": {
+          "author": "M 93",
+          "license": "CC BY-SA 3.0 de",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+          "changes": "Resized for the web"
+        }
+      },
+      {
+        "path": "/assets/vehicles/mercedes-benz-glc-electric/2.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Mercedes-Benz_GLC_with_EQ_Technology_IAA_2025_DSC_1870.jpg",
+        "alt": "Mercedes-Benz electric GLC at IAA 2025",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLC_with_EQ_Technology_IAA_2025_DSC_1870.jpg",
+        "credit": {
+          "author": "Alexander-93",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "changes": "Resized for the web"
+        }
+      }
+    ],
+    "priceMin": 7850000,
+    "priceMax": 7850000,
+    "priceNote": "Manufacturer-listed starting price for the electric GLC; confirm local ex-showroom and on-road quotes.",
+    "priceChecked": "21 December 2026",
+    "verifiedOn": "2026-12-21"
   }
 ]

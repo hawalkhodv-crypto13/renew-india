@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "stories": [
+    {
+      "id": "mnre-almm-list-ii-net-metering-january-2027",
+      "title": "India keeps the January solar-cell sourcing deadline",
+      "date": "2026-12-16",
+      "categories": [
+        "Solar",
+        "Government schemes"
+      ],
+      "source": "Ministry of New and Renewable Energy",
+      "url": "https://mnre.gov.in/static/uploads/2026/12/73b53fd0821e88221b88f0d1e32eb0e8.pdf",
+      "summary": "Net-metered and open-access projects commissioned from 1 January generally need cells from the approved list.",
+      "detail": "Some already-committed projects may request case-by-case relief. Applicants must meet the relevant 31 December evidence conditions and apply to NISE by 15 January. This is not a general extension. The order does not lift domestic-content requirements for households claiming PM Surya Ghar assistance or reopen direct applications.",
+      "featured": false
+    },
+    {
+      "id": "mahindra-be6-xev9s-january-price-tables",
+      "title": "Mahindra publishes January prices for the BE 6 SPORTEQ and XEV 9S",
+      "date": "2026-12-07",
+      "categories": [
+        "EVs"
+      ],
+      "source": "Mahindra Electric Origin SUVs",
+      "url": "https://www.mahindraelectricsuv.com/press-releases/Mahindra-expands-BE-6-SPORTEQ-and-XEV-9S-portfolio.html",
+      "summary": "The new price tables take effect on 1 January 2027 and exclude the wall charger and installation.",
+      "detail": "Mahindra lists the BE 6 SPORTEQ at ₹19.85–27.45 lakh and seven-seat XEV 9S at ₹22.35–30.85 lakh ex-showroom under the new tables. Select XEV 9S variants offer six seats for an additional ₹20,000. These are January figures, not December quotes or battery-finance entry prices.",
+      "featured": false
+    },
     {
       "id": "pm-surya-ghar-pauses-fresh-direct-applications",
       "title": "PM Surya Ghar pauses fresh direct household applications",
