@@ -1,6 +1,73 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "stories": [
+    {
+      "id": "delhi-commercial-ev-registration-january-2027",
+      "title": "Delhi’s January EV registration rule covers new three-wheelers and light goods carriers",
+      "date": "2026-12-21",
+      "categories": [
+        "EVs",
+        "Government schemes"
+      ],
+      "source": "MoEFCC / PIB parliamentary reply",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2352365&lang=2&reg=48",
+      "summary": "A parliamentary reply confirms the previously notified commercial vehicle registration deadlines.",
+      "detail": "From 1 January 2027, new L5 passenger and goods three-wheeler registrations in Delhi are electric-only. The same date applies to restrictions on registering new petrol, diesel and CNG N1 light goods vehicles up to 3.5 tonnes. This does not cancel existing registrations or ban private combustion cars. Other NCR districts have separate phase-in dates.",
+      "featured": true
+    },
+    {
+      "id": "bharat-ncap-three-year-report-2026",
+      "title": "Bharat NCAP previews a new 100-point safety rating",
+      "date": "2026-12-17",
+      "categories": [
+        "EVs"
+      ],
+      "source": "Bharat NCAP / Central Institute of Road Transport",
+      "url": "https://www.bncap.in/wp-content/uploads/2026/12/Three-Years-of-Bharat-NCAP-A-Report.pdf",
+      "summary": "The programme report counts 41 published voluntary ratings, including 13 electric assessments.",
+      "detail": "A revised protocol proposed for October 2027 would use a combined 100-point score, with separate points for people outside the vehicle and for post-crash protection. It remains subject to final notification. Check each current rating’s official fact sheet for the exact vehicle generation and variants covered; do not assume every version or related model has the same rating.",
+      "featured": true
+    },
+    {
+      "id": "jsw-combat-phev-test-drive-rollout",
+      "title": "JSW schedules Combat plug-in hybrid test drives",
+      "date": "2026-12-07",
+      "categories": [
+        "EVs"
+      ],
+      "source": "JSW Motors",
+      "url": "https://www.jsw.in/newsroom/press-releases/jsw-motors-debuts-as-new-energy-car-brand/",
+      "summary": "The company announced test drives from 21 December, subject to availability.",
+      "detail": "The Combat is a plug-in hybrid, not a battery-only EV. JSW claims 89 km on electric power and more than 1,100 km with fuel and battery combined. These figures are not comparable ranges. Confirm local dealer slots; this announcement does not establish any particular showroom’s availability.",
+      "featured": false
+    },
+    {
+      "id": "denza-india-d9-z9gt-launch",
+      "title": "Denza introduces the electric D9 and Z9GT in India",
+      "date": "2026-11-13",
+      "categories": [
+        "EVs"
+      ],
+      "source": "Denza India brochure and model information",
+      "url": "https://www.denza.com/in/car/z9gt",
+      "summary": "The electric D9 MPV is listed at ₹90 lakh and the Z9GT at ₹1.568 crore ex-showroom.",
+      "detail": "Denza’s India D9 brochure lists 730 km NEDC and 608 km WLTC for the same 115.07 kWh battery. The Z9GT is listed at 670 km NEDC. These are standardised claims, not observed driving ranges, and local stock is unconfirmed.",
+      "featured": false
+    },
+    {
+      "id": "tamil-nadu-public-ev-charging-connection-support",
+      "title": "Tamil Nadu sanctions support for public charging connections",
+      "date": "2026-11-24",
+      "categories": [
+        "EVs",
+        "Government schemes"
+      ],
+      "source": "Tamil Nadu Energy Department, G.O. 133",
+      "url": "https://cms.tn.gov.in/cms_migrated/document/GO/ed_e_133_2026.pdf#page=3",
+      "summary": "Eligible operators can receive 25% of electricity-connection development charges, up to ₹10 lakh per public station.",
+      "detail": "The support is reimbursed after installation and commissioning, subject to verification. It does not cover 25% of every hardware purchase. The order sanctions ₹50 crore for FY 2026–27; the separate 20,000-station target covers five years and is not a count of open stations.",
+      "featured": false
+    },
     {
       "id": "mnre-almm-list-ii-net-metering-january-2027",
       "title": "India keeps the January solar-cell sourcing deadline",

@@ -4994,13 +4994,14 @@
     "name": "S1 Z",
     "type": "scooter",
     "body": "Scooters",
-    "range": "179–301 km (listed; varies by variant)",
+    "range": "179–301 km (IDC)",
     "battery": "3.1–5.1 kWh",
     "price": "₹79,999 – ₹99,999",
-    "officialUrl": "https://www.bikewale.com/ola-bikes/s1-z/",
-    "sourceLabel": "BikeWale",
+    "officialUrl": "https://www.olaelectric.com/s1-z",
+    "sourceLabel": "Ola Electric",
     "sources": [
-      "https://www.bikewale.com/ola-bikes/s1-z/"
+      "https://www.bikewale.com/ola-bikes/s1-z/",
+      "https://www.olaelectric.com/s1-z"
     ],
     "benefits": [
       "Top Speed: 70 kmph.",
@@ -5011,18 +5012,18 @@
       "Specification examples refer to 3.1 kWh. Other variants can have different equipment and performance.",
       "The source lists 2 variants. Review the variant table and confirm the exact model year before booking."
     ],
-    "availabilityNote": "Listed as available in BikeWale’s India catalogue, checked 14 October 2026. Confirm local stock, variant and delivery dates.",
+    "availabilityNote": "Manufacturer lists reservations with an April 2027 delivery estimate for both versions. Confirm the final price and delivery date; local stock is not verified.",
     "variants": [
       {
         "name": "3.1 kWh",
         "battery": "3.1 kWh",
-        "range": "179 km",
+        "range": "179 km (IDC)",
         "price": 79999
       },
       {
         "name": "5.1 kWh",
         "battery": "5.1 kWh",
-        "range": "301 km",
+        "range": "301 km (IDC)",
         "price": 99999
       }
     ],
@@ -5048,8 +5049,8 @@
     ],
     "priceMin": 79999,
     "priceMax": 99999,
-    "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote.",
-    "priceChecked": "14 October 2026"
+    "priceNote": "Introductory prices. Reservations only; Ola currently lists April 2027 delivery for both packs, subject to change.",
+    "priceChecked": "22 December 2026"
   },
   {
     "slug": "opg-mobility-faast-f2b",
@@ -6308,13 +6309,15 @@
     "name": "E Access",
     "type": "scooter",
     "body": "Scooters",
-    "range": "95 km (listed; varies by variant)",
-    "battery": "3.07 kWh",
-    "price": "₹1.91 lakh",
-    "officialUrl": "https://www.bikewale.com/suzuki-bikes/e-access/",
-    "sourceLabel": "BikeWale",
+    "range": "95 km (AIS-040)",
+    "battery": "3.072 kWh LFP",
+    "price": "₹1.75 lakh (Delhi)",
+    "officialUrl": "https://www.suzukimotorcycle.co.in/product-details/e-access",
+    "sourceLabel": "Suzuki Motorcycle India",
     "sources": [
-      "https://www.bikewale.com/suzuki-bikes/e-access/"
+      "https://www.bikewale.com/suzuki-bikes/e-access/",
+      "https://www.suzukimotorcycle.co.in/product-details/e-access",
+      "https://www.suzukimotorcycle.co.in/product-details/e-access/price-in-delhi"
     ],
     "benefits": [
       "Top Speed: 71 kmph.",
@@ -6329,9 +6332,8 @@
     "variants": [
       {
         "name": "Standard",
-        "battery": "3.07 kWh",
-        "range": "95 km",
-        "price": 190771
+        "battery": "3.072 kWh LFP",
+        "range": "95 km (AIS-040)"
       }
     ],
     "images": [
@@ -6360,10 +6362,11 @@
         "sourceUrl": "https://www.bikewale.com/suzuki-bikes/e-access/"
       }
     ],
-    "priceMin": 190771,
-    "priceMax": 190771,
-    "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote.",
-    "priceChecked": "14 October 2026"
+    "priceMin": 175200,
+    "priceMax": 175200,
+    "priceNote": "₹1,75,200 Delhi ex-showroom reference. Enter a local ex-showroom quote in the estimator for the chosen registration city.",
+    "priceChecked": "22 December 2026",
+    "estimatorPrice": 0
   },
   {
     "slug": "tvs-iqube",
@@ -7502,16 +7505,17 @@
   {
     "slug": "audi-e-tron-gt",
     "brand": "Audi",
-    "name": "e-tron GT",
+    "name": "e-tron GT (historical)",
     "type": "car",
     "body": "Sedan",
     "range": "388–401 km (listed; varies by variant)",
     "battery": "93.4 kWh",
-    "price": "₹171.57 lakh – ₹195.29 lakh",
+    "price": "No current list price",
     "officialUrl": "https://www.carwale.com/audi-cars/e-tron-gt/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/audi-cars/e-tron-gt/"
+      "https://www.carwale.com/audi-cars/e-tron-gt/",
+      "https://www.audi.in/en/models/"
     ],
     "benefits": [
       "Transmission Type: Automatic.",
@@ -7520,21 +7524,20 @@
     ],
     "facts": [
       "Specification examples refer to S. Other variants can have different equipment and performance.",
-      "The source lists 2 variants. Review the variant table and confirm the exact model year before booking."
+      "The source lists 2 variants. Review the variant table and confirm the exact model year before booking.",
+      "The gallery and specifications are retained for reference for the original model; confirm the exact model year and vehicle condition when buying used."
     ],
-    "availabilityNote": "Listed as available in CarWale’s India catalogue, checked 14 October 2026. Confirm local stock, variant and delivery dates.",
+    "availabilityNote": "Audi India’s current model listing does not include this electric vehicle. Local unsold or used stock has not been confirmed.",
     "variants": [
       {
         "name": "S",
         "battery": "93.4 kWh",
-        "range": "388 km",
-        "price": 17157000
+        "range": "388 km"
       },
       {
         "name": "RS",
         "battery": "93.4 kWh",
-        "range": "401 km",
-        "price": 19529000
+        "range": "401 km"
       }
     ],
     "images": [
@@ -7563,24 +7566,26 @@
         "sourceUrl": "https://www.carwale.com/audi-cars/e-tron-gt/"
       }
     ],
-    "priceMin": 17157000,
-    "priceMax": 19529000,
-    "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote.",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": "Historical model; not in Audi India’s current new-car line-up. This is not a current new-car quote.",
     "priceChecked": "14 October 2026"
   },
   {
     "slug": "audi-e-tron-sportback",
     "brand": "Audi",
-    "name": "e-tron Sportback",
+    "name": "e-tron Sportback (historical)",
     "type": "car",
     "body": "Car",
     "range": "484 km (listed; varies by variant)",
     "battery": "95 kWh",
-    "price": "₹120.24 lakh – ₹126.24 lakh",
+    "price": "No current list price",
     "officialUrl": "https://www.carwale.com/audi-cars/e-tron-sportback/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/audi-cars/e-tron-sportback/"
+      "https://www.carwale.com/audi-cars/e-tron-sportback/",
+      "https://www.audi.in/en/models/",
+      "https://myaudi.in/en/news/0/2237/Field-Campaign-%E2%80%93-46P7-Checking-Brake-Servo"
     ],
     "benefits": [
       "Transmission Type: Automatic.",
@@ -7589,21 +7594,21 @@
     ],
     "facts": [
       "Specification examples refer to 55. Other variants can have different equipment and performance.",
-      "The source lists 2 variants. Review the variant table and confirm the exact model year before booking."
+      "The source lists 2 variants. Review the variant table and confirm the exact model year before booking.",
+      "The gallery and specifications are retained for reference for the original model; confirm the exact model year and vehicle condition when buying used.",
+      "Audi India lists field campaign 46P7 for selected vehicles built between 2 February 2018 and 11 June 2024. Ask an authorised Audi service centre to check the VIN and campaign completion; inspection and any required corrective work are free."
     ],
-    "availabilityNote": "Listed as available in CarWale’s India catalogue, checked 14 October 2026. Confirm local stock, variant and delivery dates.",
+    "availabilityNote": "Audi India’s current model listing does not include this electric vehicle. Local unsold or used stock has not been confirmed.",
     "variants": [
       {
         "name": "55",
         "battery": "95 kWh",
-        "range": "484 km",
-        "price": 12024000
+        "range": "484 km"
       },
       {
         "name": "55 Technology",
         "battery": "95 kWh",
-        "range": "484 km",
-        "price": 12624000
+        "range": "484 km"
       }
     ],
     "images": [
@@ -7632,24 +7637,26 @@
         "sourceUrl": "https://www.carwale.com/audi-cars/e-tron-sportback/"
       }
     ],
-    "priceMin": 12024000,
-    "priceMax": 12624000,
-    "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote.",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": "Historical model; not in Audi India’s current new-car line-up. This is not a current new-car quote.",
     "priceChecked": "14 October 2026"
   },
   {
     "slug": "audi-e-tron",
     "brand": "Audi",
-    "name": "e-tron",
+    "name": "e-tron (historical)",
     "type": "car",
     "body": "Car",
     "range": "379–484 km (listed; varies by variant)",
     "battery": "71–95 kWh",
-    "price": "₹102.16 lakh – ₹124.63 lakh",
+    "price": "No current list price",
     "officialUrl": "https://www.carwale.com/audi-cars/e-tron/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/audi-cars/e-tron/"
+      "https://www.carwale.com/audi-cars/e-tron/",
+      "https://www.audi.in/en/models/",
+      "https://myaudi.in/en/news/0/2237/Field-Campaign-%E2%80%93-46P7-Checking-Brake-Servo"
     ],
     "benefits": [
       "Transmission Type: Automatic.",
@@ -7658,27 +7665,26 @@
     ],
     "facts": [
       "Specification examples refer to 50. Other variants can have different equipment and performance.",
-      "The source lists 3 variants. Review the variant table and confirm the exact model year before booking."
+      "The source lists 3 variants. Review the variant table and confirm the exact model year before booking.",
+      "The gallery and specifications are retained for reference for the original model; confirm the exact model year and vehicle condition when buying used.",
+      "Audi India lists field campaign 46P7 for selected vehicles built between 2 February 2018 and 11 June 2024. Ask an authorised Audi service centre to check the VIN and campaign completion; inspection and any required corrective work are free."
     ],
-    "availabilityNote": "Listed as available in CarWale’s India catalogue, checked 14 October 2026. Confirm local stock, variant and delivery dates.",
+    "availabilityNote": "Audi India’s current model listing does not include this electric vehicle. Local unsold or used stock has not been confirmed.",
     "variants": [
       {
         "name": "50",
         "battery": "71 kWh",
-        "range": "379 km",
-        "price": 10216000
+        "range": "379 km"
       },
       {
         "name": "55",
         "battery": "95 kWh",
-        "range": "484 km",
-        "price": 11863000
+        "range": "484 km"
       },
       {
         "name": "55 Technology",
         "battery": "95 kWh",
-        "range": "484 km",
-        "price": 12463000
+        "range": "484 km"
       }
     ],
     "images": [
@@ -7707,24 +7713,26 @@
         "sourceUrl": "https://www.carwale.com/audi-cars/e-tron/"
       }
     ],
-    "priceMin": 10216000,
-    "priceMax": 12463000,
-    "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote.",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": "Historical model; not in Audi India’s current new-car line-up. This is not a current new-car quote.",
     "priceChecked": "14 October 2026"
   },
   {
     "slug": "audi-q8-e-tron",
     "brand": "Audi",
-    "name": "Q8 e-tron",
+    "name": "Q8 e-tron (historical)",
     "type": "car",
     "body": "Car",
     "range": "491–582 km (listed; varies by variant)",
     "battery": "95–114 kWh",
-    "price": "₹114.73 lakh – ₹127.13 lakh",
+    "price": "No current list price",
     "officialUrl": "https://www.carwale.com/audi-cars/q8-e-tron/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/audi-cars/q8-e-tron/"
+      "https://www.carwale.com/audi-cars/q8-e-tron/",
+      "https://www.audi.in/en/models/",
+      "https://myaudi.in/en/news/0/2237/Field-Campaign-%E2%80%93-46P7-Checking-Brake-Servo"
     ],
     "benefits": [
       "Transmission Type: Automatic.",
@@ -7733,21 +7741,21 @@
     ],
     "facts": [
       "Specification examples refer to 50. Other variants can have different equipment and performance.",
-      "The source lists 2 variants. Review the variant table and confirm the exact model year before booking."
+      "The source lists 2 variants. Review the variant table and confirm the exact model year before booking.",
+      "The gallery and specifications are retained for reference for the original model; confirm the exact model year and vehicle condition when buying used.",
+      "Audi India lists field campaign 46P7 for selected vehicles built between 2 February 2018 and 11 June 2024. Ask an authorised Audi service centre to check the VIN and campaign completion; inspection and any required corrective work are free."
     ],
-    "availabilityNote": "Listed as available in CarWale’s India catalogue, checked 14 October 2026. Confirm local stock, variant and delivery dates.",
+    "availabilityNote": "Audi India’s current model listing does not include this electric vehicle. Local unsold or used stock has not been confirmed.",
     "variants": [
       {
         "name": "50",
         "battery": "95 kWh",
-        "range": "491 km",
-        "price": 11473000
+        "range": "491 km"
       },
       {
         "name": "55",
         "battery": "114 kWh",
-        "range": "582 km",
-        "price": 12713000
+        "range": "582 km"
       }
     ],
     "images": [
@@ -7776,24 +7784,26 @@
         "sourceUrl": "https://www.carwale.com/audi-cars/q8-e-tron/"
       }
     ],
-    "priceMin": 11473000,
-    "priceMax": 12713000,
-    "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote.",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": "Historical model; not in Audi India’s current new-car line-up. This is not a current new-car quote.",
     "priceChecked": "14 October 2026"
   },
   {
     "slug": "audi-q8-sportback-e-tron",
     "brand": "Audi",
-    "name": "Q8 Sportback e-tron",
+    "name": "Q8 Sportback e-tron (historical)",
     "type": "car",
     "body": "Car",
     "range": "Confirm with seller",
     "battery": "95–114 kWh",
-    "price": "₹119.23 lakh – ₹131.63 lakh",
+    "price": "No current list price",
     "officialUrl": "https://www.carwale.com/audi-cars/q8-sportback-e-tron/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/audi-cars/q8-sportback-e-tron/"
+      "https://www.carwale.com/audi-cars/q8-sportback-e-tron/",
+      "https://www.audi.in/en/models/",
+      "https://myaudi.in/en/news/0/2237/Field-Campaign-%E2%80%93-46P7-Checking-Brake-Servo"
     ],
     "benefits": [
       "Transmission Type: Automatic.",
@@ -7802,21 +7812,21 @@
     ],
     "facts": [
       "Specification examples refer to 50. Other variants can have different equipment and performance.",
-      "The source lists 2 variants. Review the variant table and confirm the exact model year before booking."
+      "The source lists 2 variants. Review the variant table and confirm the exact model year before booking.",
+      "The gallery and specifications are retained for reference for the original model; confirm the exact model year and vehicle condition when buying used.",
+      "Audi India lists field campaign 46P7 for selected vehicles built between 2 February 2018 and 11 June 2024. Ask an authorised Audi service centre to check the VIN and campaign completion; inspection and any required corrective work are free."
     ],
-    "availabilityNote": "Listed as available in CarWale’s India catalogue, checked 14 October 2026. Confirm local stock, variant and delivery dates.",
+    "availabilityNote": "Audi India’s current model listing does not include this electric vehicle. Local unsold or used stock has not been confirmed.",
     "variants": [
       {
         "name": "50",
         "battery": "95 kWh",
-        "range": "Confirm with seller",
-        "price": 11923000
+        "range": "Confirm with seller"
       },
       {
         "name": "55",
         "battery": "114 kWh",
-        "range": "Confirm with seller",
-        "price": 13163000
+        "range": "Confirm with seller"
       }
     ],
     "images": [
@@ -7845,9 +7855,9 @@
         "sourceUrl": "https://www.carwale.com/audi-cars/q8-sportback-e-tron/"
       }
     ],
-    "priceMin": 11923000,
-    "priceMax": 13163000,
-    "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote.",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": "Historical model; not in Audi India’s current new-car line-up. This is not a current new-car quote.",
     "priceChecked": "14 October 2026"
   },
   {
@@ -9134,13 +9144,15 @@
     "name": "Syros EV",
     "type": "car",
     "body": "Car",
-    "range": "443–526 km (listed; varies by variant)",
+    "range": "443–526 km (MIDC Part 1+2)",
     "battery": "42–51.4 kWh",
-    "price": "₹10.76 lakh – ₹20.00 lakh",
-    "officialUrl": "https://www.carwale.com/kia-cars/syros-ev/",
-    "sourceLabel": "CarWale",
+    "price": "₹13.50 lakh – ₹20.00 lakh",
+    "officialUrl": "https://www.kia.com/in/our-vehicles/syros-ev/specs/compare-trims.html",
+    "sourceLabel": "Kia India",
     "sources": [
-      "https://www.carwale.com/kia-cars/syros-ev/"
+      "https://www.carwale.com/kia-cars/syros-ev/",
+      "https://www.kia.com/in/our-vehicles/syros-ev/specs/compare-trims.html",
+      "https://www.kia.com/content/dam/kia2/in/en/images/our-vehicles/syros_ev/brochure/Kia_Syros_EV_Brochure_Desktop2026.pdf#page=11"
     ],
     "benefits": [
       "Seating Capacity: 5.",
@@ -9156,43 +9168,43 @@
       {
         "name": "HTK 42.0 kWh",
         "battery": "42 kWh",
-        "range": "443 km",
-        "price": 1075692
+        "range": "443 km (MIDC Part 1+2)",
+        "price": 1349900
       },
       {
         "name": "HTK+  42.0 kWh",
         "battery": "42 kWh",
-        "range": "443 km",
+        "range": "443 km (MIDC Part 1+2)",
         "price": 1499900
       },
       {
         "name": "HTX 42.0 kWh",
         "battery": "42 kWh",
-        "range": "443 km",
+        "range": "443 km (MIDC Part 1+2)",
         "price": 1599900
       },
       {
         "name": "HTK+ ER  51.4 kWh",
         "battery": "51.4 kWh",
-        "range": "526 km",
+        "range": "526 km (MIDC Part 1+2)",
         "price": 1699900
       },
       {
         "name": "HTX ER  51.4 kWh",
         "battery": "51.4 kWh",
-        "range": "526 km",
+        "range": "526 km (MIDC Part 1+2)",
         "price": 1799900
       },
       {
         "name": "HTX+ ER  51.4 kWh",
         "battery": "51.4 kWh",
-        "range": "526 km",
+        "range": "526 km (MIDC Part 1+2)",
         "price": 1949900
       },
       {
         "name": "X-Line ER 51.4 kWh",
         "battery": "51.4 kWh",
-        "range": "526 km",
+        "range": "526 km (MIDC Part 1+2)",
         "price": 1999900
       }
     ],
@@ -9222,10 +9234,10 @@
         "sourceUrl": "https://www.carwale.com/kia-cars/syros-ev/"
       }
     ],
-    "priceMin": 1075692,
+    "priceMin": 1349900,
     "priceMax": 1999900,
-    "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote.",
-    "priceChecked": "14 October 2026"
+    "priceNote": "Manufacturer-listed battery-inclusive ex-showroom prices; separate battery-financing options are not included.",
+    "priceChecked": "22 December 2026"
   },
   {
     "slug": "lexus-es-500e",
@@ -9596,14 +9608,15 @@
     "name": "XEV 9e (outgoing)",
     "type": "car",
     "body": "Car",
-    "range": "542–656 km (listed; varies by variant)",
+    "range": "522–656 km (MIDC P1+P2, outgoing model)",
     "battery": "59–79 kWh",
     "price": "No current list price",
     "officialUrl": "https://www.carwale.com/mahindra-cars/xev-9e/",
     "sourceLabel": "CarWale",
     "sources": [
       "https://www.carwale.com/mahindra-cars/xev-9e/",
-      "https://www.mahindraelectricsuv.com/press-releases/Mahindra-introduces-an-all-new-series-XEV-9e-STILUXE.html"
+      "https://www.mahindraelectricsuv.com/press-releases/Mahindra-introduces-an-all-new-series-XEV-9e-STILUXE.html",
+      "https://www.mahindraelectricsuv.com/faq.html"
     ],
     "benefits": [
       "Seating Capacity: 5.",
@@ -9612,94 +9625,90 @@
     ],
     "facts": [
       "Specification examples refer to Pack One 59.0 kWh No Charger. Other variants can have different equipment and performance.",
-      "The variant table describes the outgoing range. See Mahindra’s December 2026 announcement for its replacement."
+      "The variant table describes the outgoing range. See Mahindra’s December 2026 announcement for its replacement.",
+      "Mahindra’s legacy FAQ lists 522 km for 59 kWh and 656 km for 79 kWh. The charger option does not change the traction battery. These figures are not the STILUXE specifications."
     ],
     "availabilityNote": "Historical model record, not a current offer. The specifications and photos below show the outgoing XEV 9e, not STILUXE.",
     "variants": [
       {
         "name": "Pack One 59.0 kWh No Charger",
         "battery": "59 kWh",
-        "range": "Confirm with seller"
+        "range": "522 km (MIDC P1+P2)"
       },
       {
         "name": "Pack Two 79.0 kWh No Charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller"
+        "range": "656 km (MIDC P1+P2)"
       },
       {
         "name": "Pack One 59.0 kWh 7.2kW Charger",
         "battery": "59 kWh",
-        "range": "Confirm with seller"
+        "range": "522 km (MIDC P1+P2)"
       },
       {
         "name": "Pack One 59.0 kWh 11.2kW Charger",
         "battery": "59 kWh",
-        "range": "Confirm with seller"
+        "range": "522 km (MIDC P1+P2)"
       },
       {
         "name": "Cineluxe Edition  79.0 kWh No Charger",
         "battery": "79 kWh",
-        "range": "656 km"
+        "range": "656 km (MIDC P1+P2)"
       },
       {
         "name": "Pack Two 59.0 kWh No Charger",
         "battery": "59 kWh",
-        "range": "Confirm with seller"
+        "range": "522 km (MIDC P1+P2)"
       },
       {
         "name": "Pack Two 59.0 kWh 7.2kW Charger",
         "battery": "59 kWh",
-        "range": "Confirm with seller"
+        "range": "522 km (MIDC P1+P2)"
       },
       {
         "name": "Pack Three 79.0 kWh No Charger",
         "battery": "79 kWh",
-        "range": "656 km"
+        "range": "656 km (MIDC P1+P2)"
       },
       {
         "name": "Pack Two 59.0 kWh 11.2kW Charger",
         "battery": "59 kWh",
-        "range": "Confirm with seller"
+        "range": "522 km (MIDC P1+P2)"
       },
       {
         "name": "Pack Two 79.0 kWh 7.2kW Charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller"
+        "range": "656 km (MIDC P1+P2)"
       },
       {
         "name": "Pack Two 79.0 kWh 11.2kW Charger",
         "battery": "79 kWh",
-        "range": "Confirm with seller"
-      },
-      {
-        "name": "Pack Three 59.0 kWh No Charger",
-        "battery": "59 kWh",
-        "range": "542 km"
+        "range": "656 km (MIDC P1+P2)"
       },
       {
         "name": "Pack Three Select 59.0 kWh 7.2kW Charger",
         "battery": "59 kWh",
-        "range": "542 km"
+        "range": "522 km (MIDC P1+P2)"
       },
       {
         "name": "Pack Three Select 59.0 kWh 11.2kW Charger",
-        "battery": "79 kWh",
-        "range": "656 km"
+        "battery": "59 kWh",
+        "range": "522 km (MIDC P1+P2)"
       },
       {
         "name": "Cineluxe Edition  79.0 kWh 11.2kW Charger",
         "battery": "79 kWh",
-        "range": "656 km"
+        "range": "656 km (MIDC P1+P2)"
       },
       {
         "name": "Pack Three 79.0 kWh 7.2kW Charger",
         "battery": "79 kWh",
-        "range": "656 km"
+        "range": "656 km (MIDC P1+P2)"
       },
       {
         "name": "Pack Three 79.0 kWh 11.2kW Charger",
         "battery": "79 kWh",
-        "range": "656 km"
+        "range": "656 km (MIDC P1+P2)"
       }
     ],
     "images": [
@@ -9729,7 +9738,7 @@
       }
     ],
     "priceMin": null,
-    "priceMax": 3125000,
+    "priceMax": null,
     "priceNote": "Outgoing XEV 9e shown. Mahindra replaced it with XEV 9e STILUXE in December 2026.",
     "priceChecked": "14 October 2026"
   },
@@ -11893,11 +11902,14 @@
     "body": "Compact SUV",
     "range": "535–665 km (listed; varies by variant)",
     "battery": "63–75 kWh",
-    "price": "₹15.33 lakh – ₹26.48 lakh",
+    "price": "₹18.89 lakh – ₹26.58 lakh",
     "officialUrl": "https://www.carwale.com/tata-cars/sierra-ev/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/tata-cars/sierra-ev/"
+      "https://www.carwale.com/tata-cars/sierra-ev/",
+      "https://ev.tata.cars/sierra/ev/specifications.html",
+      "https://thatsmyev.com/blogs/tata-sierra-ev-which-variant-to-buy-on-road-price",
+      "https://www.carwale.com/news/tata-sierra-ev-prices-hiked-by-rs-10000/"
     ],
     "benefits": [
       "Seating Capacity: 5.",
@@ -11914,97 +11926,97 @@
         "name": "Pure 2WD 63.0 kWh No Charger",
         "battery": "63 kWh",
         "range": "535 km",
-        "price": 1532593
+        "price": 1889000
       },
       {
         "name": "Pure 2WD 63.0 kWh 7.2kW Charger",
         "battery": "63 kWh",
         "range": "535 km",
-        "price": 1928000
+        "price": 1938000
       },
       {
         "name": "Pure S 2WD 63.0 kWh No Charger",
         "battery": "63 kWh",
         "range": "535 km",
-        "price": 1999000
+        "price": 2009000
       },
       {
         "name": "Pure S 2WD 63.0 kWh 7.2kW Charger",
         "battery": "63 kWh",
         "range": "535 km",
-        "price": 2048000
+        "price": 2058000
       },
       {
         "name": "Adventure 2WD 63.0 kWh No Charger",
         "battery": "63 kWh",
         "range": "535 km",
-        "price": 2099000
+        "price": 2109000
       },
       {
         "name": "Adventure 2WD 63.0 kWh 7.2kW Charger",
         "battery": "63 kWh",
         "range": "535 km",
-        "price": 2148000
+        "price": 2158000
       },
       {
         "name": "Adventure 2WD 75.0 kWh No Charger",
         "battery": "75 kWh",
         "range": "665 km",
-        "price": 2219000
+        "price": 2229000
       },
       {
         "name": "Adventure 2WD 75.0 kWh 7.2kW Charger",
         "battery": "75 kWh",
         "range": "665 km",
-        "price": 2268000
+        "price": 2278000
       },
       {
         "name": "Empowered 2WD 63.0 kWh No Charger",
         "battery": "63 kWh",
         "range": "535 km",
-        "price": 2279000
+        "price": 2289000
       },
       {
         "name": "Empowered 2WD 63.0 kWh 7.2kW Charger",
         "battery": "63 kWh",
         "range": "535 km",
-        "price": 2328000
+        "price": 2338000
       },
       {
         "name": "Empowered 2WD 75.0 kWh No Charger",
         "battery": "75 kWh",
         "range": "665 km",
-        "price": 2379000
+        "price": 2389000
       },
       {
         "name": "Empowered 2WD 75.0 kWh 7.2kW Charger",
         "battery": "75 kWh",
         "range": "665 km",
-        "price": 2428000
+        "price": 2438000
       },
       {
         "name": "Empowered A 2WD 75.0 kWh No Charger",
         "battery": "75 kWh",
         "range": "665 km",
-        "price": 2479000
+        "price": 2489000
       },
       {
         "name": "Empowered A 2WD 75.0 kWh 7.2kW Charger",
         "battery": "75 kWh",
         "range": "665 km",
-        "price": 2528000
+        "price": 2538000
       },
       {
         "name": "Empowered A AWD 75.0 kWh No Charger",
         "battery": "75 kWh",
         "range": "624 km",
-        "price": 2599000
+        "price": 2609000
       },
       {
         "name": "Empowered A AWD 75.0 kWh 7.2kW Charger",
         "battery": "75 kWh",
         "range": "624 km",
-        "price": 2648000
+        "price": 2658000
       }
     ],
     "images": [
@@ -12033,10 +12045,10 @@
         "sourceUrl": "https://www.carwale.com/tata-cars/sierra-ev/"
       }
     ],
-    "priceMin": 1532593,
-    "priceMax": 2648000,
-    "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote. Available with Battery as a Service option - costs approx. Rs 6.8 Lakh less, with an additional charge Rs 5.5/km battery rental charge.",
-    "priceChecked": "14 October 2026"
+    "priceMin": 1889000,
+    "priceMax": 2658000,
+    "priceNote": "December Mumbai battery-inclusive ex-showroom reference for listed variants. ACFC versions include the optional 7.2 kW wall charger; confirm installation costs and your local invoice price.",
+    "priceChecked": "22 December 2026"
   },
   {
     "slug": "tata-tiago-ev",
@@ -12046,11 +12058,13 @@
     "body": "Hatchback",
     "range": "170–215 km (listed; varies by variant)",
     "battery": "19.2–24 kWh",
-    "price": "₹5.82 lakh – ₹10.09 lakh",
+    "price": "From ₹6.99 lakh",
     "officialUrl": "https://www.carwale.com/tata-cars/tiago-ev/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/tata-cars/tiago-ev/"
+      "https://www.carwale.com/tata-cars/tiago-ev/",
+      "https://ev.tata.cars/tiago/ev/price.html",
+      "https://ev.tata.cars/content/tml/ev/in/en/tiago/ev/specifications.html"
     ],
     "benefits": [
       "Seating Capacity: 5.",
@@ -12067,25 +12081,22 @@
         "name": "Smart 19.2 kWh",
         "battery": "19.2 kWh",
         "range": "170 km",
-        "price": 581833
+        "price": 699000
       },
       {
         "name": "Pure Plus 19.2 kWh",
         "battery": "19.2 kWh",
-        "range": "170 km",
-        "price": 864000
+        "range": "170 km"
       },
       {
         "name": "Pure Plus 24.0 kWh",
         "battery": "24 kWh",
-        "range": "215 km",
-        "price": 964000
+        "range": "215 km"
       },
       {
         "name": "Creative Plus 24.0 kWh",
         "battery": "24 kWh",
-        "range": "215 km",
-        "price": 1009000
+        "range": "215 km"
       }
     ],
     "images": [
@@ -12114,10 +12125,10 @@
         "sourceUrl": "https://www.carwale.com/tata-cars/tiago-ev/"
       }
     ],
-    "priceMin": 581833,
-    "priceMax": 1009000,
-    "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote. Available with Battery as a Service option - costs approx. Rs 2.3 Lakh less, with an additional charge Rs 2.6/km battery rental charge.",
-    "priceChecked": "14 October 2026"
+    "priceMin": 699000,
+    "priceMax": null,
+    "priceNote": "Tata’s battery-inclusive ex-showroom starting price for Smart 19. Confirm the other trim prices with your dealer; separate battery financing is not included.",
+    "priceChecked": "22 December 2026"
   },
   {
     "slug": "tata-tigor-ev",
@@ -12350,7 +12361,8 @@
     "officialUrl": "https://www.carwale.com/vinfast-cars/vf-6/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/vinfast-cars/vf-6/"
+      "https://www.carwale.com/vinfast-cars/vf-6/",
+      "https://vinfastauto.in/en/terms-for-assured-buyback"
     ],
     "benefits": [
       "Seating Capacity: 5.",
@@ -12359,7 +12371,8 @@
     ],
     "facts": [
       "Specification examples refer to Earth. Other variants can have different equipment and performance.",
-      "The source lists 3 variants. Review the variant table and confirm the exact model year before booking."
+      "The source lists 3 variants. Review the variant table and confirm the exact model year before booking.",
+      "VinFast’s published India buyback terms cover eligible enrolled retail purchases through 31 December 2026. A reservation alone does not prove eligibility; confirm the qualifying purchase date, enrollment, value and vehicle-condition or mileage terms in writing."
     ],
     "availabilityNote": "Listed as available in CarWale’s India catalogue, checked 14 October 2026. Confirm local stock, variant and delivery dates.",
     "variants": [
@@ -12425,7 +12438,8 @@
     "officialUrl": "https://www.carwale.com/vinfast-cars/vf-7/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/vinfast-cars/vf-7/"
+      "https://www.carwale.com/vinfast-cars/vf-7/",
+      "https://vinfastauto.in/en/terms-for-assured-buyback"
     ],
     "benefits": [
       "Seating Capacity: 5.",
@@ -12434,7 +12448,8 @@
     ],
     "facts": [
       "Specification examples refer to Earth. Other variants can have different equipment and performance.",
-      "The source lists 5 variants. Review the variant table and confirm the exact model year before booking."
+      "The source lists 5 variants. Review the variant table and confirm the exact model year before booking.",
+      "VinFast’s published India buyback terms cover eligible enrolled retail purchases through 31 December 2026. A reservation alone does not prove eligibility; confirm the qualifying purchase date, enrollment, value and vehicle-condition or mileage terms in writing."
     ],
     "availabilityNote": "Listed as available in CarWale’s India catalogue, checked 14 October 2026. Confirm local stock, variant and delivery dates.",
     "variants": [
@@ -12991,5 +13006,70 @@
     "priceNote": "Manufacturer-listed starting price for the electric GLC; confirm local ex-showroom and on-road quotes.",
     "priceChecked": "21 December 2026",
     "verifiedOn": "2026-12-21"
+  },
+  {
+    "slug": "denza-z9gt",
+    "brand": "Denza",
+    "name": "Z9GT",
+    "type": "car",
+    "body": "Shooting brake",
+    "range": "670 km (NEDC)",
+    "battery": "122.49 kWh",
+    "price": "₹1.568 crore",
+    "officialUrl": "https://www.denza.com/in/car/z9gt",
+    "sourceLabel": "Denza India; India launch reporting",
+    "sources": [
+      "https://www.denza.com/in/news",
+      "https://timesofindia.indiatimes.com/auto/cars/denza-enters-india-with-z9-gt-and-d9-priced-from-rs-90-lakh/amp_articleshow/135797465.cms",
+      "https://denzabengaluru.com/price"
+    ],
+    "benefits": [
+      "Manufacturer-quoted 0–100 km/h time of 2.7 seconds.",
+      "Active rear steering and a shooting-brake body."
+    ],
+    "facts": [
+      "The Bengaluru dealer lists 670 km NEDC; this is not WLTP or an observed road-trip range.",
+      "Photos show the October 2026 Philippine-market battery-electric preview, not the Indian trim. Confirm equipment and availability locally."
+    ],
+    "availabilityNote": "Introduced in India on 13 November 2026. Confirm dealer availability and delivery timing.",
+    "variants": [
+      {
+        "name": "All-electric",
+        "battery": "122.49 kWh",
+        "range": "670 km (NEDC)",
+        "price": 15680000
+      }
+    ],
+    "images": [
+      {
+        "path": "/assets/vehicles/denza-z9gt/1.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Denza_Z9_GT_Rime_Gold_preview_01.jpg",
+        "alt": "Denza Z9 GT BEV at October 2026 Philippine preview, view 1",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denza_Z9_GT_Rime_Gold_preview_01.jpg",
+        "credit": {
+          "author": "Ethan Llamas",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "changes": "Resized for the web"
+        }
+      },
+      {
+        "path": "/assets/vehicles/denza-z9gt/2.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Denza_Z9_GT_Rime_Gold_preview_02.jpg",
+        "alt": "Denza Z9 GT BEV at October 2026 Philippine preview, view 2",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denza_Z9_GT_Rime_Gold_preview_02.jpg",
+        "credit": {
+          "author": "Ethan Llamas",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "changes": "Resized for the web"
+        }
+      }
+    ],
+    "priceMin": 15680000,
+    "priceMax": 15680000,
+    "priceNote": "Bengaluru dealer-listed India ex-showroom price. Confirm an itemised local quote and availability.",
+    "priceChecked": "22 December 2026",
+    "verifiedOn": "2026-12-22"
   }
 ]
