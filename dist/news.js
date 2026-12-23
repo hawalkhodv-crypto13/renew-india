@@ -9,7 +9,7 @@
     const query = search.value.trim().toLowerCase();
     let count = 0;
     [...stories].sort((a,b) => (sort.value === 'newest' ? -1 : 1) * a.dataset.date.localeCompare(b.dataset.date)).forEach(story => {
-      story.hidden = !((category === 'All' || story.dataset.categories.split('|').includes(category)) && story.textContent.toLowerCase().includes(query));
+      story.hidden = !((category === 'All' || story.dataset.categories.split('|').includes(category)) && (story.dataset.search || story.textContent).toLowerCase().includes(query));
       if (!story.hidden) count++;
       list.append(story);
     });

@@ -7576,7 +7576,7 @@
     "brand": "Audi",
     "name": "e-tron Sportback (historical)",
     "type": "car",
-    "body": "Car",
+    "body": "SUV",
     "range": "484 km (listed; varies by variant)",
     "battery": "95 kWh",
     "price": "No current list price",
@@ -7585,7 +7585,8 @@
     "sources": [
       "https://www.carwale.com/audi-cars/e-tron-sportback/",
       "https://www.audi.in/en/models/",
-      "https://myaudi.in/en/news/0/2237/Field-Campaign-%E2%80%93-46P7-Checking-Brake-Servo"
+      "https://myaudi.in/en/news/0/2237/Field-Campaign-%E2%80%93-46P7-Checking-Brake-Servo",
+      "https://www.audi-mediacenter.com/en/press-releases/suv-coupe-for-the-e-tron-family-the-audi-e-tron-sportback-12725/download#page=1"
     ],
     "benefits": [
       "Transmission Type: Automatic.",
@@ -7647,7 +7648,7 @@
     "brand": "Audi",
     "name": "e-tron (historical)",
     "type": "car",
-    "body": "Car",
+    "body": "SUV",
     "range": "379–484 km (listed; varies by variant)",
     "battery": "71–95 kWh",
     "price": "No current list price",
@@ -7656,7 +7657,8 @@
     "sources": [
       "https://www.carwale.com/audi-cars/e-tron/",
       "https://www.audi.in/en/models/",
-      "https://myaudi.in/en/news/0/2237/Field-Campaign-%E2%80%93-46P7-Checking-Brake-Servo"
+      "https://myaudi.in/en/news/0/2237/Field-Campaign-%E2%80%93-46P7-Checking-Brake-Servo",
+      "https://www.audi-mediacenter.com/en/press-releases/electrifyingly-fun-to-drive-the-audi-e-tron-10733/download#page=1"
     ],
     "benefits": [
       "Transmission Type: Automatic.",
@@ -7723,7 +7725,7 @@
     "brand": "Audi",
     "name": "Q8 e-tron (historical)",
     "type": "car",
-    "body": "Car",
+    "body": "SUV",
     "range": "491–582 km (listed; varies by variant)",
     "battery": "95–114 kWh",
     "price": "No current list price",
@@ -7732,7 +7734,8 @@
     "sources": [
       "https://www.carwale.com/audi-cars/q8-e-tron/",
       "https://www.audi.in/en/models/",
-      "https://myaudi.in/en/news/0/2237/Field-Campaign-%E2%80%93-46P7-Checking-Brake-Servo"
+      "https://myaudi.in/en/news/0/2237/Field-Campaign-%E2%80%93-46P7-Checking-Brake-Servo",
+      "https://www.audi-mediacenter.com/en/the-new-audi-q8-e-tron-15069/download#page=14"
     ],
     "benefits": [
       "Transmission Type: Automatic.",
@@ -7794,7 +7797,7 @@
     "brand": "Audi",
     "name": "Q8 Sportback e-tron (historical)",
     "type": "car",
-    "body": "Car",
+    "body": "SUV",
     "range": "Confirm with seller",
     "battery": "95–114 kWh",
     "price": "No current list price",
@@ -7803,7 +7806,8 @@
     "sources": [
       "https://www.carwale.com/audi-cars/q8-sportback-e-tron/",
       "https://www.audi.in/en/models/",
-      "https://myaudi.in/en/news/0/2237/Field-Campaign-%E2%80%93-46P7-Checking-Brake-Servo"
+      "https://myaudi.in/en/news/0/2237/Field-Campaign-%E2%80%93-46P7-Checking-Brake-Servo",
+      "https://www.audi-mediacenter.com/en/the-new-audi-q8-e-tron-15069/download#page=14"
     ],
     "benefits": [
       "Transmission Type: Automatic.",
@@ -8066,14 +8070,15 @@
     "brand": "BMW",
     "name": "iX",
     "type": "car",
-    "body": "Car",
+    "body": "SUV",
     "range": "635 km (listed; varies by variant)",
     "battery": "111.5 kWh",
     "price": "₹139.50 lakh",
     "officialUrl": "https://www.carwale.com/bmw-cars/ix/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/bmw-cars/ix/"
+      "https://www.carwale.com/bmw-cars/ix/",
+      "https://www.bmw.in/en/all-models/bmw-i-series.html"
     ],
     "benefits": [
       "Transmission Type: Automatic.",
@@ -8435,14 +8440,15 @@
     "brand": "BYD",
     "name": "Sealion 7",
     "type": "car",
-    "body": "Car",
+    "body": "SUV",
     "range": "520–567 km (listed; varies by variant)",
     "battery": "71.8–82.56 kWh",
     "price": "₹41.90 lakh – ₹55.90 lakh",
     "officialUrl": "https://www.carwale.com/byd-cars/sealion-7/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/byd-cars/sealion-7/"
+      "https://www.carwale.com/byd-cars/sealion-7/",
+      "https://www.byd.com/id/newsroom/byd-sealion-7-memperkenalkan-fitur-fitur-inovatif-dengan-desain-.html"
     ],
     "benefits": [
       "Transmission Type: Automatic.",
@@ -9080,14 +9086,15 @@
     "brand": "Kia",
     "name": "EV9",
     "type": "car",
-    "body": "Car",
+    "body": "SUV",
     "range": "Confirm with seller",
     "battery": "99.8 kWh",
     "price": "₹129.91 lakh",
     "officialUrl": "https://www.carwale.com/kia-cars/ev9/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/kia-cars/ev9/"
+      "https://www.carwale.com/kia-cars/ev9/",
+      "https://worldwide.kia.com/en/brand/our-brand/heritage/vehicles/ev9"
     ],
     "benefits": [
       "Transmission Type: Automatic.",
@@ -9143,7 +9150,7 @@
     "brand": "Kia",
     "name": "Syros EV",
     "type": "car",
-    "body": "Car",
+    "body": "Compact SUV",
     "range": "443–526 km (MIDC Part 1+2)",
     "battery": "42–51.4 kWh",
     "price": "₹13.50 lakh – ₹20.00 lakh",
@@ -9152,7 +9159,8 @@
     "sources": [
       "https://www.carwale.com/kia-cars/syros-ev/",
       "https://www.kia.com/in/our-vehicles/syros-ev/specs/compare-trims.html",
-      "https://www.kia.com/content/dam/kia2/in/en/images/our-vehicles/syros_ev/brochure/Kia_Syros_EV_Brochure_Desktop2026.pdf#page=11"
+      "https://www.kia.com/content/dam/kia2/in/en/images/our-vehicles/syros_ev/brochure/Kia_Syros_EV_Brochure_Desktop2026.pdf#page=11",
+      "https://www.kia.com/in/our-vehicles/syros-ev/showroom.html"
     ],
     "benefits": [
       "Seating Capacity: 5.",
@@ -9307,14 +9315,15 @@
     "brand": "Lotus",
     "name": "Eletre",
     "type": "car",
-    "body": "Car",
+    "body": "SUV",
     "range": "490–600 km (listed; varies by variant)",
     "battery": "112 kWh",
     "price": "₹255.00 lakh – ₹299.00 lakh",
     "officialUrl": "https://www.carwale.com/lotus-cars/eletre/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/lotus-cars/eletre/"
+      "https://www.carwale.com/lotus-cars/eletre/",
+      "https://www.lotuscars.com/en/press/news/lotus-revamps-eletre-and-emeya-line-up"
     ],
     "benefits": [
       "Transmission Type: Automatic.",
@@ -9382,14 +9391,15 @@
     "brand": "Lotus",
     "name": "Emeya",
     "type": "car",
-    "body": "Car",
+    "body": "GT",
     "range": "610 km (listed; varies by variant)",
     "battery": "102 kWh",
     "price": "₹233.51 lakh",
     "officialUrl": "https://www.carwale.com/lotus-cars/emeya/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/lotus-cars/emeya/"
+      "https://www.carwale.com/lotus-cars/emeya/",
+      "https://www.lotuscars.com/en/press/models/emeya"
     ],
     "benefits": [
       "Transmission Type: Automatic.",
@@ -9445,7 +9455,7 @@
     "brand": "Mahindra",
     "name": "BE 6 Sporteq",
     "type": "car",
-    "body": "Car",
+    "body": "SUV",
     "range": "Confirm with seller",
     "battery": "59–79 kWh",
     "price": "₹19.45 lakh – ₹26.95 lakh",
@@ -9454,7 +9464,8 @@
     "sources": [
       "https://www.carwale.com/mahindra-cars/be-6-sporteq/",
       "https://www.mahindraelectricsuv.com/faq.html",
-      "https://www.mahindraelectricsuv.com/press-releases/Mahindra-expands-BE-6-SPORTEQ-and-XEV-9S-portfolio.html"
+      "https://www.mahindraelectricsuv.com/press-releases/Mahindra-expands-BE-6-SPORTEQ-and-XEV-9S-portfolio.html",
+      "https://www.mahindraelectricsuv.com/press-releases/mahindra-electric-origin-suvs-to-open-bookings-for-all-nine-variants.html"
     ],
     "benefits": [
       "Seating Capacity: 5.",
@@ -9607,7 +9618,7 @@
     "brand": "Mahindra",
     "name": "XEV 9e (outgoing)",
     "type": "car",
-    "body": "Car",
+    "body": "SUV",
     "range": "522–656 km (MIDC P1+P2, outgoing model)",
     "battery": "59–79 kWh",
     "price": "No current list price",
@@ -9616,7 +9627,8 @@
     "sources": [
       "https://www.carwale.com/mahindra-cars/xev-9e/",
       "https://www.mahindraelectricsuv.com/press-releases/Mahindra-introduces-an-all-new-series-XEV-9e-STILUXE.html",
-      "https://www.mahindraelectricsuv.com/faq.html"
+      "https://www.mahindraelectricsuv.com/faq.html",
+      "https://www.mahindraelectricsuv.com/press-releases/mahindra-electric-origin-suvs-to-open-bookings-for-all-nine-variants.html"
     ],
     "benefits": [
       "Seating Capacity: 5.",
@@ -9866,14 +9878,15 @@
     "brand": "Mahindra",
     "name": "XUV 3XO EV",
     "type": "car",
-    "body": "Car",
+    "body": "Compact SUV",
     "range": "Confirm with seller",
     "battery": "39.4 kWh",
     "price": "₹13.89 lakh – ₹15.46 lakh",
     "officialUrl": "https://www.carwale.com/mahindra-cars/xuv-3xo-ev/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/mahindra-cars/xuv-3xo-ev/"
+      "https://www.carwale.com/mahindra-cars/xuv-3xo-ev/",
+      "https://auto.mahindra.com/press-release/mahindra-introduces-xuv-3xo-ev-range.html"
     ],
     "benefits": [
       "Seating Capacity: 5.",
@@ -10253,14 +10266,15 @@
     "brand": "Mercedes-Benz",
     "name": "EQE SUV",
     "type": "car",
-    "body": "Car",
+    "body": "SUV",
     "range": "550 km (listed; varies by variant)",
     "battery": "90.56 kWh",
     "price": "₹141.40 lakh",
     "officialUrl": "https://www.carwale.com/mercedes-benz-cars/eqe-suv/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/mercedes-benz-cars/eqe-suv/"
+      "https://www.carwale.com/mercedes-benz-cars/eqe-suv/",
+      "https://www.mercedes-benz.co.in/passengercars/models/electric.html"
     ],
     "benefits": [
       "Transmission Type: Automatic.",
@@ -10316,14 +10330,15 @@
     "brand": "Mercedes-Benz",
     "name": "EQS SUV",
     "type": "car",
-    "body": "Car",
+    "body": "SUV",
     "range": "650–809 km (listed; varies by variant)",
     "battery": "122 kWh",
     "price": "₹133.50 lakh – ₹148.00 lakh",
     "officialUrl": "https://www.carwale.com/mercedes-benz-cars/eqs-suv/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/mercedes-benz-cars/eqs-suv/"
+      "https://www.carwale.com/mercedes-benz-cars/eqs-suv/",
+      "https://www.mercedes-benz.co.in/passengercars/models/electric.html"
     ],
     "benefits": [
       "Transmission Type: Automatic.",
@@ -10460,14 +10475,15 @@
     "brand": "Mercedes-Benz",
     "name": "G-Class Electric",
     "type": "car",
-    "body": "Car",
+    "body": "SUV",
     "range": "473 km (listed; varies by variant)",
     "battery": "116 kWh",
     "price": "₹310.00 lakh",
     "officialUrl": "https://www.carwale.com/mercedes-benz-cars/g-class-electric/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/mercedes-benz-cars/g-class-electric/"
+      "https://www.carwale.com/mercedes-benz-cars/g-class-electric/",
+      "https://www.mercedes-benz.co.in/passengercars/models/electric.html"
     ],
     "benefits": [
       "Transmission Type: Automatic.",
@@ -10523,14 +10539,15 @@
     "brand": "Mercedes-Benz",
     "name": "Maybach EQS SUV",
     "type": "car",
-    "body": "Car",
+    "body": "SUV",
     "range": "600 km (listed; varies by variant)",
     "battery": "122 kWh",
     "price": "₹240.00 lakh – ₹265.00 lakh",
     "officialUrl": "https://www.carwale.com/mercedes-benz-cars/maybach-eqs-suv/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/mercedes-benz-cars/maybach-eqs-suv/"
+      "https://www.carwale.com/mercedes-benz-cars/maybach-eqs-suv/",
+      "https://www.mercedes-benz.co.in/passengercars/models/electric.html"
     ],
     "benefits": [
       "Transmission Type: Automatic.",
@@ -10679,14 +10696,15 @@
     "brand": "MG",
     "name": "Cyberster",
     "type": "car",
-    "body": "Car",
+    "body": "Roadster",
     "range": "Confirm with seller",
     "battery": "77 kWh",
     "price": "₹77.47 lakh – ₹87.49 lakh",
     "officialUrl": "https://www.carwale.com/mg-cars/cyberster/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/mg-cars/cyberster/"
+      "https://www.carwale.com/mg-cars/cyberster/",
+      "https://www.mgmotor.co.in/blogs/what-is-a-coupe"
     ],
     "benefits": [
       "Transmission Type: Automatic.",
@@ -11160,14 +11178,15 @@
     "brand": "Mini",
     "name": "Countryman Electric",
     "type": "car",
-    "body": "Hatchback",
+    "body": "SUV",
     "range": "440–462 km (listed; varies by variant)",
     "battery": "64.6 kWh",
     "price": "₹55.65 lakh – ₹67.40 lakh",
     "officialUrl": "https://www.carwale.com/mini-cars/countryman-electric/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/mini-cars/countryman-electric/"
+      "https://www.carwale.com/mini-cars/countryman-electric/",
+      "https://www.mini.in/en_IN/home/range/all-electric-mini-countryman.html"
     ],
     "benefits": [
       "Transmission Type: Automatic.",
@@ -11241,14 +11260,15 @@
     "brand": "Porsche",
     "name": "Cayenne Electric",
     "type": "car",
-    "body": "Car",
+    "body": "SUV",
     "range": "Confirm with seller",
     "battery": "113 kWh",
     "price": "₹177.27 lakh – ₹227.51 lakh",
     "officialUrl": "https://www.carwale.com/porsche-cars/cayenne-electric/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/porsche-cars/cayenne-electric/"
+      "https://www.carwale.com/porsche-cars/cayenne-electric/",
+      "https://www.porsche.com/middle-east/_india_/models/cayenne/cayenne-electric-models/cayenne-electric/"
     ],
     "benefits": [
       "Transmission Type: Automatic.",
@@ -11310,14 +11330,15 @@
     "brand": "Porsche",
     "name": "Macan Electric",
     "type": "car",
-    "body": "Car",
+    "body": "SUV",
     "range": "Confirm with seller",
     "battery": "100 kWh",
     "price": "₹121.62 lakh – ₹177.74 lakh",
     "officialUrl": "https://www.carwale.com/porsche-cars/macan-electric/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/porsche-cars/macan-electric/"
+      "https://www.carwale.com/porsche-cars/macan-electric/",
+      "https://www.porsche.com/middle-east/_india_/models/macan/macan-electric-models/macan-electric/"
     ],
     "benefits": [
       "Transmission Type: Automatic.",
@@ -11460,14 +11481,15 @@
     "brand": "Tata",
     "name": "Curvv EV",
     "type": "car",
-    "body": "Car",
+    "body": "SUV",
     "range": "502 km (listed; varies by variant)",
     "battery": "55 kWh",
     "price": "₹14.06 lakh – ₹19.69 lakh",
     "officialUrl": "https://www.carwale.com/tata-cars/curvv-ev/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/tata-cars/curvv-ev/"
+      "https://www.carwale.com/tata-cars/curvv-ev/",
+      "https://ev.tata.cars/enterprise-search.html"
     ],
     "benefits": [
       "Seating Capacity: 5.",
@@ -11700,14 +11722,15 @@
     "brand": "Tata",
     "name": "Nexon EV",
     "type": "car",
-    "body": "Car",
+    "body": "SUV",
     "range": "325–489 km (listed; varies by variant)",
     "battery": "30–45 kWh",
     "price": "₹11.63 lakh – ₹17.89 lakh",
     "officialUrl": "https://www.carwale.com/tata-cars/nexon-ev/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/tata-cars/nexon-ev/"
+      "https://www.carwale.com/tata-cars/nexon-ev/",
+      "https://ev.tata.cars/support.html"
     ],
     "benefits": [
       "Seating Capacity: 5.",
@@ -11805,7 +11828,7 @@
     "brand": "Tata",
     "name": "Punch EV",
     "type": "car",
-    "body": "Car",
+    "body": "SUV",
     "range": "Up to 468 km (40 kWh, MIDC P1+P2)",
     "battery": "30–40 kWh",
     "price": "₹9.79 lakh – ₹12.99 lakh",
@@ -11813,7 +11836,8 @@
     "sourceLabel": "CarWale",
     "sources": [
       "https://www.carwale.com/tata-cars/punch-ev/",
-      "https://www.autocarindia.com/cars/tata/punch-ev/price-in-delhi"
+      "https://www.autocarindia.com/cars/tata/punch-ev/price-in-delhi",
+      "https://ev.tata.cars/enterprise-search.html"
     ],
     "benefits": [
       "Seating Capacity: 5.",
@@ -12216,14 +12240,15 @@
     "brand": "Tesla",
     "name": "Model Y",
     "type": "car",
-    "body": "Sedan",
+    "body": "Compact SUV",
     "range": "500–681 km (listed; varies by variant)",
     "battery": "60–88 kWh",
     "price": "₹50.90 lakh – ₹61.99 lakh",
     "officialUrl": "https://www.carwale.com/tesla-cars/model-y/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/tesla-cars/model-y/"
+      "https://www.carwale.com/tesla-cars/model-y/",
+      "https://ir.tesla.com/_flysystem/s3/sec/000162828026003952/tsla-20251231-gen.pdf#page=5"
     ],
     "benefits": [
       "Transmission Type: Automatic.",
@@ -12285,7 +12310,7 @@
     "brand": "Toyota",
     "name": "Urban Cruiser Ebella",
     "type": "car",
-    "body": "Car",
+    "body": "SUV",
     "range": "543 km (Toyota claim, 61 kWh)",
     "battery": "61 kWh LFP",
     "price": "From ₹23.60 lakh",
@@ -12349,7 +12374,8 @@
     "priceMin": 2360000,
     "priceMax": 2360000,
     "priceNote": "Manufacturer E3 ex-showroom reference; dual-tone finish costs extra, amount not confirmed by Toyota. Battery-as-a-Service has separate terms; ask the dealer for a written current quote. No dealer-specific discounts are assumed.",
-    "priceChecked": "23 December 2026"
+    "priceChecked": "23 December 2026",
+    "charging": "45 min DC, 10–80% (Toyota claim; confirm charger conditions)"
   },
   {
     "slug": "vinfast-vf-6",
@@ -12711,14 +12737,15 @@
     "brand": "Volvo",
     "name": "EX90",
     "type": "car",
-    "body": "Car",
+    "body": "SUV",
     "range": "Confirm with seller",
     "battery": "106 kWh",
     "price": "₹126.00 lakh",
     "officialUrl": "https://www.carwale.com/volvo-cars/ex90/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/volvo-cars/ex90/"
+      "https://www.carwale.com/volvo-cars/ex90/",
+      "https://www.volvocars.com/in/cars/ex90-electric/"
     ],
     "benefits": [
       "Transmission Type: Automatic.",
@@ -13007,7 +13034,8 @@
     "priceMax": 7850000,
     "priceNote": "Manufacturer-listed starting price for the electric GLC; confirm local ex-showroom and on-road quotes.",
     "priceChecked": "21 December 2026",
-    "verifiedOn": "2026-12-21"
+    "verifiedOn": "2026-12-21",
+    "charging": "Up to 330 kW DC (compatible ≥800 V charger); ~22 min 10–80% claimed"
   },
   {
     "slug": "denza-z9gt",

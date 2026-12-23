@@ -9,7 +9,7 @@ const forms={},outputs={};
 for(const kind of ['cost','time']){const events={};const elements={};for(const [k,v]of Object.entries({capacity:'40',start:'20',target:'80',tariff:'8',power:'7.2',preset:'40'}))elements[k]={value:v,addEventListener:(t,f)=>events[k+t]=f};forms[kind]={elements,events,addEventListener:(t,f)=>events[t]=f};outputs[kind]={innerHTML:'',replaceChildren(){this.innerHTML='';},append(p){this.innerHTML=p.textContent;}};}
 const document={getElementById:id=>id.startsWith('charge-')?forms[id.slice(7)]:outputs[id.split('-')[0]],createElement:()=>({})};
 vm.runInNewContext(fs.readFileSync(require.resolve('../dist/charging.js'),'utf8'),{window:{document},document});
-assert.match(outputs.cost.innerHTML,/213.33/);assert.match(outputs.time.innerHTML,/3 hr 42 min/);
+assert.match(outputs.cost.innerHTML,/213.33/);assert.match(outputs.cost.innerHTML,/20% start/);assert.match(outputs.cost.innerHTML,/80% target/);assert.match(outputs.time.innerHTML,/3 hr 42 min/);
 forms.cost.elements.capacity.value='';forms.cost.events.input({target:{name:'capacity'}});assert.match(outputs.cost.innerHTML,/Enter a battery/);assert.equal(forms.cost.elements.preset.value,'custom');
 forms.cost.elements.preset.value='3';forms.cost.events.presetchange();assert.equal(forms.cost.elements.capacity.value,'3');assert.match(outputs.cost.innerHTML,/₹16/);
 forms.time.elements.target.value='10';forms.time.events.input({target:{name:'target'}});assert.match(outputs.time.innerHTML,/Target battery/);

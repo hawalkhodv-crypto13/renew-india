@@ -3,3 +3,25 @@
 /* Light result panels must override the original dark-panel text colours. */
 .calculator .calc-result .result-num,.calculator .calc-result summary{color:var(--ink)}
 .calculator .calc-result .micro{color:var(--muted)}
+
+/* Calculate with transparent, readable result cards and accessible charts. */
+.guide-grid{gap:18px}.guide-grid article{border-radius:20px;box-shadow:0 4px 18px #11111104}
+.guide-grid p,.guide-grid li{font-size:15px;line-height:1.8}
+.calculator{gap:22px;border:0;margin-top:20px;overflow:visible;align-items:start}
+.calculator>form{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px}
+.calculator .calc-result{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--green-accent);border-radius:20px;box-shadow:var(--shadow-card);padding:24px}
+.calculator .calc-result .result-num{font:800 clamp(32px,4.6vw,52px)/1.1 Manrope,Inter,sans-serif;color:var(--ink);letter-spacing:-.04em;margin:3px 0 16px}
+.calculator label,.road-form label{font-size:13px;color:var(--ink);font-weight:550}
+.calculator input,.calculator select,.road-form input,.road-form select{border-radius:10px;min-height:45px}
+.calculator .check-label input{min-height:0;width:18px;height:18px}
+.house-presets{gap:12px;margin:20px 0}.house-presets button{border-radius:16px;padding:16px;font-weight:700}.house-presets button[aria-pressed=true]{border-color:var(--green);background:var(--lime);color:var(--green-dark)}
+.calc-chart{margin:16px 0 20px;padding:13px 15px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+.calc-chart>strong{display:block;font-size:13px;margin-bottom:10px;color:var(--ink)}
+.chart-track{height:13px;display:flex;border-radius:20px;overflow:hidden;background:var(--line)}
+.chart-track span{display:block;height:100%}.chart-primary{background:var(--green-dark)}.chart-secondary{background:var(--green-accent)}
+.chart-legend{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:10px;font-size:11px;line-height:1.5;color:var(--ink)}
+.chart-legend span{display:inline-flex;align-items:center;gap:5px}.chart-legend i{width:9px;height:9px;border-radius:2px;background:var(--green-dark);flex-shrink:0}.chart-legend span:nth-child(2) i{background:var(--green-accent)}
+.cost-breakdown>div{font-size:13px}.road-calculator{border-radius:20px;padding:24px;box-shadow:0 4px 18px #11111104}
+.subsidy-status{border-radius:16px;border:1px solid #cfdfd1;padding:16px}
+.model-summary .road-calculator{box-shadow:none}
+@media(max-width:800px){.calculator{grid-template-columns:1fr}.calculator>form,.calculator .calc-result{padding:18px}.house-presets button{padding:14px}.road-calculator{padding:18px}}

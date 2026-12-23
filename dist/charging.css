@@ -2,3 +2,30 @@
 
 /* Compact, keyboard-accessible explanation; works without JavaScript. */
 .current-switch{position:relative;min-width:0;max-width:760px;margin:0 0 30px;padding:18px 20px;border:1px solid var(--line);border-radius:8px;background:var(--paper)}.current-switch legend{font-size:13px;font-weight:600;padding:0 7px}.current-switch>input{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}.current-switch>label{display:inline-block;padding:9px 16px;margin:0 5px 12px 0;border-radius:5px;font-size:12px;cursor:pointer;border:1px solid #cdd6c8;background:var(--paper)}.current-switch>input:checked+label{background:var(--green);border-color:var(--green);color:white}.current-switch>#current-dc:checked+label{background:var(--green-dark);border-color:var(--green-dark)}.current-switch>input:focus-visible+label{outline:3px solid #447654;outline-offset:3px}.current-copy{display:none;font-size:13px;line-height:1.8;color:var(--ink)}#current-ac:checked~.current-copy-ac,#current-dc:checked~.current-copy-dc{display:block}.current-copy mark{background:var(--lime);color:var(--green-dark);padding:2px 4px;border-radius:3px}.current-copy-dc mark{background:var(--lime);color:var(--green-dark)}.current-copy strong{font-weight:600}@media(max-width:700px){.current-switch{padding:16px}.current-copy{font-size:13px}}
+
+/* Charging tool visuals: actual data, not a decorative oversized battery. */
+.charge-intro.feature-intro{padding:42px 5% 30px}
+.charge-intro .feature-photo img{height:clamp(240px,27vw,375px);object-fit:cover}
+.charge-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:22px}
+.charge-facts>div{border:1px solid var(--line);background:var(--surface);border-radius:15px;padding:14px;display:flex;flex-direction:column;gap:5px}
+.charge-facts strong{font:750 25px/1.2 Manrope,sans-serif;color:var(--green-dark);letter-spacing:-.04em}.charge-facts span{font-size:11px;color:var(--muted);line-height:1.4}
+.charge-section{padding:42px 0}.charge-heading{max-width:750px;margin-bottom:24px}
+.current-switch{border-radius:16px;max-width:900px;background:var(--surface)}
+.current-switch>label{border-radius:10px;font-size:13px;font-weight:650}
+.charge-split{gap:18px}.charge-split article,.charge-home-grid>article{border:1px solid var(--line);border-radius:20px;padding:24px;background:var(--paper)}
+.charge-split article:first-child{border-top:4px solid var(--green-accent)}.charge-split article:nth-child(2){border-top:4px solid var(--green-dark)}
+.charge-label{letter-spacing:0;font-size:12px;font-weight:700}
+.charge-split p,.charge-home-grid p,.trip-steps p{color:var(--ink);font-size:15px}
+.charging-tool{border-radius:20px;box-shadow:var(--shadow-card)}
+.tool-title{padding-top:24px}.charge-inputs input,.charge-inputs select{border-radius:10px}
+.charge-output{border:1px solid #d4e5d7;border-radius:16px;background:var(--lime);padding:20px;min-height:180px}
+.charge-output strong{color:var(--ink);font-weight:800}
+.charge-output p{color:var(--ink);font-size:13px}
+.charge-output .result-label{font-size:11px;color:var(--green-dark);letter-spacing:0;font-weight:700}
+.charge-meter{margin:0 0 20px}
+.charge-meter-label{display:flex;justify-content:space-between;gap:12px;align-items:center;font-size:12px;color:var(--green-dark);margin-bottom:7px}
+.charge-meter-label strong{font:700 12px/1.2 Inter,sans-serif;margin:0;color:var(--green-dark);letter-spacing:0}
+.charge-meter-track{display:flex;background:#fff;border:1px solid #cbded0;height:16px;border-radius:6px;overflow:hidden}
+.charge-meter-track .meter-start{background:var(--green-dark);display:block}.charge-meter-track .meter-added{background:var(--green-accent);display:block}
+.charge-example{border-radius:20px;background:var(--surface)}
+@media(max-width:700px){.charge-intro.feature-intro{padding-top:30px}.charge-facts{gap:8px}.charge-facts>div{padding:11px}.charge-facts strong{font-size:23px}.charge-facts span{font-size:10px}.charge-section{padding:32px 0}.charge-split article,.charge-home-grid>article{padding:19px}}

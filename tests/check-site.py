@@ -27,6 +27,17 @@ for m in models:
  for im in m['images']:
   f=dist/im['path'].lstrip('/');Image.open(f).verify();hashes.append(hashlib.sha256(f.read_bytes()).hexdigest())
  if len(set(hashes))!=len(hashes):errors.append('Duplicate photos '+m['slug'])
+stories=json.loads((root/'news-content.json').read_text())['stories'];sitemap=(dist/'sitemap.xml').read_text()
+for story in stories:
+ aid=story['id'];article=dist/'news'/aid/'index.html'
+ if article not in parsed:errors.append('Missing article '+aid);continue
+ if sum(t=='h1' for t,a in parsed[article].items)!=1:errors.append('Article H1 count '+aid)
+ if '/news/'+aid+'/' not in sitemap:errors.append('Article absent from sitemap '+aid)
+ if story.get('photo'):
+  im=story['photo']
+  Image.open(dist/im['path'].lstrip('/')).verify()
+  if not all(im.get(k) for k in ['licenseUrl','sourceUrl','author']):errors.append('Missing photo credit '+aid)
+for f in (dist/'assets/editorial').glob('*.jpg'):Image.open(f).verify()
 print('Checked',len(pages),'pages,',len(models),'model galleries,',sum(len(x['images']) for x in models),'images')
 print('\n'.join(errors[:30]) if errors else 'PASS: all local routes/assets/anchors, same-tab links, model headings and distinct decodable photos')
 raise SystemExit(bool(errors))

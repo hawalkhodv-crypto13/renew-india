@@ -13,7 +13,30 @@
       "url": "https://www.energetica-india.net/download.php?archivo=346PDn5uEdCuavPSqBl2DXO4AZ6N1CjZ8uIL6UUa75UMaPnrW4iI4S.pdf&seccion=news",
       "summary": "Regular-mode applications are scheduled to reopen on 4 January 2027 at 4 pm IST, subject to available slots.",
       "detail": "From 22 December, regular households generally have 7 days to select a vendor; non-loan installation details are due within 30 days of selection. Loan cases have separate deadlines. Inactive applications are archived weekly, and the 31 March 2027 subsidy submission deadline remains. Check pmsuryaghar.gov.in for any later notice; a new application does not guarantee funding.",
-      "featured": true
+      "featured": true,
+      "sections": [
+        {
+          "heading": "What the new timetable means",
+          "text": "The reopening is scheduled rather than already underway. The regular application route gives eligible residential consumers a chance to apply for rooftop solar under PM Surya Ghar, while other routes may be governed by separate allocations. The date and time matter because interest in direct applications had previously exceeded available space. The ministry has revised the application stages to address cases that remain inactive."
+        },
+        {
+          "heading": "Planning before the window opens",
+          "text": "A seven-day vendor-selection period is short if a homeowner has not compared installers. Shortlist two registered vendors, discuss roof size and the installation timetable, and verify that they can accept a portal case. The 30-day installation-submission period applies to non-loan cases and runs from vendor selection. A loan-funded project has its own milestones. Do not assume that switching vendor restarts the clock."
+        },
+        {
+          "heading": "The funding question",
+          "text": "A submitted application is not the same as an approved grant. Before ordering panels, check the official portal for the current application status and make sure the proposed equipment and installer meet the scheme conditions. The March completion/submission deadline remains a separate milestone."
+        }
+      ],
+      "photo": {
+        "path": "/assets/editorial/rooftop-kerala.jpg",
+        "alt": "Residential rooftop solar array in Kerala",
+        "caption": "Illustrative photograph: a residential rooftop solar installation in Kerala, not a PM Surya Ghar application location. Resized for the web.",
+        "author": "Dr. Chinchu C.",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rooftop_Solar_Panels_3KW.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      }
     },
     {
       "id": "honda-alpha-first-drive-december",
@@ -26,7 +49,21 @@
       "url": "https://www.autocarindia.com/car-reviews/honda-alpha-review-a-different-kind-of-electric-suv-440675",
       "summary": "Autocar’s reviewer found the ALPHA responsive through corners, with relatively firm suspension and noticeable road noise.",
       "detail": "The reviewer observed around 6 km/kWh during the drive. That is a first-drive observation, not a controlled full-battery range test or a replacement for the certified MIDC figure.",
-      "featured": false
+      "featured": false,
+      "sections": [
+        {
+          "heading": "Behind the first-drive impressions",
+          "text": "The road review describes how the electric SUV responds to steering inputs and changes of direction, rather than measuring only acceleration. That makes the comments on suspension and cabin noise relevant to buyers who commute on imperfect roads. A firmer ride can suit one driver and be less comfortable for another."
+        },
+        {
+          "heading": "Efficiency is not range",
+          "text": "The review’s approximately 6 km per kWh indicates the distance travelled per unit of energy during the drive. It should not be multiplied into a definitive range estimate without knowing usable energy, conditions and measurement method. Speed, route, traffic, temperature and auxiliary demand can all affect that figure."
+        },
+        {
+          "heading": "What to check on a test drive",
+          "text": "Try familiar road surfaces, assess low-speed smoothness, seating and visibility, and ask the dealer to clarify the software and charging features on the actual variant. Compare range figures using the same test cycle and avoid treating a reviewer’s short drive as a certified or independent full-charge result."
+        }
+      ]
     },
     {
       "id": "india-eu-fta-signature-evs",
@@ -40,7 +77,21 @@
       "url": "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?docLanguage=en&id=2026023",
       "summary": "The register records the agreement’s signature on 16 December in Brussels.",
       "detail": "As checked on 23 December, the register gives no entry-into-force date. Any vehicle tariff concessions depend on the applicable final terms, origin rules and implementation. Signing alone does not reduce the current showroom price of an imported EV.",
-      "featured": false
+      "featured": false,
+      "sections": [
+        {
+          "heading": "A signature and a tariff are different stages",
+          "text": "The treaty register confirms the signing, but an agreement can need further legal and administrative steps before tariff changes become applicable. For a vehicle buyer, what matters is the operative customs treatment on the date of import, not the date on which negotiators reached agreement."
+        },
+        {
+          "heading": "Which vehicles could be affected?",
+          "text": "Even when concessions become effective, eligibility depends on the final legal definitions, origin rules and any applicable quotas. A vehicle sold by a European brand is not necessarily made in or eligible as an originating vehicle from the European Union. An imported vehicle and a locally manufactured model can therefore have different treatment."
+        },
+        {
+          "heading": "What this means for prices",
+          "text": "Customs duties are only one part of a showroom price. Taxes, logistics, equipment and the manufacturer’s pricing decisions also matter. Until the effective terms and revised model prices are published, a predicted reduction in a particular EV’s Indian price would be speculation."
+        }
+      ]
     },
     {
       "id": "baaz-2-commercial-scooter-swap-reveal",
@@ -53,7 +104,21 @@
       "url": "https://tomorrowsindia.com/pr-and-media/6b23b634527e0f6e839890a2",
       "summary": "The commercial mobility system includes a delivery scooter, 1.5 kWh LFP battery and automated swap station.",
       "detail": "Baaz expects the first 2.0 units from March 2027. Its current site lists Delhi NCR as live, with Bengaluru and Mumbai planned. This is a commercial subscription system, not a confirmed retail purchase price or an announcement of new operating swap sites.",
-      "featured": false
+      "featured": false,
+      "sections": [
+        {
+          "heading": "Designed for commercial riders",
+          "text": "The components in the announcement describe a system rather than a stand-alone scooter. A removable battery and an automated swap station are intended to help users replace a depleted pack rather than wait beside a conventional plug. For a delivery rider, time spent off the road can directly affect working hours."
+        },
+        {
+          "heading": "What the battery capacity tells us",
+          "text": "The stated 1.5 kWh LFP pack is an energy-capacity figure, not a promised range. Distance between swaps will depend on the vehicle, payload, traffic and route. The commercial subscription model also needs to be considered separately from a one-time vehicle purchase."
+        },
+        {
+          "heading": "Availability remains the key question",
+          "text": "A planned city is not yet an operational service area. Riders evaluating the concept should check actual service coverage, station access, subscription inclusions, pack availability and vehicle support. The announced March timetable relates to first units, while the present Delhi NCR network belongs to the existing offering."
+        }
+      ]
     },
     {
       "id": "delhi-commercial-ev-registration-january-2027",
@@ -67,7 +132,21 @@
       "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2352365&lang=2&reg=48",
       "summary": "A parliamentary reply confirms the previously notified commercial vehicle registration deadlines.",
       "detail": "From 1 January 2027, new L5 passenger and goods three-wheeler registrations in Delhi are electric-only. The same date applies to restrictions on registering new petrol, diesel and CNG N1 light goods vehicles up to 3.5 tonnes. This does not cancel existing registrations or ban private combustion cars. Other NCR districts have separate phase-in dates.",
-      "featured": true
+      "featured": true,
+      "sections": [
+        {
+          "heading": "Which registrations are covered",
+          "text": "The January rule is targeted at specified commercial vehicle categories. The L5 category covers the notified passenger and goods three-wheelers, while N1 refers here to light goods vehicles within the stated 3.5-tonne limit. The restrictions apply to new registrations, so the registration category and location are significant."
+        },
+        {
+          "heading": "What the rule does not say",
+          "text": "The parliamentary reply is not a general announcement banning all petrol or diesel vehicles in Delhi. It does not itself invalidate the registration of an existing vehicle, and the passenger-car market is separate from the commercial categories listed here."
+        },
+        {
+          "heading": "What operators should check",
+          "text": "Anyone planning to add a vehicle to a fleet should confirm the applicable classification with the transport authority before making a purchase. The transition timetable differs across NCR areas, so a rule for Delhi should not automatically be applied to another city. Check the official registration provisions and charging arrangements for the planned duty cycle."
+        }
+      ]
     },
     {
       "id": "bharat-ncap-three-year-report-2026",
@@ -80,7 +159,21 @@
       "url": "https://www.bncap.in/wp-content/uploads/2026/12/Three-Years-of-Bharat-NCAP-A-Report.pdf",
       "summary": "The programme report counts 41 published voluntary ratings, including 13 electric assessments.",
       "detail": "A revised protocol proposed for October 2027 would use a combined 100-point score, with separate points for people outside the vehicle and for post-crash protection. It remains subject to final notification. Check each current rating’s official fact sheet for the exact vehicle generation and variants covered; do not assume every version or related model has the same rating.",
-      "featured": true
+      "featured": true,
+      "sections": [
+        {
+          "heading": "How safety results are communicated",
+          "text": "Bharat NCAP publishes assessments for particular vehicles under a defined protocol. The programme’s three-year report offers an overview of published ratings, including electric assessments, and describes a proposed next step for the scoring system."
+        },
+        {
+          "heading": "Why the proposal matters",
+          "text": "A combined score out of 100 could make the assessment structure different from the current system. Separate points for the protection of people outside the car and measures after a crash would highlight distinct aspects of safety. These proposed changes have not become the current rating protocol simply because the report describes them."
+        },
+        {
+          "heading": "How to compare cars today",
+          "text": "Read the official rating fact sheet alongside the showroom specification. The date of assessment, model generation and variant coverage are important; similarly named models can differ in equipment. Use comparable ratings from the current protocol, rather than trying to convert existing stars to a proposed future points system."
+        }
+      ]
     },
     {
       "id": "jsw-combat-phev-test-drive-rollout",
@@ -93,7 +186,21 @@
       "url": "https://www.jsw.in/newsroom/press-releases/jsw-motors-debuts-as-new-energy-car-brand/",
       "summary": "The company announced test drives from 21 December, subject to availability.",
       "detail": "The Combat is a plug-in hybrid, not a battery-only EV. JSW claims 89 km on electric power and more than 1,100 km with fuel and battery combined. These figures are not comparable ranges. Confirm local dealer slots; this announcement does not establish any particular showroom’s availability.",
-      "featured": false
+      "featured": false,
+      "sections": [
+        {
+          "heading": "What a plug-in hybrid is",
+          "text": "A plug-in hybrid combines an externally rechargeable battery with a combustion engine. It can drive on electric power for some journeys and use fuel as part of its longer-distance operation. That makes the two reported range figures describe different operating conditions."
+        },
+        {
+          "heading": "Reading the numbers",
+          "text": "The quoted electric-only range concerns driving using the battery, whereas the larger number includes both forms of stored energy. A battery-only EV has no equivalent fuel reserve, so its advertised electric range should not be compared directly with the combined range of this vehicle."
+        },
+        {
+          "heading": "Trying the vehicle",
+          "text": "A test-drive schedule does not guarantee a car is available at every dealership. Ask which variant is available, what charging arrangement is included, and how the vehicle behaves when the electric reserve is depleted. Compare ownership costs using both electricity and fuel rather than an EV-only running-cost assumption."
+        }
+      ]
     },
     {
       "id": "denza-india-d9-z9gt-launch",
@@ -106,7 +213,30 @@
       "url": "https://www.denza.com/in/car/z9gt",
       "summary": "The electric D9 MPV is listed at ₹90 lakh and the Z9GT at ₹1.568 crore ex-showroom.",
       "detail": "Denza’s India D9 brochure lists 730 km NEDC and 608 km WLTC for the same 115.07 kWh battery. The Z9GT is listed at 670 km NEDC. These are standardised claims, not observed driving ranges, and local stock is unconfirmed.",
-      "featured": false
+      "featured": false,
+      "sections": [
+        {
+          "heading": "Two different vehicle formats",
+          "text": "The D9 is an MPV, while the Z9GT offers a different vehicle format. Executives publishing prices and specification sheets are describing listed products, not promising immediate stock in each city."
+        },
+        {
+          "heading": "Why the same battery has different range figures",
+          "text": "NEDC and WLTC refer to different standardized test procedures. Each applies its own driving conditions and speed patterns, so figures from two cycles may differ even if the vehicle and battery are unchanged. A higher number under one cycle should not be interpreted as extra battery capacity."
+        },
+        {
+          "heading": "How to compare the offers",
+          "text": "Compare prices with batteries included and confirm the exact Indian variant, charger arrangement and local delivery. Ask for the brochure’s range test standard before comparing the listed number with a competing model. For journey planning, use conservative assumptions until measured real-world information is available."
+        }
+      ],
+      "photo": {
+        "path": "/assets/vehicles/denza-z9gt/1.jpg",
+        "alt": "Denza Z9 GT battery-electric car at an October 2026 Philippine preview",
+        "caption": "Denza Z9 GT BEV at the October 2026 Philippine preview; not an Indian showroom or D9 photo. Resized for the web.",
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denza_Z9_GT_Rime_Gold_preview_01.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
     },
     {
       "id": "tamil-nadu-public-ev-charging-connection-support",
@@ -120,7 +250,30 @@
       "url": "https://cms.tn.gov.in/cms_migrated/document/GO/ed_e_133_2026.pdf#page=3",
       "summary": "Eligible operators can receive 25% of electricity-connection development charges, up to ₹10 lakh per public station.",
       "detail": "The support is reimbursed after installation and commissioning, subject to verification. It does not cover 25% of every hardware purchase. The order sanctions ₹50 crore for FY 2026–27; the separate 20,000-station target covers five years and is not a count of open stations.",
-      "featured": false
+      "featured": false,
+      "sections": [
+        {
+          "heading": "What the reimbursement covers",
+          "text": "The order concerns defined development charges connected with obtaining an electricity connection for eligible public charging stations. It is not a blanket grant for an operator’s complete station budget. Site works, equipment and other expenses need to be considered separately."
+        },
+        {
+          "heading": "When support is received",
+          "text": "Eligibility and reimbursement depend on conditions in the government order. The payment is described as reimbursement after installation and commissioning, making this different from an automatic up-front discount on a charging unit. Operators should read the implementation requirements and account for the timing of payment."
+        },
+        {
+          "heading": "Understanding the headline numbers",
+          "text": "The annual budget allocation and five-year station target measure different things. Neither gives a confirmed number of operational charging points today. Drivers should use current network availability to plan trips; prospective operators should consult the order for documentation and eligibility."
+        }
+      ],
+      "photo": {
+        "path": "/assets/editorial/charging-kerala.jpg",
+        "alt": "Electric car beside a charging station in Thiruvananthapuram",
+        "caption": "Illustrative photograph: Kerala Government Secretariat charging station, 2020. Not a station funded by the Tamil Nadu order. Resized for the web.",
+        "author": "Shagil Kannur",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Electric_Car_and_Electric_Vehicle_Chargin_Station_at_Government_Secretariat,_Thiruvananthapuram.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
     },
     {
       "id": "mnre-almm-list-ii-net-metering-january-2027",
@@ -134,7 +287,21 @@
       "url": "https://mnre.gov.in/static/uploads/2026/12/73b53fd0821e88221b88f0d1e32eb0e8.pdf",
       "summary": "Net-metered and open-access projects commissioned from 1 January generally need cells from the approved list.",
       "detail": "Some already-committed projects may request case-by-case relief. Applicants must meet the relevant 31 December evidence conditions and apply to NISE by 15 January. This is not a general extension. The order does not lift domestic-content requirements for households claiming PM Surya Ghar assistance or reopen direct applications.",
-      "featured": false
+      "featured": false,
+      "sections": [
+        {
+          "heading": "What the approved list changes",
+          "text": "The List-II requirement addresses the solar cells used for projects in scope, including the specified net-metered and open-access installations. It is separate from simply choosing a panel wattage or selecting an inverter."
+        },
+        {
+          "heading": "Relief is not automatic",
+          "text": "The December memorandum describes a case-by-case process for certain projects with prior commitments. Relevant evidence dates and the application deadline matter, and an owner should not assume that an old quotation or order alone establishes eligibility. The decision for an individual case must come from the stated authority."
+        },
+        {
+          "heading": "Household subsidy remains separate",
+          "text": "The residential PM Surya Ghar programme has its own domestic-content and application conditions. A sourcing-rule exception should not be interpreted as a fresh subsidy slot or a blanket change to residential eligibility. Ask an installer to document compliant equipment and verify any exemption through the official source before proceeding."
+        }
+      ]
     },
     {
       "id": "mahindra-be6-xev9s-january-price-tables",
@@ -147,7 +314,21 @@
       "url": "https://www.mahindraelectricsuv.com/press-releases/Mahindra-expands-BE-6-SPORTEQ-and-XEV-9S-portfolio.html",
       "summary": "The new price tables take effect on 1 January 2027 and exclude the wall charger and installation.",
       "detail": "Mahindra lists the BE 6 SPORTEQ at ₹19.85–27.45 lakh and seven-seat XEV 9S at ₹22.35–30.85 lakh ex-showroom under the new tables. Select XEV 9S variants offer six seats for an additional ₹20,000. These are January figures, not December quotes or battery-finance entry prices.",
-      "featured": false
+      "featured": false,
+      "sections": [
+        {
+          "heading": "Comparing January prices",
+          "text": "The manufacturer has published a dated range of ex-showroom prices for two model lines. The figures are scheduled to take effect on 1 January, so they should remain separate from a dealer’s valid December quotation. A starting price is not the price of all batteries or trim levels."
+        },
+        {
+          "heading": "What is excluded",
+          "text": "The home wall charger and installation are outside the announced tables. A buyer’s final on-road quotation can also contain registration, insurance and other applicable items. The six-seat option on selected XEV 9S variants is an additional cost, not a universal feature on every trim."
+        },
+        {
+          "heading": "Before booking",
+          "text": "Request a written quotation for the specific battery and seat configuration, including the price validity and charger offer. Compare full vehicle prices including the battery; separately financed battery plans should be evaluated using their own repayment terms. The published manufacturer table is the starting point, not a promise of delivery-date pricing."
+        }
+      ]
     },
     {
       "id": "pm-surya-ghar-pauses-fresh-direct-applications",
@@ -161,7 +342,21 @@
       "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351419&lang=1&reg=3",
       "summary": "The ministry says fresh direct household applications are paused. Check the national portal for new slots.",
       "detail": "The direct channel reached 72 lakh active applications. States and Union Territories can still submit households under sanctioned utility-led allocations. The ministry may release new direct slots as inactive cases are removed; its 18 December notice did not give a reopening date. If you already applied, check your case through the national portal. A later 21 December memorandum schedules a reopening; see the newer News item and the Solar guide.",
-      "featured": true
+      "featured": true,
+      "sections": [
+        {
+          "heading": "Why a pause is different from cancellation",
+          "text": "The ministry’s notice describes the number of active cases in the direct route and the temporary pause in accepting new ones. It does not mean rooftop solar systems have stopped being installed or that all existing applications are cancelled."
+        },
+        {
+          "heading": "A separate allocation route",
+          "text": "The utility-led route described in the notice is managed under sanctioned allocations, separate from the direct household route. This distinction is important when interpreting reports about how many further households can be included. A direct applicant should check their own portal status."
+        },
+        {
+          "heading": "The later update",
+          "text": "A memorandum dated 21 December subsequently scheduled the regular-mode reopening for 4 January 2027 at 4 pm IST, subject to availability and revised time limits. See our separate reopening story for that development. If you have an existing installation case, consult the portal before creating a duplicate case or changing the selected vendor."
+        }
+      ]
     },
     {
       "id": "mahindra-beacon-name-reveal",
@@ -174,7 +369,21 @@
       "url": "https://www.mahindraelectricsuv.com/press-releases/Mahindra-names-its-all-new-flagship-electric-SUV-BEACON.html",
       "summary": "The model previously known as BE.07 is due to be unveiled on 11 January 2027 in Udaipur.",
       "detail": "Mahindra says the electric SUV uses its INGLO platform, seats seven and measures more than 4.7 metres long. This is a naming announcement, not the start of sales. The notice did not give a price, battery size, range or delivery date.",
-      "featured": true
+      "featured": true,
+      "sections": [
+        {
+          "heading": "From a programme name to a model",
+          "text": "The announcement attaches the name Beacon to the vehicle previously referred to as BE.07, and sets an unveiling date. It also identifies the INGLO platform and seven-seat configuration. These are useful facts for anyone following the development of Mahindra’s larger electric models."
+        },
+        {
+          "heading": "Why an unveiling is not a launch",
+          "text": "An unveiling can show a design or product before reservations, pricing, or deliveries begin. The manufacturer’s announcement does not establish those milestones, battery details or range. The dimensions and seat count alone do not tell us how practical the cargo space will be with every seat in use."
+        },
+        {
+          "heading": "What to watch next",
+          "text": "Future information should include certified range with its test cycle, battery and charging specifications, exact variant packaging, prices and customer delivery plans. Until Mahindra publishes those details, Beacon should be treated as an announced future vehicle rather than an EV available for immediate comparison or purchase."
+        }
+      ]
     },
     {
       "id": "tata-passenger-vehicles-january-2027-price-revision",
@@ -187,7 +396,21 @@
       "url": "https://nsearchives.nseindia.in/corporate/TATAMOTORSSJS_17122026155446_NSEBSEPriceHike.pdf#page=2",
       "summary": "Tata says the January 2027 price revision includes electric cars.",
       "detail": "The filing puts the increase at up to ₹35,000 across Tata’s passenger vehicles, including combustion and electric models. That is a portfolio-wide ceiling. Tata did not publish revised prices by model or variant in this filing.",
-      "featured": false
+      "featured": false,
+      "sections": [
+        {
+          "heading": "What an upper limit means",
+          "text": "Tata’s filing announces a maximum increase across the passenger-vehicle portfolio. That includes electric and combustion vehicles, but the wording does not say that every model will increase by the maximum amount."
+        },
+        {
+          "heading": "Why exact trim prices matter",
+          "text": "A price revision may be applied differently across variants. Without the new table, adding ₹35,000 to each currently listed EV would misrepresent what Tata announced. The change affects future prices; it does not establish a different December price."
+        },
+        {
+          "heading": "Buying near the changeover",
+          "text": "Ask for the current battery-inclusive ex-showroom quote, the date on which it expires and whether the final invoice is based on the booking or delivery date. Those terms can matter when purchase and registration happen in different months. Renew India’s catalogue should use exact updated prices only when reliable model-level information becomes available."
+        }
+      ]
     },
     {
       "id": "mahindra-xev-9e-stiluxe-launch",
@@ -200,7 +423,21 @@
       "url": "https://www.mahindraelectricsuv.com/press-releases/Mahindra-introduces-an-all-new-series-XEV-9e-STILUXE.html",
       "summary": "The new series starts at ₹22.75 lakh including the battery, before charger and installation charges.",
       "detail": "Mahindra announced 70 and 79 kWh batteries across four trims, at ₹22.75–30.45 lakh ex-showroom before the wall charger and installation. Bookings opened on 8 December and deliveries are scheduled from January 2027. The ₹13.65 lakh entry figure is for a separate battery financing plan.",
-      "featured": false
+      "featured": false,
+      "sections": [
+        {
+          "heading": "A replacement range",
+          "text": "STILUXE is described as the new series replacing the existing XEV 9e line-up. The announcement lists battery options and trim-level pricing. It changes what shoppers should look for in a current booking rather than automatically changing the specification of cars already delivered."
+        },
+        {
+          "heading": "Different ways of paying",
+          "text": "The ordinary price table includes the battery, while the lower ₹13.65 lakh entry figure belongs to a separate battery-financing arrangement. These figures represent different payment structures. The wall charger and installation are excluded from the ordinary table, which should be accounted for in the final quotation."
+        },
+        {
+          "heading": "Availability and comparisons",
+          "text": "Booking opening is an announcement of an order process, not proof that every configuration is in stock. Deliveries are scheduled from January 2027. Confirm the exact trim, battery capacity, charger terms and timing with the manufacturer; use a current model photo and matching specifications rather than attaching a replacement badge to old stock images."
+        }
+      ]
     },
     {
       "id": "honda-alpha-india-launch",
@@ -213,7 +450,21 @@
       "url": "https://www.hondacarindia.com/press-release/honda-alpha-makes-global-debut-in-india-heralding-electric-mobility",
       "summary": "Honda’s first India-made electric SUV starts at an introductory ₹18.99 lakh ex-showroom in Delhi.",
       "detail": "The ₹18.99 lakh starting price includes the battery. Honda separately offers a battery-financing option; its advertised entry price and running-cost assumptions are not the outright purchase price.",
-      "featured": true
+      "featured": true,
+      "sections": [
+        {
+          "heading": "The announced entry price",
+          "text": "Honda’s introductory battery-inclusive figure is the relevant starting point for someone considering buying the car outright. It refers to a Delhi ex-showroom amount rather than the full on-road cost in every Indian city."
+        },
+        {
+          "heading": "Understanding the alternative plan",
+          "text": "Battery financing is a separate ownership arrangement. The lower entry figure can be accompanied by payment obligations that depend on the scheme’s terms and usage assumptions. To compare with another EV, ask for the total amount paid over the chosen financing period rather than comparing first payments or advertised per-kilometre illustrations."
+        },
+        {
+          "heading": "Practical comparisons",
+          "text": "Buyers should review the exact trim, range cycle, charger and ownership terms before committing. An introductory price may have conditions or a limited validity period. The later first-drive review adds driving impressions, but does not replace published specifications or establish a controlled real-world range test."
+        }
+      ]
     },
     {
       "id": "fada-november-2026-electric-passenger-retail",
@@ -226,7 +477,21 @@
       "url": "https://fada.in/images/press-release/16b1629a8e2526FADA%20Releases%20November%202026%20Vehicle%20Retail%20Data.pdf#page=5",
       "summary": "The share was 4.12% a year earlier, according to FADA’s registration-based retail report.",
       "detail": "FADA recorded 473,673 passenger vehicles across all fuels in November. Electric models accounted for 7.34%, compared with 7.30% in October and 4.12% in November 2025. The figures are retail registrations, not automaker dispatches.",
-      "featured": false
+      "featured": false,
+      "sections": [
+        {
+          "heading": "What the share measures",
+          "text": "The electrically powered share is measured against all passenger-vehicle retail registrations in the same month. It is not the EV share of two-wheelers, buses or every vehicle category combined. The denominator in November was 473,673 passenger vehicles."
+        },
+        {
+          "heading": "Reading the change",
+          "text": "The November 2026 share of 7.34% is up 3.22 percentage points from 4.12% a year earlier. The month-to-month change from October’s 7.30% was 0.04 percentage points. These two comparisons tell different stories: the longer interval shows rising penetration, whereas the shorter one is relatively stable."
+        },
+        {
+          "heading": "What the numbers cannot answer",
+          "text": "A rounded market share should not be used to infer an exact EV registration count. The figures are retail registrations rather than manufacturers’ factory dispatches, and timing and vehicle supply can differ. A monthly market statistic also does not establish future prices or delivery times for a specific EV."
+        }
+      ]
     },
     {
       "id": "pm-kusum-december-2026-financial-closure",
@@ -240,7 +505,21 @@
       "url": "https://mnre.gov.in/static/uploads/2026/12/489e528f9cdb91c1248287fe7312fee4.pdf#page=5",
       "summary": "The revised deadline for financial closure under Components A and C is 31 December 2026.",
       "detail": "The change concerns eligible existing projects, not new applications. Projects with a power purchase agreement signed or a notice to proceed issued by 31 December 2025 still have a 31 March 2027 completion deadline.",
-      "featured": false
+      "featured": false,
+      "sections": [
+        {
+          "heading": "Two milestones, one extension",
+          "text": "The office memorandum changes the financial closure deadline for eligible projects. Financial closure concerns arranging the required finance, while project completion is a separate milestone. The latter deadline remains 31 March 2027 for the qualifying projects described in the notice."
+        },
+        {
+          "heading": "Who the change concerns",
+          "text": "The project must meet the relevant prior agreement or notice-to-proceed conditions. The update is not an open invitation to all farmers to begin a new application, nor does it replace the original scheme components and their eligibility rules."
+        },
+        {
+          "heading": "Checking a specific project",
+          "text": "A developer, implementing agency or farmer involved in a sanctioned project should confirm the project’s status and dates against the current official documentation. Individual standalone pumps and grid or feeder-level projects are not interchangeable categories; consult the relevant component before making assumptions about support or completion."
+        }
+      ]
     },
     {
       "id": "ev-sales-september",
@@ -253,7 +532,21 @@
       "url": "https://www.rediff.com/business/report/auto-india-ev-sales-surge-in-september-electric-car-sales-nearly-double-e-2w-sales-jump-89/20261013.htm",
       "summary": "September’s record retail figures point to growing demand for electric cars and two-wheelers.",
       "detail": "Rediff reports 333,634 EV retail sales across categories in September, up 74% year on year, citing FADA. Electric passenger vehicle sales rose 94.6%, while electric two-wheeler registrations increased 88.7%. These are monthly market figures, rather than a forecast for individual brands.",
-      "featured": true
+      "featured": true,
+      "sections": [
+        {
+          "heading": "The market figures in context",
+          "text": "The figures reported by Rediff draw on FADA’s retail data and cover registrations across electric vehicle categories. Passenger vehicles and electric two-wheelers are two distinct parts of the market, and their reported year-on-year growth rates should not be treated as a single number."
+        },
+        {
+          "heading": "Why retail matters",
+          "text": "Registrations indicate vehicles entering use, not necessarily vehicles manufactured or shipped to dealerships in the same period. A strong monthly result can reflect demand, availability and the timing of registrations. It is a useful measure of adoption but not a prediction of a particular brand’s future performance."
+        },
+        {
+          "heading": "How to use the comparison",
+          "text": "Compare like categories and consistent time periods. A growth percentage can be high when the starting base is small, so absolute numbers matter too. For an actual purchase decision, the relevant checks remain the model’s current price, local availability, charging options and suitability for your journeys."
+        }
+      ]
     },
     {
       "id": "vinfast-dealer-network",
@@ -266,7 +559,21 @@
       "url": "https://www.constructionworld.in/policy-updates-and-economic-news/vinfast-expands-india-ev-push-with-50-plus-e-motorcycle-showrooms/98716",
       "summary": "Dealer agreements set out plans for more than 50 showrooms across India.",
       "detail": "Construction World reports that VinFast signed letters of intent covering 34 cities in 15 states and territories. The agreements concern a dedicated electric motorcycle network. They describe planned expansion and should not be read as confirmation that all of these locations are already open.",
-      "featured": false
+      "featured": false,
+      "sections": [
+        {
+          "heading": "What the agreements cover",
+          "text": "The reported letters of intent describe plans for a dedicated electric motorcycle dealership network. The number of cities and proposed outlets are indications of intended reach, rather than a verified list of currently operating showrooms."
+        },
+        {
+          "heading": "Why a dealer network matters",
+          "text": "An electric two-wheeler owner needs more than a place to buy the vehicle. Service support, spare parts and warranty processes may be central to the experience. A planned dealership arrangement can indicate future coverage, but only an operating outlet establishes a specific location where a customer can receive support."
+        },
+        {
+          "heading": "Availability in your city",
+          "text": "Check a manufacturer’s current dealer locator or official contact before making plans to visit. Ask whether the particular model is available for demonstrations or sale and which location provides authorized after-sales service. Do not assume the announced outlet target has already been achieved."
+        }
+      ]
     },
     {
       "id": "solar-grid-constraints",
@@ -279,7 +586,21 @@
       "url": "https://www.reuters.com/business/energy/india-wastes-4-solar-power-amid-power-shortages-july-august-report-shows-2026-10-12/",
       "summary": "A new report highlights the importance of delivering clean power as well as generating it.",
       "detail": "Reuters, citing CREA, reports that grid constraints prevented absorption of about 4.2% of solar generation in July and August. India curtailed nearly 1.8 billion units of renewable electricity over that period, even as it experienced power shortages.",
-      "featured": true
+      "featured": true,
+      "sections": [
+        {
+          "heading": "Generation and delivery",
+          "text": "Renewable electricity has to be absorbed by the power system as it is generated, or stored and delivered later. If the grid cannot accept some output at the time it is available, generation may be curtailed even though electricity is needed elsewhere or at other times."
+        },
+        {
+          "heading": "What the July–August figure means",
+          "text": "The reported 4.2% refers to solar generation that could not be absorbed in the two-month period described by Reuters. The larger figure of roughly 1.8 billion units covers curtailed renewable electricity. These are grid-scale figures, not a promise about the output of an individual rooftop system."
+        },
+        {
+          "heading": "Why the issue matters",
+          "text": "Adding solar capacity is only one part of a reliable energy system. Transmission, demand patterns, storage, planning and coordination also influence how much generation is used. For a homeowner, the local connection and export conditions remain distinct from the national grid-level statistic."
+        }
+      ]
     },
     {
       "id": "maharashtra-solar-pumps",
@@ -293,7 +614,21 @@
       "url": "https://www.financialexpress.com/business/industry-saatvik-green-energy-bags-rs-100-crore-order-to-supply-5000-solar-pumps-in-maharashtra-4359221/",
       "summary": "A new supply order brings standalone solar irrigation back into focus.",
       "detail": "Financial Express reports that Saatvik secured an approximately ₹100 crore MSEDCL order under PM-KUSUM B. It covers installation of off-grid pumps and five years of maintenance, warranty and remote monitoring. This is a project order; it does not itself announce a new farmer application window.",
-      "featured": false
+      "featured": false,
+      "sections": [
+        {
+          "heading": "What the contract is for",
+          "text": "The reported order covers the supply and installation of standalone solar pumps under Component B of PM-KUSUM. It includes a maintenance and monitoring period. This is a procurement milestone for a defined project, rather than a direct retail purchase offer."
+        },
+        {
+          "heading": "Standalone solar irrigation",
+          "text": "A standalone pump uses solar energy for pumping without relying on a grid-connected pump arrangement. Its suitability depends on water requirements, the pumping head, equipment sizing and local conditions. The reported order does not establish one specification or price for all farmers."
+        },
+        {
+          "heading": "Checking scheme access",
+          "text": "A supply contract does not automatically create a new public application window. Interested farmers should check the relevant state implementing agency and current application eligibility, documentation and payment instructions before committing. Maintenance obligations and warranty terms are especially important when equipment will be used away from grid infrastructure."
+        }
+      ]
     },
     {
       "id": "audi-local-ev-plans",
@@ -306,7 +641,21 @@
       "url": "https://www.business-standard.com/companies/news/audi-india-mulls-local-ev-production-aims-to-double-mkt-share-in-3-5-years-126101100396_1.html",
       "summary": "Local manufacturing is being evaluated as part of Audi’s India growth strategy.",
       "detail": "Business Standard’s PTI report says Audi is considering local battery-electric vehicle production while aiming to expand its luxury-market share over three to five years. The report describes an option under consideration, rather than a confirmed production launch or a model availability date.",
-      "featured": false
+      "featured": false,
+      "sections": [
+        {
+          "heading": "What is under consideration",
+          "text": "The report says Audi is evaluating whether to manufacture a battery-electric vehicle locally in India. It relates this to the company’s growth strategy, not to a named model with a confirmed launch date."
+        },
+        {
+          "heading": "Why production location matters",
+          "text": "Local assembly or manufacturing may change logistics, supply and the mix of imported and local content, but any resulting pricing would depend on the actual production approach, applicable duties, costs and the manufacturer’s decisions. Local production does not guarantee a particular retail price."
+        },
+        {
+          "heading": "What to expect from future announcements",
+          "text": "A confirmed project would need clearer information about the model, investment, location, production schedule and customer availability. Until that appears, treat the reported option as a possible strategy. Compare cars using present official prices and local availability rather than an assumed future manufacturing saving."
+        }
+      ]
     },
     {
       "id": "trichy-rooftop-interest",
@@ -320,7 +669,21 @@
       "url": "https://timesofindia.indiatimes.com/city/trichy/solar-subsidy-boosts-rooftop-installation-demand-two-fold-in-trichy/articleshow/134840234.cms",
       "summary": "Rooftop enquiries and applications have increased following Tamil Nadu’s top-up subsidy announcement.",
       "detail": "The Times of India reports that Trichy received 1,020 applications in two months after additional state support was announced under PM Surya Ghar. The report concerns Tamil Nadu; readers elsewhere should check their own state’s rules and electricity distributor before assuming the same support applies.",
-      "featured": true
+      "featured": true,
+      "sections": [
+        {
+          "heading": "The local response",
+          "text": "The report concerns Trichy after an additional state subsidy announcement. It records increased applications over two months; this is a local indication of interest in household rooftop solar, not a national count or a measured total of completed systems."
+        },
+        {
+          "heading": "One subsidy does not fit every household",
+          "text": "A central scheme can operate alongside different state-level benefits. A consumer must satisfy the requirements of the relevant programme and location, and an application is not necessarily an approved installation or payment."
+        },
+        {
+          "heading": "Making a decision",
+          "text": "Homeowners should check the official portal and local distributor’s current rules before calculating a subsidy. Compare written installation quotations, the proposed system size and expected output. Use the same eligibility and cost assumptions across quotations, and treat any savings estimate as conditional on actual generation and consumption."
+        }
+      ]
     }
   ]
 }
