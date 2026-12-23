@@ -68,15 +68,72 @@
   tabs.forEach(t=>t.addEventListener('click',()=>{type=t.dataset.evType;if(type!=='car'&&type!=='all')body.value='all';filter();}));search.addEventListener('input',filter);brand.addEventListener('change',filter);budget.addEventListener('change',filter);
   body.addEventListener('change',()=>{if(body.value!=='all')type='car';filter();});
   document.querySelector('#ev-reset').addEventListener('click',()=>{type='all';brand.value='all';budget.value='all';body.value='all';search.value='';filter();});
-  function cell(tag,text){const el=document.createElement(tag);el.textContent=text;return el;}
+  const panel=document.querySelector('#ev-comparison'), tray=document.querySelector('#ev-compare-tray'), target=document.querySelector('#ev-compare-table');
+  const openButton=document.querySelector('#ev-open-compare'), closeButton=document.querySelector('#ev-close-compare'), message=document.querySelector('#ev-compare-message');
+  const checks=[...document.querySelectorAll('[data-compare]')];
+  (params.get('compare')||'').split(',').filter(s=>models.has(s)).slice(0,3).forEach(s=>selected.add(s));
+  const label=v=>[v.brand,v.name].join(' ');
+  function cell(tag,text,cls){const el=document.createElement(tag);el.textContent=text||'';if(cls)el.className=cls;return el;}
+  function btn(text,cls,action,ariaLabel){const el=cell('button',text,cls);el.type='button';if(ariaLabel)el.setAttribute('aria-label',ariaLabel);el.addEventListener('click',action);return el;}
+  function modelLink(v,text){const a=cell('a',text);a.href='/explore-evs/'+v.slug+'/';a.target='_self';return a;}
+  function syncSelectionUrl(){const url=new URL(location.href);if(selected.size)url.searchParams.set('compare',[...selected].join(','));else url.searchParams.delete('compare');history.replaceState(null,'',url);}
+  function remove(slug){selected.delete(slug);message.textContent='';syncSelectionUrl();compare();if(panel.open)closeButton.focus();else if(selected.size)openButton.focus();else checks.find(x=>x.dataset.compare===slug)?.focus();}
+  function close(){if(panel.open)panel.close();}
+  function clear(){selected.clear();message.textContent='';syncSelectionUrl();compare();}
   function compare(){
-    const panel=document.querySelector('#ev-comparison'), target=document.querySelector('#ev-compare-table');panel.hidden=selected.size===0;target.replaceChildren();
-    if(!selected.size)return;
-    const rows=[...selected].map(s=>models.get(s)),table=document.createElement('table'),thead=document.createElement('thead'),head=document.createElement('tr');head.append(cell('th','Model'));
-    rows.forEach(v=>{const th=cell('th',''),a=document.createElement('a');a.href='/explore-evs/'+v.slug+'/';a.target='_self';a.textContent=v.brand+' '+v.name;th.append(a);head.append(th);});thead.append(head);table.append(thead);
-    const body=document.createElement('tbody');[['Claimed range','range'],['Battery capacity','battery'],['Listed ex-showroom price','price']].forEach(([label,key])=>{const tr=document.createElement('tr');tr.append(cell('th',label));rows.forEach(v=>tr.append(cell('td',v[key])));body.append(tr);});table.append(body);target.append(table);
+    const rows=[...selected].map(s=>models.get(s));
+    checks.forEach(x=>{x.checked=selected.has(x.dataset.compare);});
+    tray.hidden=!rows.length;panel.hidden=!rows.length;
+    const count=document.querySelector('#ev-compare-count');
+    count.textContent=rows.length+' of 3 selected';
+    openButton.disabled=rows.length<2;
+    openButton.textContent=rows.length===1?'Select one more':'Compare '+rows.length+' vehicles →';
+    const chips=document.querySelector('#ev-compare-chips');chips.replaceChildren();
+    rows.forEach(v=>chips.append(btn(v.name+' ×','compare-chip',()=>remove(v.slug),'Remove '+label(v)+' from comparison')));
+    if(rows.length<2){close();target.replaceChildren();return;}
+    const table=document.createElement('table');table.className='compare-spec-table';
+    table.setAttribute('aria-label','Specifications for '+rows.map(label).join(', '));
+    const cols=document.createElement('colgroup');const first=document.createElement('col');first.className='compare-label-col';cols.append(first);rows.forEach(()=>cols.append(document.createElement('col')));table.append(cols);
+    const thead=document.createElement('thead'),head=document.createElement('tr'),corner=cell('th','MODELS','compare-corner');corner.scope='col';head.append(corner);
+    rows.forEach(v=>{
+      const th=cell('th','','compare-model');th.scope='col';
+      const removeButton=btn('×','compare-remove',()=>remove(v.slug),'Remove '+label(v));th.append(removeButton);
+      if(v.image){const img=document.createElement('img');img.src=v.image.path;img.alt=v.image.alt;img.width=320;img.height=200;th.append(img);}
+      th.append(cell('span',v.brand,'compare-brand'),cell('strong',v.name,'compare-name'),modelLink(v,'Model guide ↗'));head.append(th);
+    });thead.append(head);table.append(thead);
+    const tbody=document.createElement('tbody');
+    const addRow=(label,key,cls='')=>{
+      const tr=document.createElement('tr');const th=cell('th',label);th.scope='row';tr.append(th);
+      rows.forEach(v=>tr.append(cell('td',v[key]||'Not listed',cls)));tbody.append(tr);
+    };
+    addRow('Ex-showroom price','price','compare-key');
+    addRow('Claimed range','range','compare-key');
+    addRow('Battery capacity','battery','compare-key');
+    addRow('Body style','body');
+    addRow('Charging','charging');
+    addRow('Price conditions','priceNote','compare-note');
+    const variants=document.createElement('tr'),vth=cell('th','Model variants');vth.scope='row';variants.append(vth);
+    rows.forEach(v=>{
+      const td=cell('td','');if(!v.variants?.length)td.textContent='Not listed';
+      else{
+        const details=document.createElement('details');details.append(cell('summary','View '+v.variants.length+' variant'+(v.variants.length===1?'':'s')));
+        const list=document.createElement('ul');list.className='compare-variants';v.variants.forEach(item=>{
+          const li=document.createElement('li');li.append(cell('strong',item.name),cell('span',[item.battery,item.range].filter(Boolean).join(' · ')));
+          list.append(li);
+        });details.append(list,modelLink(v,'See full model details ↗'));td.append(details);
+      }variants.append(td);
+    });tbody.append(variants);
+    addRow('Availability','availabilityNote','compare-note');table.append(tbody);target.replaceChildren();target.append(table);
+    document.querySelector('#ev-compare-subtitle').textContent=rows.length+' vehicles selected · Compare key specifications and variants';
   }
-  document.querySelectorAll('[data-compare]').forEach(input=>input.addEventListener('change',()=>{const message=document.querySelector('#ev-compare-message');if(input.checked&&selected.size===3){input.checked=false;message.textContent='Choose up to three models. Remove one to add another.';return;}message.textContent='';if(input.checked)selected.add(input.dataset.compare);else selected.delete(input.dataset.compare);compare();}));
-  document.querySelector('#ev-clear-compare').addEventListener('click',()=>{selected.clear();document.querySelectorAll('[data-compare]').forEach(x=>x.checked=false);document.querySelector('#ev-compare-message').textContent='';compare();});
-  filter();
+  checks.forEach(input=>input.addEventListener('change',()=>{
+    if(input.checked&&selected.size===3&&!selected.has(input.dataset.compare)){input.checked=false;message.textContent='Maximum 3 vehicles. Remove one to add another.';return;}
+    message.textContent='';if(input.checked)selected.add(input.dataset.compare);else selected.delete(input.dataset.compare);syncSelectionUrl();compare();
+  }));
+  openButton.addEventListener('click',()=>{if(selected.size>=2&&!panel.open){panel.showModal();panel.scrollTop=0;closeButton.focus({preventScroll:true});}});
+  closeButton.addEventListener('click',close);
+  document.querySelector('#ev-back-compare').addEventListener('click',close);
+  panel.addEventListener('close',()=>{if(!openButton.disabled)openButton.focus();});
+  document.querySelector('#ev-clear-compare').addEventListener('click',clear);
+  filter();compare();
 })();
