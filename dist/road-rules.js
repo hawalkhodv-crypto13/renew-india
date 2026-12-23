@@ -8,5 +8,5 @@ window.roadRules={
  jaipur:{mode:'zero',note:'Rajasthan EV Policy 2022: motor vehicle and green tax exemption during the policy period through 2027. Confirm registration classification.',source:'https://istart.rajasthan.gov.in/public/pdf/REVP_2022.pdf'},
  ahmedabad:{mode:'unknown',note:'Gujarat: the earlier temporary concession cannot safely be assumed to continue. Current road tax is unconfirmed here and is NOT treated as zero.',source:'https://cot.gujarat.gov.in/'},
  kolkata:{mode:'unknown',note:'West Bengal: a current applicable exemption or rate was not verified. Road tax is unconfirmed here and is NOT treated as zero.',source:'https://transport.wb.gov.in/'},
- lucknow:{mode:'unknown',note:'Uttar Pradesh: the amended exemption and your vehicle’s conditions need confirmation. Road tax is unconfirmed here and is NOT treated as zero.',source:'https://uptransport.upsdc.gov.in/'}
+ lucknow:{mode:'unknown',note:'Uttar Pradesh: the 5 November 2025 order provides road-tax exemption for eligible pure EVs purchased and registered in the state through 13 October 2027. Confirm eligibility and registration date with the RTO. Without confirmation this calculator leaves road tax unknown; enter a confirmed quote in the override.',source:'https://upidadv.up.gov.in/upload/PublicationRequest/175129/TransportLKO1071125Notification638981269934059065.pdf#page=3'}
 };

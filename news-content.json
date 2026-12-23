@@ -1,6 +1,60 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "stories": [
+    {
+      "id": "pm-surya-ghar-january-reopening-and-timelines",
+      "title": "PM Surya Ghar schedules a January reopening with shorter application timelines",
+      "date": "2026-12-21",
+      "categories": [
+        "Solar",
+        "Government schemes"
+      ],
+      "source": "MNRE office memorandum (published copy)",
+      "url": "https://www.energetica-india.net/download.php?archivo=346PDn5uEdCuavPSqBl2DXO4AZ6N1CjZ8uIL6UUa75UMaPnrW4iI4S.pdf&seccion=news",
+      "summary": "Regular-mode applications are scheduled to reopen on 4 January 2027 at 4 pm IST, subject to available slots.",
+      "detail": "From 22 December, regular households generally have 7 days to select a vendor; non-loan installation details are due within 30 days of selection. Loan cases have separate deadlines. Inactive applications are archived weekly, and the 31 March 2027 subsidy submission deadline remains. Check pmsuryaghar.gov.in for any later notice; a new application does not guarantee funding.",
+      "featured": true
+    },
+    {
+      "id": "honda-alpha-first-drive-december",
+      "title": "First drive of the Honda ALPHA: handling and efficiency impressions",
+      "date": "2026-12-22",
+      "categories": [
+        "EVs"
+      ],
+      "source": "Autocar India first-drive review",
+      "url": "https://www.autocarindia.com/car-reviews/honda-alpha-review-a-different-kind-of-electric-suv-440675",
+      "summary": "Autocar’s reviewer found the ALPHA responsive through corners, with relatively firm suspension and noticeable road noise.",
+      "detail": "The reviewer observed around 6 km/kWh during the drive. That is a first-drive observation, not a controlled full-battery range test or a replacement for the certified MIDC figure.",
+      "featured": false
+    },
+    {
+      "id": "india-eu-fta-signature-evs",
+      "title": "India and EU sign trade agreement; EV tariff changes are not yet effective",
+      "date": "2026-12-16",
+      "categories": [
+        "EVs",
+        "Government schemes"
+      ],
+      "source": "Council of the European Union treaty register",
+      "url": "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?docLanguage=en&id=2026023",
+      "summary": "The register records the agreement’s signature on 16 December in Brussels.",
+      "detail": "As checked on 23 December, the register gives no entry-into-force date. Any vehicle tariff concessions depend on the applicable final terms, origin rules and implementation. Signing alone does not reduce the current showroom price of an imported EV.",
+      "featured": false
+    },
+    {
+      "id": "baaz-2-commercial-scooter-swap-reveal",
+      "title": "Baaz shows its next-generation delivery scooter and battery-swapping system",
+      "date": "2026-12-17",
+      "categories": [
+        "EVs"
+      ],
+      "source": "Baaz announcement via Tomorrow’s India",
+      "url": "https://tomorrowsindia.com/pr-and-media/6b23b634527e0f6e839890a2",
+      "summary": "The commercial mobility system includes a delivery scooter, 1.5 kWh LFP battery and automated swap station.",
+      "detail": "Baaz expects the first 2.0 units from March 2027. Its current site lists Delhi NCR as live, with Bengaluru and Mumbai planned. This is a commercial subscription system, not a confirmed retail purchase price or an announcement of new operating swap sites.",
+      "featured": false
+    },
     {
       "id": "delhi-commercial-ev-registration-january-2027",
       "title": "Delhi’s January EV registration rule covers new three-wheelers and light goods carriers",
@@ -106,7 +160,7 @@
       "source": "Ministry of New and Renewable Energy / PIB",
       "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351419&lang=1&reg=3",
       "summary": "The ministry says fresh direct household applications are paused. Check the national portal for new slots.",
-      "detail": "The direct channel reached 72 lakh active applications. States and Union Territories can still submit households under sanctioned utility-led allocations. The ministry may release new direct slots as inactive cases are removed; its 18 December notice did not give a reopening date. If you already applied, check your case through the national portal.",
+      "detail": "The direct channel reached 72 lakh active applications. States and Union Territories can still submit households under sanctioned utility-led allocations. The ministry may release new direct slots as inactive cases are removed; its 18 December notice did not give a reopening date. If you already applied, check your case through the national portal. A later 21 December memorandum schedules a reopening; see the newer News item and the Solar guide.",
       "featured": true
     },
     {
