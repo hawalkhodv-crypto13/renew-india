@@ -1,6 +1,67 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "stories": [
+    {
+      "id": "bescom-pm-edrive-operator-proposals-december-2026",
+      "title": "BESCOM displays 30 December deadline for public charging proposals",
+      "date": "2026-12-24",
+      "categories": [
+        "EVs",
+        "Government schemes"
+      ],
+      "source": "BESCOM PM E-DRIVE portal",
+      "url": "https://evkarnataka.bescom.org/EVPMCD/",
+      "summary": "Karnataka’s portal lists a 30 December cutoff for eligible public charge-point and battery-swapping operators; these are proposals, not new stations.",
+      "detail": "On 24 December, BESCOM’s public portal displayed a closing time of 5:30:59 pm on 30 December 2026 (local time) for Category C and D operator proposals. BESCOM collects and forwards eligible proposals to the Ministry of Heavy Industries (MHI), which decides whether they qualify for support. The banner is a published deadline; operators should confirm current portal status and any revised notice before submitting.",
+      "featured": true,
+      "sections": [
+        {
+          "heading": "Who the two categories cover",
+          "text": "Category C covers public charging sites outside the scheme’s government and public-sector categories, such as eligible commercial locations and sites along roads. Category D covers battery swapping and battery charging stations. The proposal window is aimed at eligible businesses operating charging or swapping infrastructure, not people applying for an electric car or a home wallbox."
+        },
+        {
+          "heading": "What the support can fund",
+          "text": "The national operational guidelines provide for support at 80% of eligible upstream infrastructure costs under these two categories. Upstream work may include the electricity connection infrastructure, transformers, cabling and associated civil works. It does not mean that 80% of the charger purchase or project budget is reimbursed. Applicable cost benchmarks and the final MHI approval matter."
+        },
+        {
+          "heading": "What EV drivers should expect",
+          "text": "This is a planning and proposal stage. It does not establish the number of chargers that will eventually be built, their prices, locations or opening dates. Drivers should check existing station networks for operational charging, not use a submitted proposal as a travel stop."
+        }
+      ],
+      "sources": [
+        {
+          "label": "MHI operational guidelines, category table",
+          "url": "https://pmedrive.heavyindustries.gov.in/docs/policy_document/EV%20PCS%20operational%20guidelines_F.pdf#page=6"
+        }
+      ]
+    },
+    {
+      "id": "tata-elxsi-acko-ev-battery-intelligence",
+      "title": "Tata Elxsi and ACKO explore battery data for EV ownership",
+      "date": "2026-12-22",
+      "categories": [
+        "EVs"
+      ],
+      "source": "Tata Elxsi stock-exchange disclosure",
+      "url": "https://d1y69b020rytqm.cloudfront.net/PDF/Corporate-Policies/December2026/PressRelease-22122026.pdf#page=2",
+      "summary": "The companies announced an exploratory collaboration involving battery health, usage and charging data, with consent, for insurance, warranties and resale.",
+      "detail": "Tata Elxsi and ACKO announced on 22 December that they would explore uses for the MOBIUS+ battery intelligence platform across electric vehicle ownership. They did not announce a new policy for consumers, a launch date, an insurance discount or a public battery-health certificate.",
+      "featured": true,
+      "sections": [
+        {
+          "heading": "Why battery condition matters",
+          "text": "Age and kilometres alone do not explain the condition of a used EV battery. Charging routines, heat and how a vehicle is driven can affect degradation. A buyer comparing two otherwise similar EVs may therefore find that the batteries offer different usable capacity. More meaningful information could support a better assessment of a car’s condition and help a seller explain its value."
+        },
+        {
+          "heading": "What the collaboration would explore",
+          "text": "The platform is designed to analyse battery-health and vehicle-use information with the owner’s explicit permission. The announced areas of exploration include insurance risk, warranty administration and used-vehicle valuations. The release emphasises consent and transparency. A potential insurer use is not the same as a promise that any particular driver will qualify for lower premiums."
+        },
+        {
+          "heading": "What owners can do today",
+          "text": "When comparing used EVs, ask for the available manufacturer diagnostics, service history, battery warranty terms and charging behaviour where documented. Confirm which party can access a battery report and what it actually measures. The newly announced collaboration is still exploratory, so these practical checks are more useful than assuming new services are already available."
+        }
+      ]
+    },
     {
       "id": "pm-surya-ghar-january-reopening-and-timelines",
       "title": "PM Surya Ghar schedules a January reopening with shorter application timelines",
@@ -21,11 +82,15 @@
         },
         {
           "heading": "Planning before the window opens",
-          "text": "A seven-day vendor-selection period is short if a homeowner has not compared installers. Shortlist two registered vendors, discuss roof size and the installation timetable, and verify that they can accept a portal case. The 30-day installation-submission period applies to non-loan cases and runs from vendor selection. A loan-funded project has its own milestones. Do not assume that switching vendor restarts the clock."
+          "text": "A seven-day vendor-selection period is short if a homeowner has not compared installers. Shortlist two registered vendors, discuss roof size and the installation timetable, and verify that they can accept a portal case. The 30-day installation-submission period applies to non-loan cases and runs from vendor selection. A loan-funded project has its own milestones. Do not assume that switching vendor restarts the clock. The selected vendor also has seven days to upload the signed agreement. A “Give It Up” application receives no central subsidy and cannot switch back to the subsidised route."
         },
         {
           "heading": "The funding question",
           "text": "A submitted application is not the same as an approved grant. Before ordering panels, check the official portal for the current application status and make sure the proposed equipment and installer meet the scheme conditions. The March completion/submission deadline remains a separate milestone."
+        },
+        {
+          "heading": "Progress as of 22 December",
+          "text": "MNRE reported on 23 December that 75.13 lakh households had benefited under the programme and around 22 GW of rooftop capacity had been commissioned by 22 December. Nearly 34 lakh households reported a zero electricity bill for at least one billing cycle; that is not a promise of recurring zero bills. These figures describe progress, not the number of new regular application slots available in January."
         }
       ],
       "photo": {
@@ -36,7 +101,17 @@
         "license": "CC BY 4.0",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rooftop_Solar_Panels_3KW.jpg",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
-      }
+      },
+      "sources": [
+        {
+          "label": "MNRE progress release, 23 December",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2353984&lang=1&reg=3"
+        },
+        {
+          "label": "National PM Surya Ghar portal",
+          "url": "https://pmsuryaghar.gov.in/"
+        }
+      ]
     },
     {
       "id": "honda-alpha-first-drive-december",
@@ -90,6 +165,16 @@
         {
           "heading": "What this means for prices",
           "text": "Customs duties are only one part of a showroom price. Taxes, logistics, equipment and the manufacturer’s pricing decisions also matter. Until the effective terms and revised model prices are published, a predicted reduction in a particular EV’s Indian price would be speculation."
+        },
+        {
+          "heading": "A separate manufacturing incentive",
+          "text": "A 23 December parliamentary reply reported no applications during the 2025 window for the separate Scheme to Promote Manufacturing of Electric Passenger Cars in India. Its conditional 15% basic customs duty is for approved manufacturers that meet investment and localisation conditions, subject to import limits and a minimum vehicle value. It is not an across-the-board EV import tax or the tariff schedule in the India–EU agreement."
+        }
+      ],
+      "sources": [
+        {
+          "label": "MHI reply in Parliament, 23 December",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2353605&lang=1&reg=1"
         }
       ]
     },

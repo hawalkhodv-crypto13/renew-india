@@ -10478,12 +10478,13 @@
     "body": "SUV",
     "range": "473 km (listed; varies by variant)",
     "battery": "116 kWh",
-    "price": "₹310.00 lakh",
+    "price": "From ₹3.15 crore",
     "officialUrl": "https://www.carwale.com/mercedes-benz-cars/g-class-electric/",
     "sourceLabel": "CarWale",
     "sources": [
       "https://www.carwale.com/mercedes-benz-cars/g-class-electric/",
-      "https://www.mercedes-benz.co.in/passengercars/models/electric.html"
+      "https://www.mercedes-benz.co.in/passengercars/models/electric.html",
+      "https://www.mercedes-benz.co.in/passengercars/buy/new-car/search-results.html/vehicleCategory-new-passenger-cars/brand-Mercedes-Benz/modelIdentifier-G/bodyType-SUV_OFFROADER?emhcolor=PAINT_COLOR_BLUE&emhfuelType=ELECTRIC"
     ],
     "benefits": [
       "Transmission Type: Automatic.",
@@ -10500,7 +10501,7 @@
         "name": "G580 with EQ technology 116.0 kWh",
         "battery": "116 kWh",
         "range": "473 km",
-        "price": 31000000
+        "price": 31500000
       }
     ],
     "images": [
@@ -10529,10 +10530,10 @@
         "sourceUrl": "https://www.carwale.com/mercedes-benz-cars/g-class-electric/"
       }
     ],
-    "priceMin": 31000000,
-    "priceMax": 31000000,
-    "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote.",
-    "priceChecked": "14 October 2026"
+    "priceMin": 31500000,
+    "priceMax": 31500000,
+    "priceNote": "Mercedes-Benz India’s electric model overview lists a ₹3.15 crore starting price for the G-Class Electric. Confirm exact configuration, local ex-showroom and on-road quote.",
+    "priceChecked": "24 December 2026"
   },
   {
     "slug": "mercedes-benz-maybach-eqs-suv",
@@ -11723,14 +11724,16 @@
     "name": "Nexon EV",
     "type": "car",
     "body": "SUV",
-    "range": "325–489 km (listed; varies by variant)",
+    "range": "275–489 km (MIDC P1+P2; 30/45 kWh)",
     "battery": "30–45 kWh",
     "price": "₹11.63 lakh – ₹17.89 lakh",
     "officialUrl": "https://www.carwale.com/tata-cars/nexon-ev/",
     "sourceLabel": "CarWale",
     "sources": [
       "https://www.carwale.com/tata-cars/nexon-ev/",
-      "https://ev.tata.cars/support.html"
+      "https://ev.tata.cars/support.html",
+      "https://ev.tata.cars/nexon/ev/specifications.html",
+      "https://ev.tata.cars/nexon/ev.html"
     ],
     "benefits": [
       "Seating Capacity: 5.",
@@ -11739,56 +11742,57 @@
     ],
     "facts": [
       "Specification examples refer to Creative 45.0 kWh. Other variants can have different equipment and performance.",
-      "The source lists 8 variants. Review the variant table and confirm the exact model year before booking."
+      "The source lists 8 variants. Review the variant table and confirm the exact model year before booking.",
+      "Tata’s range table reports 275 km on MIDC Parts 1+2 for the 30 kWh model and 325 km on MIDC Part 1 alone. The 45 kWh model is rated at 489 km on Parts 1+2. Compare like test cycles, not the old mixed-cycle endpoints."
     ],
     "availabilityNote": "Listed as available in CarWale’s India catalogue, checked 14 October 2026. Confirm local stock, variant and delivery dates.",
     "variants": [
       {
         "name": "Creative 45.0 kWh",
         "battery": "45 kWh",
-        "range": "489 km",
+        "range": "489 km (MIDC P1+P2)",
         "price": 1163481
       },
       {
         "name": "Creative Plus 30.0 kWh",
         "battery": "30 kWh",
-        "range": "325 km",
+        "range": "275 km (MIDC P1+P2); 325 km (P1)",
         "price": 1249000
       },
       {
         "name": "Fearless 30.0 kWh",
         "battery": "30 kWh",
-        "range": "325 km",
+        "range": "275 km (MIDC P1+P2); 325 km (P1)",
         "price": 1329000
       },
       {
         "name": "Fearless 45.0 kWh",
         "battery": "45 kWh",
-        "range": "489 km",
+        "range": "489 km (MIDC P1+P2)",
         "price": 1534000
       },
       {
         "name": "Empowered 45.0 kWh",
         "battery": "45 kWh",
-        "range": "489 km",
+        "range": "489 km (MIDC P1+P2)",
         "price": 1634000
       },
       {
         "name": "Empowered Plus A  45.0 kWh",
         "battery": "45 kWh",
-        "range": "489 km",
+        "range": "489 km (MIDC P1+P2)",
         "price": 1769000
       },
       {
         "name": "Empowered Plus A  45.0 kWh Dark Edition",
         "battery": "45 kWh",
-        "range": "489 km",
+        "range": "489 km (MIDC P1+P2)",
         "price": 1789000
       },
       {
         "name": "Empowered Plus A  45.0 kWh Red Dark Edition",
         "battery": "45 kWh",
-        "range": "489 km",
+        "range": "489 km (MIDC P1+P2)",
         "price": 1789000
       }
     ],
@@ -11821,7 +11825,9 @@
     "priceMin": 1163481,
     "priceMax": 1789000,
     "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote. Available with Battery as a Service option - costs approx. Rs 5.35 Lakh less, with an additional charge Rs 4.4/km battery rental charge.",
-    "priceChecked": "14 October 2026"
+    "priceChecked": "14 October 2026",
+    "charging": "45 kWh model: about 40 min, 10–80% at a 60 kW DC charger (Tata claim)",
+    "verifiedOn": "2026-12-24"
   },
   {
     "slug": "tata-punch-ev",
@@ -12080,7 +12086,7 @@
     "name": "Tiago EV",
     "type": "car",
     "body": "Hatchback",
-    "range": "170–215 km (listed; varies by variant)",
+    "range": "226–285 km (certified MIDC; next-gen)",
     "battery": "19.2–24 kWh",
     "price": "From ₹6.99 lakh",
     "officialUrl": "https://www.carwale.com/tata-cars/tiago-ev/",
@@ -12088,7 +12094,9 @@
     "sources": [
       "https://www.carwale.com/tata-cars/tiago-ev/",
       "https://ev.tata.cars/tiago/ev/price.html",
-      "https://ev.tata.cars/content/tml/ev/in/en/tiago/ev/specifications.html"
+      "https://ev.tata.cars/content/tml/ev/in/en/tiago/ev/specifications.html",
+      "https://ev.tata.cars/tiago/ev/next-gen/faqs.html",
+      "https://ev.tata.cars/tiago/ev.html"
     ],
     "benefits": [
       "Seating Capacity: 5.",
@@ -12097,30 +12105,31 @@
     ],
     "facts": [
       "Specification examples refer to Smart 19.2 kWh. Other variants can have different equipment and performance.",
-      "The source lists 4 variants. Review the variant table and confirm the exact model year before booking."
+      "The source lists 4 variants. Review the variant table and confirm the exact model year before booking.",
+      "The Next Gen Tiago.ev specification table lists certified MIDC range of 226 km (19.2 kWh) and 285 km (24 kWh); the C75 estimates of 160–170 and 205–215 km are different, not certified test-cycle ranges. This corrects the earlier C75 figures shown as claimed range."
     ],
     "availabilityNote": "Listed as available in CarWale’s India catalogue, checked 14 October 2026. Confirm local stock, variant and delivery dates.",
     "variants": [
       {
         "name": "Smart 19.2 kWh",
         "battery": "19.2 kWh",
-        "range": "170 km",
+        "range": "226 km (MIDC); 160–170 km (Tata C75)",
         "price": 699000
       },
       {
         "name": "Pure Plus 19.2 kWh",
         "battery": "19.2 kWh",
-        "range": "170 km"
+        "range": "226 km (MIDC); 160–170 km (Tata C75)"
       },
       {
         "name": "Pure Plus 24.0 kWh",
         "battery": "24 kWh",
-        "range": "215 km"
+        "range": "285 km (MIDC P1+P2); 205–215 km (Tata C75)"
       },
       {
         "name": "Creative Plus 24.0 kWh",
         "battery": "24 kWh",
-        "range": "215 km"
+        "range": "285 km (MIDC P1+P2); 205–215 km (Tata C75)"
       }
     ],
     "images": [
@@ -12152,7 +12161,9 @@
     "priceMin": 699000,
     "priceMax": null,
     "priceNote": "Tata’s battery-inclusive ex-showroom starting price for Smart 19. Confirm the other trim prices with your dealer; separate battery financing is not included.",
-    "priceChecked": "22 December 2026"
+    "priceChecked": "22 December 2026",
+    "charging": "Both packs: about 35 min, 10–80% at a 30 kW DC charger (Tata claim)",
+    "verifiedOn": "2026-12-24"
   },
   {
     "slug": "tata-tigor-ev",
