@@ -21,6 +21,12 @@ for p,s in parsed.items():
   elif tag=='script' and path.suffix=='.js' and parse_qs(u.query).get('v') != [hashlib.sha256(path.read_bytes()).hexdigest()[:12]]:errors.append(f'{p.relative_to(dist)}: stale script version {u.path}')
   elif u.fragment and path.suffix=='.html' and path in parsed and not any(a.get('id')==unquote(u.fragment) for t,a in parsed[path].items):errors.append(f'{p.relative_to(dist)}: missing anchor {u.path}#{u.fragment}')
   if tag=='a' and x.get('target')=='_blank':errors.append('Internal new tab '+str(p))
+# Images carry a content hash too, in pages and in the catalogue data.
+digests={}
+for p in pages+[dist/'catalogue-data.js']:
+ for path,query in re.findall(r'"(/(?:assets/[^"?#]+|[^"?#/]+)\.(?:jpg|png|webp|svg|ico))(\?[^"#]*)?"',p.read_text()):
+  if path not in digests:digests[path]=hashlib.sha256((dist/path.lstrip('/')).read_bytes()).hexdigest()[:12]
+  if query!='?v='+digests[path]:errors.append(f'{p.relative_to(dist)}: stale image version {path}')
 # Every section must be listed in _headers, or browsers may keep old pages.
 fresh=set((dist/'_headers').read_text().split())
 for p in pages:
@@ -70,7 +76,7 @@ for story in stories:
   Image.open(dist/im['path'].lstrip('/')).verify()
   if not all(im.get(k) for k in ['licenseUrl','sourceUrl','author']):errors.append('Missing photo credit '+aid)
 for p in dist.rglob('*.html'):
- if '</title>' in p.read_text():assert '<link rel="icon" href="/favicon.svg"' in p.read_text(),f'{p}: no tab icon'
+ if '</title>' in p.read_text():assert '<link rel="icon" href="/favicon.svg?v=' in p.read_text(),f'{p}: no tab icon'
 for n in ('favicon.svg','favicon.ico','apple-touch-icon.png'):assert (dist/n).is_file(),n
 for f in (dist/'assets/editorial').glob('*.jpg'):Image.open(f).verify()
 print('Checked',len(pages),'pages,',len(models),'model galleries,',sum(len(x['images']) for x in models),'images')
