@@ -1,6 +1,6 @@
 """Draw the site's illustrations as SVG, in the site palette. Run after changing a scene."""
 from pathlib import Path
-import math, random
+import math, random, re
 
 OUT = Path(__file__).resolve().parents[1] / 'dist/assets/illustrations'
 PLATE, DEEP, NIGHT, INK, GOLD, MINT, LEAF, GROUND = '#0b7341', '#07402a', '#052c1e', '#14211a', '#ffc233', '#dcefe0', '#74c48b', '#f4f5ef'
@@ -233,7 +233,22 @@ def street(name='street.svg', sky=True):
     svg(name, 1800, 750, 'Electric auto, scooter and car on an Indian street', o)
 
 
+def tonal(source, name, stops):
+    """Redraw a scene in one family of tones: each colour keeps its lightness and takes its hue from the ramp."""
+    ramp = [tuple(int(c[i:i + 2], 16) for i in (1, 3, 5)) for c in stops]
+
+    def tone(match):
+        h = match[1]
+        r, g, b = (int(h[i] * 2 if len(h) == 3 else h[2 * i:2 * i + 2], 16) for i in range(3))
+        at = (.299 * r + .587 * g + .114 * b) / 255 * (len(ramp) - 1)
+        i = min(int(at), len(ramp) - 2)
+        return '#' + ''.join(f'{round(x + (y - x) * (at - i)):02x}' for x, y in zip(ramp[i], ramp[i + 1]))
+    (OUT / name).write_text(re.sub(r'#([0-9a-f]{6}|[0-9a-f]{3})\b', tone, (OUT / source).read_text()))
+
+
 if __name__ == '__main__':
     for scene in (home_charging, farm, highway, street): scene()
     street('street-skyline.svg', sky=False)
+    tonal('street-skyline.svg', 'street-evergreen.svg', ('#0c2a20', '#235443', '#5f8b79', '#a9c3b7', '#eef3f0'))
+    tonal('street-skyline.svg', 'street-navy.svg', ('#0a1b2d', '#1f4163', '#5b7d9d', '#a8bccf', '#eef2f6'))
     print('Drew', len(list(OUT.glob('*.svg'))), 'illustrations.')

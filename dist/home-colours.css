@@ -1,28 +1,48 @@
 /* Colour trial for the home page only. Not for the live site until one is chosen.
-   The logo and number plates stay green in every version. */
-[data-colours] .plate{background:#0b7341;box-shadow:inset 0 0 0 2px #0b7341,inset 0 0 0 3.5px currentColor}
-
-/* Marigold: flower-market yellow with the green kept for links and buttons */
-[data-colours=marigold]{
-  --field:#ffc748;--field-ink:#14211a;--field-line:#14211a40;
-  --main-action:#0b7341;--main-action-ink:#fff;
-  --mint:#fff0c8;
+   One dark colour for the opener and footer, white and pale grey elsewhere, one button colour. */
+[data-colours=evergreen]{
+  --plate:#20684b;--deep:#12362a;--field:#174536;--field-line:#ffffff40;
+  --mint:#ebf0ed;--ink:#17211d;--muted:#55615b;--line:#d8dfdb;
+  --main-action:var(--plate);--main-action-ink:#fff;
 }
-[data-colours=marigold] .units input::-webkit-slider-thumb{background:#0b7341;border-color:#fff}
-[data-colours=marigold] .units input::-moz-range-thumb{background:#0b7341;border-color:#fff}
-[data-colours=marigold] .sun .button{background:#0b7341;color:#fff}
-[data-colours=marigold] .sun .button-secondary{background:none;color:inherit}
-[data-colours=marigold] .sun .button:hover{background:#14211a;color:#fff}
-[data-colours=marigold] .guide .photo-credit{color:#54492a}
-
-/* Solar blue: the colour of the panels, with marigold as the bright spot */
-[data-colours=blue]{
-  --plate:#17588a;--deep:#0c2f4d;--mint:#dbeaf5;--leaf:#74c48b;
-  --field:#14507f;--ink:#13202b;--muted:#4c5d6b;--line:#d3dde5;
+[data-colours=navy]{
+  --plate:#1d4e79;--deep:#0f2740;--field:#143352;--field-line:#ffffff40;
+  --mint:#e9eef3;--ink:#16202b;--muted:#53606d;--line:#d6dde4;
+  --main-action:var(--plate);--main-action-ink:#fff;
 }
-[data-colours=blue] footer .logo b{color:#74c48b}
-[data-colours=blue] footer small{border-color:#33597a;color:#c8d9e6}
-[data-colours=blue] .guide .photo-credit{color:#3b4f5f}
+[data-colours] footer .logo b{color:#8cc5a8}
+[data-colours] footer .brandmark{background:#2b7a5a}
+[data-colours] footer small{border-color:#ffffff33;color:#ffffffc7}
+
+/* Calmer type and a shallower picture */
+[data-colours] .opener h1{font-size:clamp(38px,4.9vw,68px);font-stretch:92%;font-weight:650;line-height:1.05;letter-spacing:-.015em}
+[data-colours] .home h2{font-stretch:97%;font-weight:650}
+[data-colours] .home .lead-story h3{font-size:clamp(28px,2.8vw,38px);font-stretch:95%;font-weight:650;line-height:1.12;letter-spacing:-.01em}
+[data-colours] .home .news-highlight:not(.lead-story) h3{font-size:23px;font-weight:650}
+[data-colours] .skyline{margin-top:28px}
+[data-colours] .kinds input:checked+span{background:var(--deep);border-color:var(--deep)}
+[data-colours] .finder .button:hover{background:var(--deep)}
+
+/* Prices as plain figures */
+[data-colours] .shelf .plate{padding:0;background:none;box-shadow:none;color:var(--plate);font-size:20px;font-stretch:95%;font-weight:650;letter-spacing:0}
+[data-colours] .shelf h3{margin-bottom:4px;font-weight:600}
+
+[data-colours] .guide figure img{filter:saturate(.62)}
+[data-colours] .guide:first-child{background:var(--mint);color:inherit}
+[data-colours] .guide .photo-credit{color:var(--muted)}
+
+/* Estimate on a pale surface, so dark colour stays at the top and bottom of the page */
+[data-colours] .sun{background:var(--mint);color:var(--ink);--field-line:#0000001f}
+[data-colours] .roof-answer dd{color:var(--plate);font-stretch:92%;font-weight:650;font-size:clamp(34px,4.1vw,56px)}
+[data-colours] .units input{color:var(--plate)}
+[data-colours] .units input::-webkit-slider-thumb{background:var(--plate);border-color:#fff;box-shadow:0 0 0 1px var(--plate)}
+[data-colours] .units input::-moz-range-thumb{background:var(--plate);border-color:#fff;box-shadow:0 0 0 1px var(--plate)}
+[data-colours] .sun .button{background:var(--plate);color:#fff}
+[data-colours] .sun .button-secondary{background:none;color:var(--plate)}
+[data-colours] .sun .button:hover{background:var(--deep);color:#fff}
+[data-colours] .stay i{height:8px}
+
+@media(max-width:760px){[data-colours] .skyline{margin-top:22px}}
 
 .colour-switch{position:fixed;z-index:50;left:50%;bottom:14px;transform:translateX(-50%);display:flex;align-items:center;gap:4px;padding:6px;border-radius:8px;background:#14211a;color:#fff;box-shadow:0 4px 18px #0005;font:600 16px/1.2 var(--display);white-space:nowrap}
 .colour-switch button{display:flex;align-items:center;gap:8px;min-height:44px;padding:4px 14px 2px;border:0;border-radius:4px;background:none;color:#fff}
@@ -30,4 +50,3 @@
 .colour-switch button[aria-pressed=true]{background:#fff;color:#14211a}
 .colour-switch i{width:16px;height:16px;margin-top:-3px;border-radius:50%;box-shadow:0 0 0 1.5px #fff}
 footer{padding-bottom:96px}
-@media(max-width:480px){.colour-switch{max-width:calc(100vw - 12px);padding:4px;gap:2px;font-size:13px}.colour-switch button{padding-inline:6px;gap:5px}}
