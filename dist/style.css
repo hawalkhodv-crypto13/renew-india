@@ -93,7 +93,7 @@ form label.check-label{flex-direction:row;justify-content:flex-start;align-items
 .section-links a,.topic-nav a{color:inherit;font-weight:600;font-size:16px}
 .topic-nav{padding:18px var(--edge);background:var(--pale)}
 .breadcrumbs{display:flex;flex-wrap:wrap;gap:8px;padding:18px var(--edge) 0;font-size:15px;color:var(--muted)}
-.breadcrumbs:has(+.feature-intro,+.news-intro,+.ev-catalogue){background:var(--ground)}
+.breadcrumbs:has(+.feature-intro,+.ev-catalogue){background:var(--ground)}
 .section>.section-title+p{max-width:68ch;margin-top:12px}
 details{border-bottom:1px solid var(--line);padding:15px 0}
 summary{font-weight:600;line-height:1.4}

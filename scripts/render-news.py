@@ -28,7 +28,7 @@ def card(a,kind,lead=False):
  # Keep full body searchable without cluttering the summary.
  search=' '.join([a['title'],a['summary'],a['source'],a['detail']]+[p['text'] for p in sections(a)])
  attrs=(' id="'+a['id']+'" data-categories="'+e('|'.join(a['categories']),quote=True)+'" data-date="'+a['date']+'" data-search="'+e(search,quote=True)+'"') if kind=='news-story' else ''
- return '<article class="'+kind+(' lead-story' if lead else '')+(' has-photo' if a.get('photo') else '')+'"'+attrs+'>'+photo(a)+meta(a)+heading_link(a,'h2' if kind=='news-story' else 'h3')+'<p class="story-deck">'+e(a['summary'])+'</p><div class="news-bottom"><span>'+e(a['source'])+'</span></div></article>'
+ return '<article class="'+kind+(' lead-story' if lead else '')+(' has-photo' if a.get('photo') else '')+'"'+attrs+'>'+photo(a)+meta(a)+heading_link(a,'h2' if kind=='news-story' else 'h3')+'<p class="story-deck">'+e(a['summary'])+'</p><div class="news-bottom"><span>'+e(a['source'])+'</span><span class="news-read" aria-hidden="true">Read article</span></div></article>'
 
 # Preserve the original navigation on existing pages.
 for f in dist.rglob('*.html'):
@@ -56,7 +56,7 @@ for cat in ['All','EVs','Solar','Solar farming','Government schemes']:
 body+='</div><div class="news-search-row"><label class="search"><span aria-hidden="true">⌕</span><input id="news-search" type="search" aria-label="Search news" placeholder="Search stories, topics or sources"></label><label class="news-sort">Sort by <select id="news-sort"><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select></label></div></div><p class="micro" id="news-count" role="status">'+str(len(stories))+' stories</p><div class="news-list" id="news-list">'
 body+=''.join(card(a,'news-story',i==0) for i,a in enumerate(stories))
 body+='</div><div id="news-empty" class="news-empty" hidden><h2>No stories found</h2><p>Try another search or topic.</p><button class="button" id="news-reset" type="button">Show all news</button></div><p class="micro news-disclosure">Publication dates belong to the original reporting. Our articles summarize and contextualize the linked sources. New stories are added when details can be verified.</p></section>'
-(dist/'news/index.html').write_text(document('Clean Energy News — Renew India','India’s clean energy news: EVs, rooftop solar, solar farming and government schemes. Dated reporting with original sources.','/news/',body,'<script src="/news.js?v=2"></script>'))
+(dist/'news/index.html').write_text(document('Clean Energy News — Renew India','India’s clean energy news: EVs, rooftop solar, solar farming and government schemes. Dated reporting with original sources.','/news/',body,'<script src="/news.js?v=3"></script>'))
 for a in stories:
  assert re.fullmatch(r'[a-z0-9-]+',a['id']),a['id']
  source='<a href="'+e(a['url'],quote=True)+'" target="_self" rel="noopener">'+e(a['source'])+' ↗</a>'
