@@ -33,6 +33,12 @@
           "label": "MHI operational guidelines, category table",
           "url": "https://pmedrive.heavyindustries.gov.in/docs/policy_document/EV%20PCS%20operational%20guidelines_F.pdf#page=6"
         }
+      ],
+      "guideLinks": [
+        {
+          "url": "/ev-charging/",
+          "label": "EV charging infrastructure guide"
+        }
       ]
     },
     {
@@ -110,6 +116,12 @@
         {
           "label": "National PM Surya Ghar portal",
           "url": "https://pmsuryaghar.gov.in/"
+        }
+      ],
+      "guideLinks": [
+        {
+          "url": "/solar/#schemes",
+          "label": "PM Surya Ghar residential solar subsidy and eligibility guide"
         }
       ]
     },
@@ -349,6 +361,12 @@
           "heading": "Understanding the headline numbers",
           "text": "The annual budget allocation and five-year station target measure different things. Neither gives a confirmed number of operational charging points today. Drivers should use current network availability to plan trips; prospective operators should consult the order for documentation and eligibility."
         }
+      ],
+      "guideLinks": [
+        {
+          "url": "/ev-charging/",
+          "label": "public and home EV charging guide"
+        }
       ]
     },
     {
@@ -377,6 +395,12 @@
           "heading": "Household subsidy remains separate",
           "text": "The residential PM Surya Ghar programme has its own domestic-content and application conditions. A sourcing-rule exception should not be interpreted as a fresh subsidy slot or a blanket change to residential eligibility. Ask an installer to document compliant equipment and verify any exemption through the official source before proceeding."
         }
+      ],
+      "guideLinks": [
+        {
+          "url": "/solar/#rooftop",
+          "label": "rooftop solar installation guide"
+        }
       ]
     },
     {
@@ -403,6 +427,12 @@
         {
           "heading": "Before booking",
           "text": "Request a written quotation for the specific battery and seat configuration, including the price validity and charger offer. Compare full vehicle prices including the battery; separately financed battery plans should be evaluated using their own repayment terms. The published manufacturer table is the starting point, not a promise of delivery-date pricing."
+        }
+      ],
+      "guideLinks": [
+        {
+          "url": "/explore-evs/",
+          "label": "compare Indian electric vehicles and price conditions"
         }
       ]
     },
@@ -431,6 +461,12 @@
         {
           "heading": "The later update",
           "text": "A memorandum dated 21 December subsequently scheduled the regular-mode reopening for 4 January 2027 at 4 pm IST, subject to availability and revised time limits. See our separate reopening story for that development. If you have an existing installation case, consult the portal before creating a duplicate case or changing the selected vendor."
+        }
+      ],
+      "guideLinks": [
+        {
+          "url": "/solar/#schemes",
+          "label": "residential rooftop solar subsidy guide"
         }
       ]
     },
@@ -486,6 +522,12 @@
           "heading": "Buying near the changeover",
           "text": "Ask for the current battery-inclusive ex-showroom quote, the date on which it expires and whether the final invoice is based on the booking or delivery date. Those terms can matter when purchase and registration happen in different months. Renew India’s catalogue should use exact updated prices only when reliable model-level information becomes available."
         }
+      ],
+      "guideLinks": [
+        {
+          "url": "/explore-evs/#price",
+          "label": "EV on-road price calculator"
+        }
       ]
     },
     {
@@ -512,6 +554,12 @@
         {
           "heading": "Availability and comparisons",
           "text": "Booking opening is an announcement of an order process, not proof that every configuration is in stock. Deliveries are scheduled from January 2027. Confirm the exact trim, battery capacity, charger terms and timing with the manufacturer; use a current model photo and matching specifications rather than attaching a replacement badge to old stock images."
+        }
+      ],
+      "guideLinks": [
+        {
+          "url": "/explore-evs/",
+          "label": "compare EV model prices and specifications"
         }
       ]
     },
@@ -567,6 +615,12 @@
           "heading": "What the numbers cannot answer",
           "text": "A rounded market share should not be used to infer an exact EV registration count. The figures are retail registrations rather than manufacturers’ factory dispatches, and timing and vehicle supply can differ. A monthly market statistic also does not establish future prices or delivery times for a specific EV."
         }
+      ],
+      "guideLinks": [
+        {
+          "url": "/explore-evs/",
+          "label": "electric car and two-wheeler catalogue"
+        }
       ]
     },
     {
@@ -594,6 +648,12 @@
         {
           "heading": "Checking a specific project",
           "text": "A developer, implementing agency or farmer involved in a sanctioned project should confirm the project’s status and dates against the current official documentation. Individual standalone pumps and grid or feeder-level projects are not interchangeable categories; consult the relevant component before making assumptions about support or completion."
+        }
+      ],
+      "guideLinks": [
+        {
+          "url": "/solar/#farming",
+          "label": "solar irrigation pumps and farming guide"
         }
       ]
     },
@@ -676,6 +736,12 @@
           "heading": "Why the issue matters",
           "text": "Adding solar capacity is only one part of a reliable energy system. Transmission, demand patterns, storage, planning and coordination also influence how much generation is used. For a homeowner, the local connection and export conditions remain distinct from the national grid-level statistic."
         }
+      ],
+      "guideLinks": [
+        {
+          "url": "/solar/#rooftop",
+          "label": "rooftop solar and local grid connection guide"
+        }
       ]
     },
     {
@@ -703,6 +769,12 @@
         {
           "heading": "Checking scheme access",
           "text": "A supply contract does not automatically create a new public application window. Interested farmers should check the relevant state implementing agency and current application eligibility, documentation and payment instructions before committing. Maintenance obligations and warranty terms are especially important when equipment will be used away from grid infrastructure."
+        }
+      ],
+      "guideLinks": [
+        {
+          "url": "/solar/#farming",
+          "label": "solar farming and irrigation pump guide"
         }
       ]
     },

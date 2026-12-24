@@ -36,12 +36,17 @@ for p in pages:
 # All index routes must use the custom public domain in every SEO signal.
 origin='https://renewindia.org'
 ns='{http://www.sitemaps.org/schemas/sitemap/0.9}'
-index_pages={origin+'/'+p.relative_to(dist).as_posix().removesuffix('index.html'):p for p in pages if p.name=='index.html'}
+legacy={origin+'/government-schemes/':origin+'/solar/',origin+'/savings/':origin+'/explore-evs/'}
+index_pages={origin+'/'+p.relative_to(dist).as_posix().removesuffix('index.html'):p for p in pages if p.name=='index.html' and origin+'/'+p.relative_to(dist).as_posix().removesuffix('index.html') not in legacy}
 xml=ET.parse(dist/'sitemap.xml').getroot()
 locs=[node.text for node in xml.iter(ns+'loc')]
 if xml.tag!=ns+'urlset' or len(locs)!=len(set(locs)) or set(locs)!=set(index_pages):errors.append('Sitemap routes or canonical origin do not match public index pages')
 for f in [root/'robots.txt',root/'public/robots.txt',dist/'robots.txt']:
  if [line.strip() for line in f.read_text().splitlines() if line.lower().startswith('sitemap:')]!=['Sitemap: '+origin+'/sitemap.xml']:errors.append('Incorrect robots sitemap origin '+str(f))
+for url,target in legacy.items():
+ p=dist/urlparse(url).path.lstrip('/')/'index.html'
+ tags=parsed[p].items
+ if [a.get('href') for t,a in tags if t=='link' and a.get('rel')=='canonical']!=[target]:errors.append('Incorrect legacy redirect canonical '+str(p))
 for url,p in index_pages.items():
  tags=parsed[p].items
  canon=[a.get('href') for t,a in tags if t=='link' and a.get('rel')=='canonical']

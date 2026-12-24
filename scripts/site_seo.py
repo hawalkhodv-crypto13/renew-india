@@ -15,6 +15,8 @@ ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / 'dist'
 ORIGIN = 'https://renewindia.org'
 NS = 'http://www.sitemaps.org/schemas/sitemap/0.9'
+# Legacy redirect wrappers remain available to existing bookmarks, not search landing pages.
+LEGACY_REDIRECTS = {'/government-schemes/': '/solar/', '/savings/': '/explore-evs/'}
 BLOCK = re.compile(r'<!-- renew-seo:start -->.*?<!-- renew-seo:end -->', re.S)
 CANONICAL = re.compile(r'<link\b[^>]*\brel=["\']canonical["\'][^>]*>', re.I)
 OG = re.compile(r'<meta\b[^>]*\b(?:property|name)=["\']og:[^"\']+["\'][^>]*>', re.I)
@@ -69,6 +71,11 @@ def with_seo(html, route, dist=DIST):
     head = re.search(r'<head>.*?</head>', html, re.S | re.I)
     if not head:
         raise ValueError(f'Missing head for {route}')
+    if route in LEGACY_REDIRECTS:
+        url = ORIGIN + LEGACY_REDIRECTS[route]
+        tags = '<link rel="canonical" href="' + escape(url, quote=True) + '"><meta property="og:url" content="' + escape(url, quote=True) + '">'
+        new_head = clear_managed_head(head[0]).replace('</head>', '<!-- renew-seo:start -->' + tags + '<!-- renew-seo:end --></head>')
+        return html[:head.start()] + new_head + html[head.end():]
     parser = PageMetadata()
     parser.feed(html)
     title = parser.title.strip()
@@ -115,7 +122,8 @@ def sync_seo(dist=DIST, root=ROOT):
         new = with_seo(old, route, dist)
         if new != old:
             page.write_text(new)
-        routes.append(route)
+        if route not in LEGACY_REDIRECTS:
+            routes.append(route)
 
     ET.register_namespace('', NS)
     sitemap = ET.Element(f'{{{NS}}}urlset')

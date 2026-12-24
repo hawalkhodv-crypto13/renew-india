@@ -55,15 +55,24 @@ for cat in ['All','EVs','Solar','Solar farming','Government schemes']:
 body+='</div><div class="news-search-row"><label class="search"><span aria-hidden="true">⌕</span><input id="news-search" type="search" aria-label="Search news" placeholder="Search stories, topics or sources"></label><label class="news-sort">Sort by <select id="news-sort"><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select></label></div></div><p class="micro" id="news-count" role="status">'+str(len(stories))+' stories</p><div class="news-list" id="news-list">'
 body+=''.join(card(a,'news-story',i==0) for i,a in enumerate(stories))
 body+='</div><div id="news-empty" class="news-empty" hidden><h2>No stories found</h2><p>Try another search or topic.</p><button class="button" id="news-reset" type="button">Show all news</button></div><p class="micro news-disclosure">Publication dates belong to the original reporting. Our articles summarize and contextualize the linked sources. New stories are added when details can be verified.</p></section>'
-(dist/'news/index.html').write_text(document('Clean Energy News — Renew India','India’s clean energy news: EVs, rooftop solar, solar farming and government schemes. Dated reporting with original sources.','/news/',body,'<script src="/news.js?v=3"></script>'))
+(dist/'news/index.html').write_text(document('EV, Solar & Clean Energy News in India — Renew India','Source-linked reporting on Indian electric vehicles, charging, rooftop solar, farm solar pumps and government schemes. Read dated news and practical explanations.','/news/',body,'<script src="/news.js?v=3"></script>'))
 for a in stories:
  assert re.fullmatch(r'[a-z0-9-]+',a['id']),a['id']
  source='<a href="'+e(a['url'],quote=True)+'" target="_self" rel="noopener">'+e(a['source'])+' ↗</a>'
  body=crumbs(a)+'<article class="news-article"><div class="article-heading">'+meta(a)+'<h1>'+e(a['title'])+'</h1><p class="article-deck">'+e(a['summary'])+'</p><p class="article-byline">Renew India, based on '+source+'</p></div>'+photo(a,True)+'<div class="article-reading"><section class="article-lead"><h2>What happened</h2><p>'+e(a['detail'])+'</p><p class="article-reference">Source: '+source+'</p></section>'
  for p in sections(a): body+='<section><h2>'+e(p['heading'])+'</h2><p>'+e(p['text'])+'</p></section>'
+ guides=a.get('guideLinks',[])
+ if guides:
+  body+='<p class="article-reference">Related guide: '+ ' · '.join('<a href="'+e(x['url'],quote=True)+'" target="_self">'+e(x['label'])+'</a>' for x in guides)+'</p>'
  extra_sources=''.join('<p class="article-reference"><a href="'+e(x['url'],quote=True)+'" target="_self" rel="noopener">'+e(x['label'])+' ↗</a></p>' for x in a.get('sources',[]))
  body+='<aside class="article-source"><span class="eyebrow">Original source</span><h2>'+e(a['source'])+'</h2><p>This story is an editorial explanation of the linked reporting or announcement, not a reproduction.</p><a class="button" href="'+e(a['url'],quote=True)+'" target="_self" rel="noopener">Read original source ↗</a>'+extra_sources+'</aside><a class="news-return" href="/news/#'+a['id']+'" target="_self">Back to News</a></div></article>'
- related=[b for b in stories if b['id']!=a['id'] and set(a['categories'])&set(b['categories'])][:3]
+ # Match substantive topics first; a generic scheme tag alone does not make EV and solar stories related.
+ def topics(story):
+  return set(story['categories'])-{'Government schemes'}
+ a_topics=topics(a)
+ related=[b for b in stories if b['id']!=a['id'] and
+          (a_topics & topics(b) if a_topics else 'Government schemes' in b['categories'])]
+ related=sorted(related,key=lambda b:len(a_topics & topics(b)),reverse=True)[:3]
  if related:body+='<section class="section news-related"><h2>More stories</h2><div class="news-list">'+''.join(card(b,'news-highlight') for b in related)+'</div></section>'
  path=dist/'news'/a['id'];path.mkdir(exist_ok=True)
  (path/'index.html').write_text(document(a['title']+' — Renew India',a['summary'],route(a),body))
