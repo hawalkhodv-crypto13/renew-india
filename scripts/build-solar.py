@@ -9,3 +9,7 @@ s=s.replace('</body>','<script src="/calculations.js?v=6"></script><script src="
 # Revalidate stylesheet URLs after generating pages.
 from version_styles import version_styles
 version_styles()
+
+# Keep the public origin and sitemap synchronized with generated pages.
+from site_seo import sync_seo
+sync_seo()

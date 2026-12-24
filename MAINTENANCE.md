@@ -66,3 +66,7 @@ The owner chose this from four designs. It replaces the look described in every 
 - **Tab icon:** `favicon.svg`, `favicon.ico` and `apple-touch-icon.png` show the logo mark. `site_chrome.py` adds them to every page; replace all three together.
 
 - **Build order:** `build-catalogue.py`, `build-solar.py`, `render-news.py`, `finalize-pages.py`. When a script file changes, raise its `?v=` number.
+
+## Public SEO origin: renewindia.org
+
+`scripts/site_seo.py` owns the one canonical public origin: `https://renewindia.org`. It regenerates the sitemap from every actual `dist/**/index.html` route, synchronizes all three robots.txt mirrors, and generates each page's canonical, Open Graph URLs and basic WebPage structured data. Each content-generation script invokes it automatically; run `python scripts/site_seo.py` after manually adding or changing an index page. Do not hard-code hostnames into page templates, copy homepage SEO metadata to other routes, or hand-edit the generated sitemap. The Google verification file is not an index route and is left untouched. The existing paths, shared header/footer, CSS and interactive data are unchanged. The site integrity test checks the sitemap, robots, canonical tags, share image URLs and structured data against the public origin.
