@@ -65,7 +65,8 @@ The owner chose this from four designs. It replaces the look described in every 
 - **News:** the archive keeps the original two-column format at the owner's request: green masthead, tinted lead story across the top, then pairs of stories under dark rules. `news.js` moves the tint to the first story showing after a filter or sort. Article pages use one centred column.
 - **Tab icon:** `favicon.svg`, `favicon.ico` and `apple-touch-icon.png` show the logo mark. `site_chrome.py` adds them to every page; replace all three together.
 
-- **Build order:** `build-catalogue.py`, `build-solar.py`, `render-news.py`, `finalize-pages.py`. When a script file changes, raise its `?v=` number.
+- **Build order:** `build-catalogue.py`, `build-solar.py`, `render-news.py`, `finalize-pages.py`. `version_styles.py` stamps stylesheet and script links with a content hash, so no version number is raised by hand.
+- **Page freshness:** `dist/_headers` tells browsers not to store pages, so a normal reload shows the latest version. Add a line there for any new top-level section.
 
 ## Public SEO origin: renewindia.org
 
