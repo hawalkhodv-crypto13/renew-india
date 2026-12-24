@@ -39,3 +39,7 @@ The Explore EVs comparison shortlist is kept in the `compare` URL parameter, alo
 ## December 24 editorial refinement
 
 The owner requested a less AI-generated look and feel. Keep the new, restrained editorial treatment: directly named page headings, the compact wordmark and underline navigation, real photography with adjacent credits, latest News above the home guide directory, plain guide and utility lists, subtle four-pixel borders on practical controls, and no floating decorative bento cards or hover motion. The News archive and articles use straightforward editorial serif headlines; article body text is sized for reading. The white/black/green brand palette, data, calculators, routes, compare state, source credits and accessibility semantics are unchanged. Home keeps `#catalogue-count`, `#news-article-count`, `#pathways` and `#daily-renew` for the existing build scripts and links. Do not reintroduce slogans or decoration in routine content updates.
+
+## December 24 restrained colour trial
+
+Preserve the editorial layout and predominantly white/black reading surfaces. Topic-led colour accents are shared tokens in `dist/style.css`: forest and pale sage for EVs, ochre and warm cream for solar, muted blue and pale blue for charging. The homepage guide directory and feature introductions introduce these accents; keep headlines, long-form articles and vehicle cards primarily neutral. No gradients, decorative widget grids or motion were added. This is a CSS-only change; data and sections are unchanged.

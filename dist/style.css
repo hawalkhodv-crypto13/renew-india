@@ -232,3 +232,38 @@ footer{background:white;border-top:2px solid var(--green-dark);gap:24px}
 .logo .brandmark::after{content:"";position:absolute;right:7px;top:7px;width:8px;height:8px;border-top:2px solid white;border-right:2px solid white}
 .editorial-hero .hero-photo img{height:clamp(220px,27vw,345px);object-position:center bottom}
 @media(max-width:760px){header .brandmark::before{left:6px;bottom:7px;width:14px}header .brandmark::after{right:6px;top:6px;width:7px;height:7px}.editorial-hero .hero-photo img{height:185px}}
+
+/* December 24 colour study: an editorial white canvas with topic-led accents. */
+:root{
+ --ev-accent:#246342;--ev-wash:#edf5ed;--ev-rule:#cddfce;
+ --solar-accent:#825b16;--solar-wash:#fbf3df;--solar-rule:#e8d8a9;
+ --charge-accent:#255d80;--charge-wash:#eaf3f8;--charge-rule:#ccdee9;
+ --paper-warm:#faf8f2;
+}
+.hero.home-hero.editorial-hero{background:var(--ev-wash);border-bottom:1px solid var(--ev-rule)}
+.editorial-hero .hero-photo{background:transparent}
+.editorial-hero .editorial-index{border-color:var(--ev-rule)}
+.editorial-hero .button-secondary{background:var(--solar-wash);color:var(--solar-accent);border-color:#bfa76f}
+.editorial-hero .button-secondary:hover{background:#f4e7c8}
+.editorial-pathways .editorial-guide:nth-child(1){--topic-ink:var(--ev-accent);--topic-wash:var(--ev-wash)}
+.editorial-pathways .editorial-guide:nth-child(2){--topic-ink:var(--solar-accent);--topic-wash:var(--solar-wash)}
+.editorial-pathways .editorial-guide:nth-child(3){--topic-ink:var(--charge-accent);--topic-wash:var(--charge-wash)}
+.editorial-pathways .editorial-guide{border-top-color:var(--topic-ink);padding-top:0}
+.editorial-pathways .guide-copy{background:var(--topic-wash);padding:16px 15px 15px;flex:1}
+.editorial-pathways .guide-link{color:var(--topic-ink)}
+.editorial-pathways .editorial-credit{padding-top:8px}
+.editorial-tools .editorial-tool-list article:nth-child(3) h3 span,
+.editorial-tools .editorial-tool-list article:nth-child(4) h3 span,
+.editorial-tools .editorial-tool-list article:nth-child(6) h3 span{color:var(--solar-accent)}
+.editorial-about{background:var(--ev-wash)}
+footer{background:var(--paper-warm);border-top-color:var(--ev-accent)}
+.solar-intro.feature-intro{background:var(--solar-wash)}
+.solar-intro .feature-photo,.charge-intro .feature-photo{background:transparent}
+.solar-intro .eyebrow,.solar-intro .feature-kicker{color:var(--solar-accent)}
+.solar-intro .button-secondary{border-color:#bfa76f;color:var(--solar-accent)}
+.solar-intro .button-secondary:hover{background:var(--solar-wash)}
+.charge-intro.feature-intro{background:var(--charge-wash)}
+.charge-intro .eyebrow,.charge-intro .feature-kicker{color:var(--charge-accent)}
+.charge-intro .button-secondary{color:var(--charge-accent);border-color:#83a9bd}
+.charge-intro .button-secondary:hover{background:var(--charge-wash)}
+@media(max-width:760px){.editorial-pathways .guide-copy{padding:12px 14px 14px}}

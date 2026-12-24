@@ -128,3 +128,12 @@ body:has(.compare-dialog[open]){overflow:hidden}
 .ev-card-specs>div{border:0;border-radius:0;padding:0;background:white}
 .ev-card-specs>div:nth-child(2){border-left:1px solid var(--line);padding-left:12px}
 @media(max-width:700px){.ev-toolbar{grid-template-columns:1fr 1fr;gap:10px;padding:12px 0}.ev-toolbar>.tabs,.ev-toolbar .search{grid-column:1/-1}.ev-toolbar .ev-reset{justify-self:start}.ev-card-specs{gap:10px}}
+
+/* EVs: the brand's forest tones signal tools and the selectable shortlist. */
+.ev-toolbar{background:var(--ev-wash);padding-left:16px;padding-right:16px;border-color:var(--ev-rule)}
+.ev-card-photo{background:#f2f6f2}
+.ev-card-specs dt{color:#445a49}
+.ev-compare:has(input:checked){background:var(--ev-wash);border-top-color:var(--ev-rule)}
+.compare-spec-table tbody th,.compare-corner{background:var(--ev-wash)}
+.model-summary{border-top:3px solid var(--ev-accent)}
+@media(max-width:700px){.ev-toolbar{padding-left:10px;padding-right:10px}}

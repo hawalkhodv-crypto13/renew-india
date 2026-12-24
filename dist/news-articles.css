@@ -92,3 +92,17 @@
 .news-article .article-photo figcaption span{font-size:11px}
 @media(max-width:850px){.news-highlights{grid-template-columns:1fr 1fr}.news-highlights .lead-story{grid-column:1/-1}.news-related .news-list{grid-template-columns:1fr}}
 @media(max-width:600px){.news-highlights,.news-list{grid-template-columns:1fr;gap:16px}.news-highlights .lead-story{grid-column:auto}.news-story h2,.news-highlight h3{font-size:24px}.news-photo img,.news-highlights .news-photo img{height:180px}.article-heading h1{font-size:34px}.article-reading section p:not(.article-reference){font-size:17px}.article-heading .news-meta{font-size:11px}}
+
+/* A light newsprint introduction and a single featured-story wash. */
+.news-intro{background:var(--paper-warm);border-bottom:1px solid #e5dfd2}
+.news-highlights .news-highlight.lead-story,.news-story.lead-story{background:var(--ev-wash);border-top-color:var(--ev-accent);padding:18px 19px 20px}
+.news-meta>span:first-child{color:var(--ev-accent);font-weight:700}
+.news-story .news-bottom,.news-highlight .news-bottom{border-top-color:var(--ev-rule)}
+.news-filters button[data-news-filter="Solar"]:not(.active),
+.news-filters button[data-news-filter="Solar farming"]:not(.active){color:var(--solar-accent);border-color:var(--solar-rule);background:var(--solar-wash)}
+.news-filters button[data-news-filter="Government schemes"]:not(.active){color:var(--charge-accent);border-color:var(--charge-rule);background:var(--charge-wash)}
+.news-filters button[data-news-filter="EVs"]:not(.active){color:var(--ev-accent);border-color:var(--ev-rule);background:var(--ev-wash)}
+.article-source{background:var(--paper-warm)}
+/* Text-only headlines should not stretch into empty coloured rectangles. */
+.news-highlights{align-items:start}
+.news-highlights .news-highlight .news-bottom{margin-top:10px}

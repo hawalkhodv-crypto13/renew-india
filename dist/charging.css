@@ -45,3 +45,16 @@
 .charge-intro.feature-intro{padding-top:30px}
 .charge-section{padding-top:36px;padding-bottom:36px}
 .charge-heading h2{font-size:clamp(26px,3vw,35px);letter-spacing:-.025em}
+
+/* Blue is reserved for charging explanations and output surfaces. */
+.charge-facts{border-color:var(--charge-rule)}
+.charge-facts>div{border-color:var(--charge-rule);background:transparent}
+.charge-facts strong,.charge-label{color:var(--charge-accent)}
+.charge-split article:first-child,.charge-split article:nth-child(2),.charge-home-grid>article{border-top-color:var(--charge-accent)}
+.current-switch,.charge-example{background:var(--charge-wash);border-color:var(--charge-rule)}
+.charge-output{background:var(--charge-wash);border-color:var(--charge-rule)}
+.charge-output .result-label,.charge-meter-label,.charge-meter-label strong{color:var(--charge-accent)}
+.charge-meter-track{border-color:var(--charge-rule)}
+.charge-meter-track .meter-start{background:var(--charge-accent)}
+.charge-meter-track .meter-added{background:#67a0ba}
+.charging-page thead{background:var(--charge-wash)}
