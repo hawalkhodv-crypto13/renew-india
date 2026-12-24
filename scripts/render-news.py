@@ -19,8 +19,10 @@ def meta(a):
 def photo(a,article=False):
  im=a.get('photo')
  if not im:return ''
- credit=e(im['author'])+' · '+e(im['license'])
- if article:
+ # Our own illustrations need no licence credit.
+ illustrated=im.get('illustration')
+ credit='' if illustrated else e(im['author'])+', '+e(im['license'])
+ if article and not illustrated:
   credit='<a href="'+e(im['sourceUrl'],quote=True)+'" target="_self">'+e(im['author'])+'</a> · <a href="'+e(im['licenseUrl'],quote=True)+'" target="_self">'+e(im['license'])+'</a>'
  return '<figure class="news-photo'+(' article-photo' if article else '')+'"><img src="'+e(im['path'],quote=True)+'" alt="'+e(im['alt'],quote=True)+'" loading="lazy" decoding="async"><figcaption>'+e(im['caption'])+' <span>'+credit+'</span></figcaption></figure>'
 def heading_link(a,tag):return '<'+tag+'><a class="news-card-link" href="'+route(a)+'" target="_self">'+e(a['title'])+'</a></'+tag+'>'

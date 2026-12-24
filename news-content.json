@@ -351,13 +351,10 @@
         }
       ],
       "photo": {
-        "path": "/assets/editorial/charging-kerala.jpg",
-        "alt": "Electric car beside a charging station in Thiruvananthapuram",
-        "caption": "Illustrative photograph: Kerala Government Secretariat charging station, 2020. Not a station funded by the Tamil Nadu order. Resized for the web.",
-        "author": "Shagil Kannur",
-        "license": "CC BY-SA 4.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Electric_Car_and_Electric_Vehicle_Chargin_Station_at_Government_Secretariat,_Thiruvananthapuram.jpg",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        "path": "/assets/illustrations/highway-stop.jpg",
+        "alt": "Illustration of an electric car at a highway charging stop",
+        "caption": "Illustration: a highway charging stop.",
+        "illustration": true
       }
     },
     {
