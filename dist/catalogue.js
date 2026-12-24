@@ -56,7 +56,7 @@
     visible.forEach(x=>x.card.hidden=false);
     const count=visible.length;
     const partial=q.length&&count&&!visible.some(x=>x.strong);
-    document.querySelector('#ev-count').textContent=`${count} of ${cards.length} models${partial?' · Related matches':''}`;
+    document.querySelector('#ev-count').textContent=`${count} of ${cards.length} models${partial?', showing related matches':''}`;
     document.querySelector('#ev-empty').hidden=count!==0;
     tabs.forEach(tab=>{const active=tab.dataset.evType===type;tab.classList.toggle('active',active);tab.setAttribute('aria-pressed',String(active));});
     body.disabled=['two-wheeler','three-wheeler'].includes(type);
@@ -87,19 +87,19 @@
     const count=document.querySelector('#ev-compare-count');
     count.textContent=rows.length+' of 3 selected';
     openButton.disabled=rows.length<2;
-    openButton.textContent=rows.length===1?'Select one more':'Compare '+rows.length+' vehicles →';
+    openButton.textContent=rows.length===1?'Select one more':'Compare '+rows.length+' vehicles';
     const chips=document.querySelector('#ev-compare-chips');chips.replaceChildren();
     rows.forEach(v=>chips.append(btn(v.name+' ×','compare-chip',()=>remove(v.slug),'Remove '+label(v)+' from comparison')));
     if(rows.length<2){close();target.replaceChildren();return;}
     const table=document.createElement('table');table.className='compare-spec-table';
     table.setAttribute('aria-label','Specifications for '+rows.map(label).join(', '));
     const cols=document.createElement('colgroup');const first=document.createElement('col');first.className='compare-label-col';cols.append(first);rows.forEach(()=>cols.append(document.createElement('col')));table.append(cols);
-    const thead=document.createElement('thead'),head=document.createElement('tr'),corner=cell('th','MODELS','compare-corner');corner.scope='col';head.append(corner);
+    const thead=document.createElement('thead'),head=document.createElement('tr'),corner=cell('th','Models','compare-corner');corner.scope='col';head.append(corner);
     rows.forEach(v=>{
       const th=cell('th','','compare-model');th.scope='col';
       const removeButton=btn('×','compare-remove',()=>remove(v.slug),'Remove '+label(v));th.append(removeButton);
       if(v.image){const img=document.createElement('img');img.src=v.image.path;img.alt=v.image.alt;img.width=320;img.height=200;th.append(img);}
-      th.append(cell('span',v.brand,'compare-brand'),cell('strong',v.name,'compare-name'),modelLink(v,'Model guide ↗'));head.append(th);
+      th.append(cell('span',v.brand,'compare-brand'),cell('strong',v.name,'compare-name'),modelLink(v,'Model guide'));head.append(th);
     });thead.append(head);table.append(thead);
     const tbody=document.createElement('tbody');
     const addRow=(label,key,cls='')=>{
@@ -120,11 +120,11 @@
         const list=document.createElement('ul');list.className='compare-variants';v.variants.forEach(item=>{
           const li=document.createElement('li');li.append(cell('strong',item.name),cell('span',[item.battery,item.range].filter(Boolean).join(' · ')));
           list.append(li);
-        });details.append(list,modelLink(v,'See full model details ↗'));td.append(details);
+        });details.append(list,modelLink(v,'See full model details'));td.append(details);
       }variants.append(td);
     });tbody.append(variants);
     addRow('Availability','availabilityNote','compare-note');table.append(tbody);target.replaceChildren();target.append(table);
-    document.querySelector('#ev-compare-subtitle').textContent=rows.length+' vehicles selected · Compare key specifications and variants';
+    document.querySelector('#ev-compare-subtitle').textContent=rows.length+' vehicles selected';
   }
   checks.forEach(input=>input.addEventListener('change',()=>{
     if(input.checked&&selected.size===3&&!selected.has(input.dataset.compare)){input.checked=false;message.textContent='Maximum 3 vehicles. Remove one to add another.';return;}

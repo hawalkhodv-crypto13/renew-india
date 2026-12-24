@@ -15,7 +15,7 @@ def route(a): return '/news/'+a['id']+'/'
 def sections(a): return a.get('sections',[])
 def readtime(a): return max(1,math.ceil(len((' '.join([a['summary'],a['detail']]+[p['heading']+' '+p['text'] for p in sections(a)])).split())/200))
 def meta(a):
- return '<div class="news-meta"><span>'+e(' · '.join(a['categories']))+'</span><span class="news-date"><time datetime="'+a['date']+'">'+pretty(a['date'])+'</time> · '+str(readtime(a))+' min read</span></div>'
+ return '<div class="news-meta"><span>'+e(', '.join(a['categories']))+'</span><span class="news-date"><time datetime="'+a['date']+'">'+pretty(a['date'])+'</time>, '+str(readtime(a))+' min read</span></div>'
 def photo(a,article=False):
  im=a.get('photo')
  if not im:return ''
@@ -28,7 +28,7 @@ def card(a,kind,lead=False):
  # Keep full body searchable without cluttering the summary.
  search=' '.join([a['title'],a['summary'],a['source'],a['detail']]+[p['text'] for p in sections(a)])
  attrs=(' id="'+a['id']+'" data-categories="'+e('|'.join(a['categories']),quote=True)+'" data-date="'+a['date']+'" data-search="'+e(search,quote=True)+'"') if kind=='news-story' else ''
- return '<article class="'+kind+(' lead-story' if lead else '')+(' has-photo' if a.get('photo') else '')+'"'+attrs+'>'+photo(a)+meta(a)+heading_link(a,'h2' if kind=='news-story' else 'h3')+'<p class="story-deck">'+e(a['summary'])+'</p><div class="news-bottom"><span>'+e(a['source'])+'</span><span class="news-read-link" aria-hidden="true">Read article →</span></div></article>'
+ return '<article class="'+kind+(' lead-story' if lead else '')+(' has-photo' if a.get('photo') else '')+'"'+attrs+'>'+photo(a)+meta(a)+heading_link(a,'h2' if kind=='news-story' else 'h3')+'<p class="story-deck">'+e(a['summary'])+'</p><div class="news-bottom"><span>'+e(a['source'])+'</span></div></article>'
 
 # Preserve the original navigation on existing pages.
 for f in dist.rglob('*.html'):
@@ -37,7 +37,7 @@ for f in dist.rglob('*.html'):
  if hm and 'href="/news/"' not in hm.group(): f.write_text(s.replace('<a href="/about/"','<a href="/news/" target="_self">News</a><a href="/about/"'))
 home=dist/'index.html';s=home.read_text()
 featured=[a for a in stories if a['featured']][:3]
-news='<section id="daily-renew" class="section daily-renew"><div class="section-head"><h2>Latest news</h2><div><p class="micro">Last updated '+pretty(data['updated'])+'</p><a class="news-all" href="/news/" target="_self">View all news →</a></div></div><div class="news-highlights">'+''.join(card(a,'news-highlight',i==0) for i,a in enumerate(featured))+'</div></section>'
+news='<section id="daily-renew" class="section daily-renew"><div class="section-head"><h2>Latest news</h2><div><p class="micro">Last updated '+pretty(data['updated'])+'</p><a class="news-all" href="/news/" target="_self">All news</a></div></div><div class="news-highlights">'+''.join(card(a,'news-highlight',i==0) for i,a in enumerate(featured))+'</div></section>'
 if 'id="daily-renew"' in s:s=re.sub(r'<section id="daily-renew".*?</section>',lambda _:news,s,flags=re.S)
 else:s=re.sub(r'(<section id="pathways".*?</section>)',lambda m:m.group()+news,s,count=1,flags=re.S)
 css='<link rel="stylesheet" href="/news-articles.css?v=1">'
@@ -57,7 +57,7 @@ def document(title,desc,path,body,script=''):
  return '<!doctype html><html lang="en">'+head(title,desc,path)+'<body><a class="skip" href="#main" target="_self">Skip to content</a>'+header+'<main id="main">'+body+'</main>'+footer+script+'</body></html>'
 def crumbs(a=None):
  return '<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/" target="_self">Home</a><span>/</span>'+('<a href="/news/" target="_self">News</a><span>/</span><span aria-current="page">Article</span>' if a else '<span aria-current="page">News</span>')+'</nav>'
-body=crumbs()+'<section class="page-intro news-intro"><h1>Clean energy news</h1><p>Electric vehicles, rooftop solar, charging and government policy in India.</p><p class="micro">Last updated '+pretty(data['updated'])+' · Selected coverage · AI-assisted reporting with original sources</p></section><section class="section news-archive"><div class="news-controls"><div class="tabs news-filters" aria-label="Filter news by topic">'
+body=crumbs()+'<section class="page-intro news-intro"><h1>Clean energy news</h1><p>Electric vehicles, rooftop solar, charging and government policy in India.</p><p class="micro">Last updated '+pretty(data['updated'])+'. Selected coverage. AI-assisted reporting with original sources.</p></section><section class="section news-archive"><div class="news-controls"><div class="tabs news-filters" aria-label="Filter news by topic">'
 for cat in ['All','EVs','Solar','Solar farming','Government schemes']:
  body+='<button type="button" data-news-filter="'+cat+'" aria-pressed="'+str(cat=='All').lower()+'"'+(' class="active"' if cat=='All' else '')+'>'+cat+'</button>'
 body+='</div><div class="news-search-row"><label class="search"><span aria-hidden="true">⌕</span><input id="news-search" type="search" aria-label="Search news" placeholder="Search stories, topics or sources"></label><label class="news-sort">Sort by <select id="news-sort"><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select></label></div></div><p class="micro" id="news-count" role="status">'+str(len(stories))+' stories</p><div class="news-list" id="news-list">'
@@ -67,10 +67,10 @@ body+='</div><div id="news-empty" class="news-empty" hidden><h2>No stories found
 for a in stories:
  assert re.fullmatch(r'[a-z0-9-]+',a['id']),a['id']
  source='<a href="'+e(a['url'],quote=True)+'" target="_self" rel="noopener">'+e(a['source'])+' ↗</a>'
- body=crumbs(a)+'<article class="news-article"><div class="article-heading">'+meta(a)+'<h1>'+e(a['title'])+'</h1><p class="article-deck">'+e(a['summary'])+'</p><p class="article-byline">Renew India · Based on '+source+'</p></div>'+photo(a,True)+'<div class="article-reading"><section class="article-lead"><h2>What happened</h2><p>'+e(a['detail'])+'</p><p class="article-reference">Source: '+source+'</p></section>'
+ body=crumbs(a)+'<article class="news-article"><div class="article-heading">'+meta(a)+'<h1>'+e(a['title'])+'</h1><p class="article-deck">'+e(a['summary'])+'</p><p class="article-byline">Renew India, based on '+source+'</p></div>'+photo(a,True)+'<div class="article-reading"><section class="article-lead"><h2>What happened</h2><p>'+e(a['detail'])+'</p><p class="article-reference">Source: '+source+'</p></section>'
  for p in sections(a): body+='<section><h2>'+e(p['heading'])+'</h2><p>'+e(p['text'])+'</p></section>'
  extra_sources=''.join('<p class="article-reference"><a href="'+e(x['url'],quote=True)+'" target="_self" rel="noopener">'+e(x['label'])+' ↗</a></p>' for x in a.get('sources',[]))
- body+='<aside class="article-source"><span class="eyebrow">Go to the source</span><h2>'+e(a['source'])+'</h2><p>This story is an editorial explanation of the linked reporting or announcement, not a reproduction.</p><a class="button" href="'+e(a['url'],quote=True)+'" target="_self" rel="noopener">Read original source ↗</a>'+extra_sources+'</aside><a class="news-return" href="/news/#'+a['id']+'" target="_self">← Back to News</a></div></article>'
+ body+='<aside class="article-source"><span class="eyebrow">Original source</span><h2>'+e(a['source'])+'</h2><p>This story is an editorial explanation of the linked reporting or announcement, not a reproduction.</p><a class="button" href="'+e(a['url'],quote=True)+'" target="_self" rel="noopener">Read original source ↗</a>'+extra_sources+'</aside><a class="news-return" href="/news/#'+a['id']+'" target="_self">Back to News</a></div></article>'
  related=[b for b in stories if b['id']!=a['id'] and set(a['categories'])&set(b['categories'])][:3]
  if related:body+='<section class="section news-related"><h2>More stories</h2><div class="news-list">'+''.join(card(b,'news-highlight') for b in related)+'</div></section>'
  path=dist/'news'/a['id'];path.mkdir(exist_ok=True)
