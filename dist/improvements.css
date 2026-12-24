@@ -38,8 +38,8 @@
 .ev-card-price{color:var(--ink)}
 .section-links{gap:18px}.section-links a{text-decoration:underline;text-underline-offset:3px}
 
-/* Use a warm solar calculation area without re-colouring the data or controls. */
+/* A fresh green solar calculation area without changing data or controls. */
 #solar-calculator .calculator>form{background:var(--solar-wash);border-color:var(--solar-rule)}
 #solar-calculator .calculator .calc-result{border-top-color:var(--solar-accent)}
 #solar-calculator .house-presets button[aria-pressed=true]{background:var(--solar-wash);border-color:var(--solar-accent);color:var(--solar-accent)}
-#solar-calculator .calc-chart{background:#fffcf6;border-color:var(--solar-rule)}
+#solar-calculator .calc-chart{background:#f7fbf3;border-color:var(--solar-rule)}
