@@ -48,17 +48,18 @@ The earlier blue/yellow/green trial was rejected by the owner. Use one coordinat
 
 The custom domain caches CSS for up to four hours. Every local stylesheet link is now versioned using the first 12 hexadecimal characters of its SHA-256 content hash. Run `python scripts/version_styles.py` after CSS-only changes and before validating or deploying; the existing page generators also run it automatically. The site test verifies that every local stylesheet link carries the current version. Do not edit hashes by hand or bypass this check.
 
-## December 24 number-plate redesign (current direction)
+## December 24 Showroom design (current direction)
 
-This replaces the look described in the three December 23–24 design sections above. Their rules on data, sources, credits and accessibility still apply.
+The owner chose this from four designs. It replaces the look described in every design section above. Their rules on data, sources, credits and accessibility still apply.
 
-- **Idea:** electric vehicles in India carry green number plates, with white letters for private vehicles and yellow for commercial ones. The `.plate` class is used for prices and the logo is drawn the same way. Commercial autos get `.plate.commercial`. Do not use plates for anything else.
-- **Colour:** tokens are at the top of `dist/style.css`. Plate green, deep green and mint carry the site; marigold marks the main action and calculator answers only. `--ground` matches the studio backdrop of the vehicle photos, so change both or neither.
-- **Type:** Anek Latin for headings and Mukta for text, both from the Indian foundry Ek Type and self-hosted in `dist/assets/fonts/` with their licences. The `-rupee` files hold only the ₹ sign.
-- **Avoid:** small labels above headings, arrows on internal links, identical bordered card grids and numbering that is not a sequence.
-- **Stylesheets:** `style.css` is shared; `catalogue.css`, `charging.css`, `news-articles.css` and `about.css` are per section. `improvements.css` is gone. Edit rules in place instead of adding overrides at the end.
+- **Idea:** a plain, white showroom. Vehicle photos and real photographs bring the colour. The owner turned down bright green, marigold, blue and navy versions, and pages built around drawings.
+- **Colour:** tokens are at the top of `dist/style.css`. One green for links and buttons, near-black for calculator answers and the footer, and pale green for tools. `--ground` matches the studio backdrop of the vehicle photos, so change both or neither.
+- **Type:** Albert Sans, self-hosted in `dist/assets/fonts/` with its licence. The `-rupee` file holds only the ₹ sign.
+- **Logo:** the original arrow square and lower-case wordmark, kept at the owner's request. Do not redraw it. Its colours do not follow the tokens.
+- **Prices** are plain text (`.price`), with any condition underneath (`.price-note`).
+- **Avoid:** drawings in place of photos, small labels above headings, arrows on internal links, and numbering that is not a sequence.
+- **Stylesheets:** `style.css` is shared; `home.css`, `catalogue.css`, `charging.css`, `news-articles.css` and `about.css` are per section. Edit rules in place instead of adding overrides at the end.
 - **Header and footer** come from `scripts/site_chrome.py` and are applied to every page by `finalize-pages.py`.
-- **Home finder:** `scripts/build-home.py` writes `dist/finder-data.js` and the starting shelf; `dist/home.js` runs it. Budget values must match the "Maximum budget" options on Explore EVs. The rooftop slider uses `RenewCalc.solar` with the Solar page's planning defaults.
+- **Home:** `scripts/build-home.py` writes the whole page. There is no vehicle search on it, at the owner's request. The popular cars and scooters are listed at the top of that script with the text that says what "popular" is based on. Update both together when new sales figures come out. The rooftop slider in `dist/home.js` uses `RenewCalc.solar` with the Solar page's planning defaults.
 - **Photo backdrops:** each image in `vehicle-catalogue.json` has `backdrop`: `studio` (off-white #f4f5ef), `white`, or `photo` (a real location). A missing value is treated as `photo`.
 - **Build order:** `build-catalogue.py`, `build-solar.py`, `render-news.py`, `finalize-pages.py`. When a script file changes, raise its `?v=` number.
-- **Illustrations:** `scripts/build-illustrations.py` draws the SVG scenes in `dist/assets/illustrations/`. They are original, so they need no licence credit, but always label them as illustrations. `highway-stop.jpg` is a crop for news cards; a story photo with `"illustration": true` skips the credit check.

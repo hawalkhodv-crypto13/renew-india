@@ -1,61 +1,61 @@
 /* EV charging guide. */
 .charge-facts{display:flex;flex-wrap:wrap;gap:14px 40px;margin-top:34px}
-.charge-facts strong{display:block;font:700 30px/1.1 var(--display);font-stretch:88%}
+.charge-facts strong{display:block;font:600 28px/1.15 var(--font);}
 .charge-facts span{font-size:15px}
 .charge-section{padding:68px var(--edge)}
 .charge-section+.charge-section{border-top:1px solid var(--line)}
 .charge-heading{max-width:760px;margin-bottom:30px}
 .charge-heading p{margin-top:12px}
-.current-switch{position:relative;border:0;margin:0 0 44px;padding:30px 36px 34px;background:var(--mint)}
-.current-switch legend{float:left;width:100%;font:700 24px/1.2 var(--display);margin-bottom:16px;padding:0}
+.current-switch{position:relative;border:0;margin:0 0 44px;padding:30px 36px 34px;background:var(--pale);border-radius:14px}
+.current-switch legend{float:left;width:100%;font:600 22px/1.25 var(--font);margin-bottom:16px;padding:0}
 .current-switch legend+*{clear:both}
 .current-switch input{position:absolute;opacity:0}
-.current-switch>label{display:inline-block;padding:10px 18px 7px;margin-right:6px;background:#fff;border:1px solid #93a69a;border-radius:4px;font:500 18px/1.3 var(--display);cursor:pointer}
+.current-switch>label{display:inline-block;padding:9px 18px;margin-right:6px;background:#fff;border:1px solid var(--control);border-radius:999px;font:500 16px/1.3 var(--font);cursor:pointer}
 .current-switch input:checked+label{background:var(--ink);border-color:var(--ink);color:#fff}
-.current-switch input:focus-visible+label{outline:3px solid var(--marigold);outline-offset:2px;box-shadow:0 0 0 2px var(--ink)}
+.current-switch input:focus-visible+label{outline:3px solid var(--green);outline-offset:3px}
 .current-copy{display:none;margin-top:20px;font-size:20px;line-height:1.5;max-width:60ch}
 #current-ac:checked~.current-copy-ac,#current-dc:checked~.current-copy-dc{display:block}
-.current-copy mark{background:var(--marigold);color:var(--ink);padding:0 .2em}
+.current-copy mark{background:#cfe8da;color:var(--ink);padding:0 .2em}
 .charge-split,.charge-home-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px 72px}
-.charge-split h3,.charge-home-grid h3{font-size:25px;font-stretch:92%;margin-bottom:8px}
+.charge-split h3,.charge-home-grid h3{font-size:22px;margin-bottom:8px}
 .charge-label{color:var(--muted);font-size:15px}
 .charge-table-wrap{overflow-x:auto}
 .charge-table-wrap table{width:100%;min-width:640px;border-collapse:collapse}
 .charge-table-wrap caption{text-align:left;color:var(--muted);font-size:15px;padding-bottom:10px}
 .charge-table-wrap th,.charge-table-wrap td{text-align:left;vertical-align:top;padding:15px 28px 13px 0;border-bottom:1px solid var(--line)}
-.charge-table-wrap thead th{border-bottom:3px solid var(--plate);padding-block:8px;font-weight:600}
-.charge-table-wrap tbody th{font:700 21px/1.3 var(--display);width:26%}
+.charge-table-wrap thead th{border-bottom:1px solid var(--ink);padding-block:8px;font-weight:600}
+.charge-table-wrap tbody th{font:600 19px/1.35 var(--font);width:26%}
 .charge-note{margin-top:22px;font-size:15px;line-height:1.55;color:var(--muted);max-width:100ch}
 .charging-tools-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
-.charging-tool{background:var(--mint);display:flex;flex-direction:column}
+.charging-tool{background:var(--pale);display:flex;flex-direction:column;border-radius:14px;overflow:hidden}
 .tool-title{padding:30px 32px 0}
-.tool-title h3{font-size:28px;font-stretch:90%}
+.tool-title h3{font-size:24px;}
 .charging-tool form{display:flex;flex-direction:column;flex:1}
 .charge-inputs{display:grid;grid-template-columns:1fr 1fr;gap:16px 18px;padding:20px 32px 0}
-.charge-assumption{padding:16px 32px 22px;font-size:14px;line-height:1.5;color:#3e5247}
-.charge-output{margin-top:auto;background:var(--deep);color:#fff;padding:26px 32px 28px;font-size:16px}
-.charge-output>strong{display:block;font:700 clamp(46px,5vw,68px)/1 var(--display);font-stretch:80%;color:var(--marigold);margin:4px 0 14px}
+.charge-assumption{padding:16px 32px 22px;font-size:14px;line-height:1.5;color:#4a5651}
+.charge-output{margin-top:auto;background:var(--dark);color:#fff;padding:26px 32px 28px;font-size:16px}
+.charge-output>strong{display:block;font:600 clamp(40px,4.2vw,56px)/1.05 var(--font);letter-spacing:-.035em;color:var(--bright);margin:4px 0 14px}
 .charge-meter{margin-bottom:18px}
 .charge-meter-label{display:flex;justify-content:space-between}
-.charge-error{color:var(--marigold);font-weight:600}
-.charge-example{margin-top:48px;padding:32px 36px;background:var(--ground)}
+.charge-error{color:#ffcf6b;font-weight:600}
+.charge-example{margin-top:48px;padding:32px 36px;background:var(--ground);border-radius:14px}
 .charge-example>p{max-width:80ch;margin-top:8px}
 .example-times{display:grid;grid-template-columns:repeat(3,1fr);gap:20px 40px;margin-top:24px}
-.example-times strong{display:block;font:700 22px/1.3 var(--display)}
+.example-times strong{display:block;font:600 21px/1.3 var(--font)}
 .trip-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:32px 48px;margin:0;padding:0;list-style:none;counter-reset:s}
 .trip-steps li{counter-increment:s}
-.trip-steps li::before{content:counter(s);display:block;font:700 62px/1 var(--display);font-stretch:80%;color:var(--plate)}
+.trip-steps li::before{content:counter(s);display:block;font:600 44px/1.1 var(--font);letter-spacing:-.03em;margin-bottom:8px;color:var(--green)}
 .trip-steps h3{margin-bottom:6px}
 .charge-faq{columns:2;column-gap:64px}
 .charge-faq details{break-inside:avoid}
 .charge-sources{padding:52px var(--edge);background:var(--ground)}
 .charge-sources h2{font-size:28px}
 .charge-sources p{margin:8px 0 16px}
-.charge-sources a{display:block;padding:5px 0;color:var(--plate);font-weight:600}
+.charge-sources a{display:block;padding:5px 0;color:var(--green);font-weight:600}
 @media(max-width:760px){
   .charge-section{padding-block:46px}
   .charge-split,.charge-home-grid,.charging-tools-grid,.example-times,.trip-steps{grid-template-columns:1fr}
-  .current-switch,.charging-tool,.charge-example{margin-inline:calc(var(--gutter)*-1)}
+  .current-switch,.charging-tool,.charge-example{margin-inline:calc(var(--gutter)*-1);border-radius:0}
   .current-switch,.charge-example{padding-inline:var(--gutter)}
   .tool-title,.charge-inputs,.charge-assumption,.charge-output{padding-inline:var(--gutter)}
   .charge-faq{columns:1}

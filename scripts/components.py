@@ -2,7 +2,7 @@ from html import escape as e
 import json
 CITIES=[('bengaluru','Bengaluru, Karnataka'),('delhi','Delhi'),('mumbai','Mumbai, Maharashtra'),('pune','Pune, Maharashtra'),('chennai','Chennai, Tamil Nadu'),('hyderabad','Hyderabad, Telangana'),('jaipur','Jaipur, Rajasthan'),('ahmedabad','Ahmedabad, Gujarat'),('kolkata','Kolkata, West Bengal'),('lucknow','Lucknow, Uttar Pradesh')]
 def split_price(price):
- # "₹1.75 lakh (Delhi)" shows the figure on the plate and the condition beside it.
+ # "₹1.75 lakh (Delhi)" shows the figure, with the condition underneath.
  figure,_,note=price.partition(' (')
  note=note.rstrip(')')
  return figure,note[:1].upper()+note[1:]

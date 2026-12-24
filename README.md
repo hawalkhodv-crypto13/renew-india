@@ -23,7 +23,7 @@ Official deployment instructions: https://developers.cloudflare.com/pages/framew
 
 ## Fonts and external links
 
-The site serves its own fonts, Anek Latin and Mukta, from `dist/assets/fonts/` with their licences. `font-assets/` holds the fonts of the earlier design and is no longer used. Outbound manufacturer, government and news links still require internet access.
+The site serves its own font, Albert Sans, from `dist/assets/fonts/` with its licence. `font-assets/` holds the fonts of the earlier design and is no longer used. Outbound manufacturer, government and news links still require internet access.
 
 The old hosting origin appearing in `navigation.js` is only an allowed-origin check for legacy links. Normal navigation uses the current origin and relative routes, so it works on the new Pages domain without editing that file. ChatGPT's hosting access gate is not application code and is not included; configure access on your new host if desired.
 

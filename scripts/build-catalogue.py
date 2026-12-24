@@ -31,15 +31,14 @@ def photo(img,**attrs):
  # already matches, "white" is blended in, and a location "photo" fills its frame.
  extra=''.join(' '+k+'="'+e(x)+'"' for k,x in attrs.items())
  return '<img src="'+e(img['path'])+'" alt="'+e(img['alt'])+'" data-backdrop="'+e(img.get('backdrop','photo'))+'"'+extra+'>'
-def plate(v,cls):
- # Commercial EVs carry yellow lettering on the green plate; private EVs carry white.
- return '<p class="plate '+cls+(' commercial' if v['type']=='three-wheeler' else '')+'">'+e(split_price(v['price'])[0])+'</p>'
-def plate_note(v):
+def price_line(v,cls=''):
+ return '<p class="price'+(' '+cls if cls else '')+'">'+e(split_price(v['price'])[0])+'</p>'
+def price_note(v):
  note=split_price(v['price'])[1]
- return '<p class="plate-note">'+e(note)+'</p>' if note else ''
+ return '<p class="price-note">'+e(note)+'</p>' if note else ''
 def card(v):
  url='/explore-evs/'+v['slug']+'/'
- return '<article class="ev-card" data-price="'+e(v.get('priceMin') or '')+'" data-slug="'+e(v['slug'])+'" data-type="'+e(v['type'])+'" data-body="'+e(v.get('body',''))+'" data-brand="'+e(v['brand'])+'" data-name="'+e(v['name'])+'"><a class="ev-card-link" href="'+url+'" target="_self"><div class="ev-card-photo">'+photo(v['images'][0],loading='lazy',width=720,height=450)+'</div>'+plate(v,'ev-card-price')+'<div class="ev-card-body">'+plate_note(v)+'<h2><span class="maker">'+e(v['brand'])+'</span> '+e(v['name'])+'</h2><span class="ev-card-style">'+e(v.get('body',type_name(v)))+'</span><dl class="ev-card-specs"><div><dt>Claimed range</dt><dd>'+e(v['range'])+'</dd></div><div><dt>Battery</dt><dd>'+e(v['battery'])+'</dd></div></dl><p class="ev-price-note">'+e(v.get('priceNote','Ex-showroom estimate; confirm local quote.'))+'</p></div></a><label class="ev-compare"><input type="checkbox" data-compare="'+e(v['slug'])+'"> Add to comparison</label></article>'
+ return '<article class="ev-card" data-price="'+e(v.get('priceMin') or '')+'" data-slug="'+e(v['slug'])+'" data-type="'+e(v['type'])+'" data-body="'+e(v.get('body',''))+'" data-brand="'+e(v['brand'])+'" data-name="'+e(v['name'])+'"><a class="ev-card-link" href="'+url+'" target="_self"><div class="ev-card-photo">'+photo(v['images'][0],loading='lazy',width=720,height=450)+'</div>'+'<div class="ev-card-body"><h2><span class="maker">'+e(v['brand'])+'</span> '+e(v['name'])+'</h2><span class="ev-card-style">'+e(v.get('body',type_name(v)))+'</span>'+price_line(v)+price_note(v)+'<dl class="ev-card-specs"><div><dt>Claimed range</dt><dd>'+e(v['range'])+'</dd></div><div><dt>Battery</dt><dd>'+e(v['battery'])+'</dd></div></dl><p class="ev-price-note">'+e(v.get('priceNote','Ex-showroom estimate; confirm local quote.'))+'</p></div></a><label class="ev-compare"><input type="checkbox" data-compare="'+e(v['slug'])+'"> Add to comparison</label></article>'
 
 def variant_table(v):
  variants=v.get('variants',[])
@@ -55,7 +54,7 @@ for v in models:
  specs=[('Claimed range',v['range']),('Battery',v['battery'])]+([('Charging',v['charging'])] if v.get('charging') else [])
  body='<div class="breadcrumbs">'+link('/','Home')+'<span>/</span>'+link('/explore-evs/','Explore EVs')+'<span>/</span><span>'+e(name)+'</span></div><div class="model-page"><section class="model-stage"><div class="model-gallery"><figure><button class="gallery-main-button" id="gallery-expand" type="button" aria-label="Open larger vehicle photo">'+photo(first,id='gallery-main',width=1200,height=800)+'<span class="gallery-expand-label">View larger</span></button><figcaption id="gallery-caption">'+e(first['alt'])+'</figcaption></figure><div class="gallery-controls"><button type="button" id="gallery-prev" aria-label="Previous photo">←</button><span id="gallery-count" role="status">1 / '+str(len(imgs))+'</span><button type="button" id="gallery-next" aria-label="Next photo">→</button></div><div class="gallery-thumbnails" aria-label="Choose a vehicle photo">'
  for i,img in enumerate(imgs):body+='<button type="button" data-photo="'+str(i)+'" aria-label="Show photo '+str(i+1)+': '+e(img['alt'])+'" aria-pressed="'+str(i==0).lower()+'"><img src="'+e(img['path'])+'" alt="" width="150" height="100" loading="lazy"></button>'
- body+='</div><p class="photo-note">Images of this model from the sources listed below. Colour, equipment and market specification may differ from the variant you choose.</p></div><div class="model-summary"><h1><span class="maker">'+e(v['brand'])+'</span> '+e(v['name'])+'</h1><p class="model-kind">'+e(type_name(v))+(', '+e(v['body']) if v.get('body') else '')+'</p>'+plate(v,'model-price')+plate_note(v)+'<p class="micro">'+e(v.get('priceNote',''))+'</p><dl class="model-specs">'
+ body+='</div><p class="photo-note">Images of this model from the sources listed below. Colour, equipment and market specification may differ from the variant you choose.</p></div><div class="model-summary"><h1><span class="maker">'+e(v['brand'])+'</span> '+e(v['name'])+'</h1><p class="model-kind">'+e(type_name(v))+(', '+e(v['body']) if v.get('body') else '')+'</p>'+price_line(v,'model-price')+price_note(v)+'<p class="micro">'+e(v.get('priceNote',''))+'</p><dl class="model-specs">'
  for key,val in specs:body+='<div><dt>'+e(key)+'</dt><dd>'+e(val)+'</dd></div>'
  body+='</dl><div class="actions">'+link('#price','Work out the on-road price','button')+link('/explore-evs/?compare='+v['slug'],'Add to comparison','button button-secondary')+'</div></div></section><nav class="model-section-nav" aria-label="Model sections">'+link('#highlights','Features')+link('#price','On-road price')+link('#ownership','Before you buy')+link('#sources','Sources and photos')+link('/explore-evs/#running-cost','Running costs')+link('/explore-evs/','All EVs')+'</nav>'
  if v.get('benefits'):body+='<section id="highlights" class="model-details"><h2>Features</h2><ul class="model-benefits">'+''.join('<li>'+e(b)+'</li>' for b in v['benefits'])+'</ul></section>'
@@ -78,7 +77,7 @@ compact=[{**{k:v[k] for k in ['slug','brand','name','type','body','range','batte
 (dist/'catalogue-data.js').write_text('window.evCatalogue='+json.dumps(compact,ensure_ascii=False).replace('<','\\u003c')+';')
 print('Built',len(models),'model pages with',sum(len(v['images']) for v in models),'photos')
 
-# The home page finder uses the same catalogue.
+# The home page shows prices from the same catalogue.
 import runpy
 runpy.run_path(str(root/'scripts/build-home.py'))
 

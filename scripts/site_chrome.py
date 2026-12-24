@@ -5,21 +5,17 @@ import re
 DIST = Path(__file__).resolve().parents[1] / 'dist'
 PAGES = [('/', 'Home'), ('/explore-evs/', 'Explore EVs'), ('/ev-charging/', 'EV Charging'),
          ('/solar/', 'Solar'), ('/news/', 'News'), ('/about/', 'About Us')]
-# A sun, sitting where the emblem sits on an Indian number plate.
-SUN = ('<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5.2"/>'
-       '<path d="M11 0h2v4.4h-2zM11 19.6h2V24h-2zM0 11h4.4v2H0zM19.6 11H24v2h-4.4zM2.8 4.2l1.4-1.4 3.1 3.1-1.4 1.4z'
-       'M16.7 18.1l1.4-1.4 3.1 3.1-1.4 1.4zM2.8 19.8l3.1-3.1 1.4 1.4-3.1 3.1zM16.7 5.9l3.1-3.1 1.4 1.4-3.1 3.1z"/></svg>')
-LOGO = '<a class="logo" href="/" target="_self" aria-label="Renew India, home">' + SUN + 'RENEW INDIA</a>'
-PRELOAD = '<link rel="preload" href="/assets/fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>'
+# The arrow in the square is drawn in CSS; the wordmark uses a six-letter cut of Manrope.
+LOGO = ('<a class="logo" href="/" target="_self" aria-label="Renew India, home"><span class="brandmark" aria-hidden="true"></span>'
+        '<span class="wordmark">renew<b>india</b></span></a>')
+PRELOAD = '<link rel="preload" href="/assets/fonts/albert-sans.woff2" as="font" type="font/woff2" crossorigin>'
 
 
 def header(route):
     links = ''.join(
         f'<a href="{url}"' + (' aria-current="page"' if (route == url if url == '/' else route.startswith(url)) else '')
         + f' target="_self">{label}</a>' for url, label in PAGES)
-    cta = ('/solar/#solar-calculator', 'Solar savings') if route.startswith('/solar/') else ('/explore-evs/#running-cost', 'EV savings')
-    return (f'<header>{LOGO}<nav aria-label="Main navigation">{links}</nav>'
-            f'<a class="button small" href="{cta[0]}" target="_self">{cta[1]}</a></header>')
+    return f'<header>{LOGO}<nav aria-label="Main navigation">{links}</nav></header>'
 
 
 def footer():
@@ -41,6 +37,7 @@ def apply_chrome(dist=DIST):
         new = re.sub(r'<header>.*?</header>', lambda _: header(route), old, flags=re.S)
         new = re.sub(r'<footer>.*?</footer>', lambda _: footer(), new, flags=re.S)
         new = re.sub(r'<link rel="stylesheet" href="/improvements\.css[^"]*">', '', new)
+        new = re.sub(r'<link rel="preload"[^>]*as="font"[^>]*>', '', new)
         if PRELOAD not in new:
             new = new.replace('<link rel="stylesheet"', PRELOAD + '<link rel="stylesheet"', 1)
         if new != old:
