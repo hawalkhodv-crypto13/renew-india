@@ -10,6 +10,10 @@ LOGO = ('<a class="logo" href="/" target="_self" aria-label="Renew India, home">
         '<span class="wordmark">renew<b>india</b></span></a>')
 PRELOAD = '<link rel="preload" href="/assets/fonts/albert-sans.woff2" as="font" type="font/woff2" crossorigin>'
 
+# The logo mark, drawn slightly heavier so it stays clear at browser-tab size.
+ICONS = ('<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml">'
+         '<link rel="apple-touch-icon" href="/apple-touch-icon.png">')
+
 
 def header(route):
     links = ''.join(
@@ -38,6 +42,8 @@ def apply_chrome(dist=DIST):
         new = re.sub(r'<footer>.*?</footer>', lambda _: footer(), new, flags=re.S)
         new = re.sub(r'<link rel="stylesheet" href="/improvements\.css[^"]*">', '', new)
         new = re.sub(r'<link rel="preload"[^>]*as="font"[^>]*>', '', new)
+        new = re.sub(r'<link rel="(?:icon|apple-touch-icon)"[^>]*>', '', new)
+        new = new.replace('</title>', '</title>' + ICONS, 1)
         if PRELOAD not in new:
             new = new.replace('<link rel="stylesheet"', PRELOAD + '<link rel="stylesheet"', 1)
         if new != old:

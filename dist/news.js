@@ -8,11 +8,14 @@
   function render() {
     const query = search.value.trim().toLowerCase();
     let count = 0;
+    let lead = null;
     [...stories].sort((a,b) => (sort.value === 'newest' ? -1 : 1) * a.dataset.date.localeCompare(b.dataset.date)).forEach(story => {
       story.hidden = !((category === 'All' || story.dataset.categories.split('|').includes(category)) && (story.dataset.search || story.textContent).toLowerCase().includes(query));
-      if (!story.hidden) count++;
+      if (!story.hidden) { count++; lead ??= story; }
       list.append(story);
     });
+    // The first story showing is always the highlighted one.
+    stories.forEach(story => story.classList.toggle('lead-story', story === lead));
     buttons.forEach(button => { const active = button.dataset.newsFilter === category; button.classList.toggle('active',active); button.setAttribute('aria-pressed',String(active)); });
     document.querySelector('#news-count').textContent = `${count} ${count === 1 ? 'story' : 'stories'}`;
     document.querySelector('#news-empty').hidden = count !== 0;

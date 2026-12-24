@@ -62,4 +62,7 @@ The owner chose this from four designs. It replaces the look described in every 
 - **Header and footer** come from `scripts/site_chrome.py` and are applied to every page by `finalize-pages.py`.
 - **Home:** `scripts/build-home.py` writes the whole page. News uses the older three-column layout (tinted lead story, two beside it), and the calculator links are buttons, both at the owner's request. There is no vehicle search on it, at the owner's request. The popular cars and scooters are listed at the top of that script with the text that says what "popular" is based on. Update both together when new sales figures come out. The rooftop slider in `dist/home.js` uses `RenewCalc.solar` with the Solar page's planning defaults.
 - **Photo backdrops:** each image in `vehicle-catalogue.json` has `backdrop`: `studio` (off-white #f4f5ef), `white`, or `photo` (a real location). A missing value is treated as `photo`.
+- **News:** the archive keeps the original two-column format at the owner's request: green masthead, tinted lead story across the top, then pairs of stories under dark rules. `news.js` moves the tint to the first story showing after a filter or sort. Article pages use one centred column.
+- **Tab icon:** `favicon.svg`, `favicon.ico` and `apple-touch-icon.png` show the logo mark. `site_chrome.py` adds them to every page; replace all three together.
+
 - **Build order:** `build-catalogue.py`, `build-solar.py`, `render-news.py`, `finalize-pages.py`. When a script file changes, raise its `?v=` number.
