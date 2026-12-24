@@ -6,7 +6,8 @@ class Parser(HTMLParser):
  def handle_starttag(self,tag,attrs):self.items.append((tag,dict(attrs)))
 from urllib.parse import urlparse,unquote,parse_qs
 from PIL import Image
-import json,hashlib
+import json,hashlib,re
+from xml.etree import ElementTree as ET
 root=Path(__file__).resolve().parents[1];dist=root/'dist';models=json.loads((root/'vehicle-catalogue.json').read_text());errors=[];pages=list(dist.rglob('*.html'));parsed={p:Parser(p.read_text()) for p in pages}
 for p,s in parsed.items():
  for tag,x in s.items:
@@ -19,6 +20,29 @@ for p,s in parsed.items():
   elif tag=='link' and x.get('rel')=='stylesheet' and path.suffix=='.css' and parse_qs(u.query).get('v') != [hashlib.sha256(path.read_bytes()).hexdigest()[:12]]:errors.append(f'{p.relative_to(dist)}: stale stylesheet version {u.path}')
   elif u.fragment and path.suffix=='.html' and path in parsed and not any(a.get('id')==unquote(u.fragment) for t,a in parsed[path].items):errors.append(f'{p.relative_to(dist)}: missing anchor {u.path}#{u.fragment}')
   if tag=='a' and x.get('target')=='_blank':errors.append('Internal new tab '+str(p))
+# All index routes must use the custom public domain in every SEO signal.
+origin='https://renewindia.org'
+ns='{http://www.sitemaps.org/schemas/sitemap/0.9}'
+index_pages={origin+'/'+p.relative_to(dist).as_posix().removesuffix('index.html'):p for p in pages if p.name=='index.html'}
+xml=ET.parse(dist/'sitemap.xml').getroot()
+locs=[node.text for node in xml.iter(ns+'loc')]
+if xml.tag!=ns+'urlset' or len(locs)!=len(set(locs)) or set(locs)!=set(index_pages):errors.append('Sitemap routes or canonical origin do not match public index pages')
+for f in [root/'robots.txt',root/'public/robots.txt',dist/'robots.txt']:
+ if [line.strip() for line in f.read_text().splitlines() if line.lower().startswith('sitemap:')]!=['Sitemap: '+origin+'/sitemap.xml']:errors.append('Incorrect robots sitemap origin '+str(f))
+for url,p in index_pages.items():
+ tags=parsed[p].items
+ canon=[a.get('href') for t,a in tags if t=='link' and a.get('rel')=='canonical']
+ opengraph=[a.get('content') for t,a in tags if t=='meta' and a.get('property')=='og:url']
+ if canon!=[url] or opengraph!=[url]:errors.append('Incorrect or duplicate canonical/Open Graph URL '+str(p))
+ og_images=[a.get('content','') for t,a in tags if t=='meta' and a.get('property')=='og:image']
+ if len(og_images)!=1 or not og_images[0].startswith(origin+'/') or not (dist/urlparse(og_images[0]).path.lstrip('/')).is_file():errors.append('Incorrect Open Graph image URL '+str(p))
+ structured=re.findall(r'<script type="application/ld\+json">(.*?)</script>',p.read_text(),re.S)
+ try:
+  assert len(structured)==1
+  graph=json.loads(structured[0])
+  assert graph['@type']=='WebPage' and graph['url']==url and graph['@id']==url+'#webpage'
+  assert graph['isPartOf']['url']==origin+'/' and graph['isPartOf']['@id']==origin+'/#website'
+ except (AssertionError,KeyError,ValueError,TypeError):errors.append('Incorrect structured data '+str(p))
 for m in models:
  page=dist/'explore-evs'/m['slug']/'index.html'
  if page not in parsed:errors.append('Missing model '+m['slug']);continue

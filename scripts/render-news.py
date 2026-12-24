@@ -3,13 +3,13 @@ from pathlib import Path
 from html import escape as e
 from datetime import date
 from urllib.parse import urlparse
-import json,re,math,xml.etree.ElementTree as ET
+import json,re,math
 import subprocess,sys
 
 root=Path(__file__).resolve().parents[1];dist=root/'dist'
 data=json.loads((root/'news-content.json').read_text())
 stories=sorted(data['stories'],key=lambda a:a['date'],reverse=True)
-origin='https://renew-india.pages.dev'
+from site_seo import clear_managed_head, sync_seo
 def pretty(d): return date.fromisoformat(d).strftime('%d %b %Y').lstrip('0')
 def route(a): return '/news/'+a['id']+'/'
 def sections(a): return a.get('sections',[])
@@ -36,12 +36,11 @@ for f in dist.rglob('*.html'):
  s=f.read_text();hm=re.search(r'<header>.*?</header>',s,re.S)
  if hm and 'href="/news/"' not in hm.group(): f.write_text(s.replace('<a href="/about/"','<a href="/news/" target="_self">News</a><a href="/about/"'))
 home=dist/'index.html';s=home.read_text()
-basehead=re.sub(r'/home\.css[^"]*','/news-articles.css',re.search(r'<head>.*?</head>',s,re.S).group())
+basehead=clear_managed_head(re.sub(r'/home\.css[^"]*','/news-articles.css',re.search(r'<head>.*?</head>',s,re.S).group()))
 def head(title,desc,path):
  h=re.sub(r'<title>.*?</title>','<title>'+e(title)+'</title>',basehead)
  h=re.sub(r'<meta name="description"[^>]*>',lambda _:'<meta name="description" content="'+e(desc,quote=True)+'">',h)
- h=re.sub(r'<link rel="canonical"[^>]*>','',h)
- return h.replace('</head>','<link rel="canonical" href="'+origin+path+'"></head>')
+ return h
 header=re.search(r'<header>.*?</header>',s,re.S).group()
 header=re.sub(r' aria-current="page"','',header)
 header=re.sub(r'(<a\b[^>]*href="/news/"[^>]*)(>)',r'\1 aria-current="page"\2',header)
@@ -68,16 +67,11 @@ for a in stories:
  if related:body+='<section class="section news-related"><h2>More stories</h2><div class="news-list">'+''.join(card(b,'news-highlight') for b in related)+'</div></section>'
  path=dist/'news'/a['id'];path.mkdir(exist_ok=True)
  (path/'index.html').write_text(document(a['title']+' — Renew India',a['summary'],route(a),body))
-ns='http://www.sitemaps.org/schemas/sitemap/0.9';ET.register_namespace('',ns)
-sitemap=dist/'sitemap.xml';tree=ET.parse(sitemap);r=tree.getroot()
-urls={x.findtext('{'+ns+'}loc') for x in r}
-for a in stories:
- u=origin+route(a)
- if u not in urls: ET.SubElement(ET.SubElement(r,'{'+ns+'}url'),'{'+ns+'}loc').text=u
-tree.write(sitemap,encoding='utf-8',xml_declaration=True)
 subprocess.run([sys.executable,str(root/'scripts/build-home.py')],check=True)
 print('Rendered',len(stories),'stories and article routes')
 
 # Revalidate stylesheet URLs after generating pages.
 from version_styles import version_styles
 version_styles()
+
+sync_seo()

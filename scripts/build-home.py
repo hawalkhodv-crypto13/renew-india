@@ -71,3 +71,7 @@ page.write_text(f'<!doctype html><html lang="en">{head}<body><a class="skip" hre
                 '<script src="/calculations.js?v=6"></script><script src="/home.js?v=3"></script></body></html>')
 version_styles()
 print('Built the home page.')
+
+# Keep the public origin and sitemap synchronized with generated pages.
+from site_seo import sync_seo
+sync_seo()
