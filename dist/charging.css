@@ -29,3 +29,19 @@
 .charge-meter-track .meter-start{background:var(--green-dark);display:block}.charge-meter-track .meter-added{background:var(--green-accent);display:block}
 .charge-example{border-radius:20px;background:var(--surface)}
 @media(max-width:700px){.charge-intro.feature-intro{padding-top:30px}.charge-facts{gap:8px}.charge-facts>div{padding:11px}.charge-facts strong{font-size:23px}.charge-facts span{font-size:10px}.charge-section{padding:32px 0}.charge-split article,.charge-home-grid>article{padding:19px}}
+
+/* Keep actual charging tools, streamline the explanatory surfaces. */
+.charge-facts{border-top:1px solid var(--line);border-bottom:1px solid var(--line);gap:0}
+.charge-facts>div{border:0;border-right:1px solid var(--line);border-radius:0;background:white;padding:12px}
+.charge-facts>div:first-child{padding-left:0}
+.charge-facts>div:last-child{border-right:0}
+.charge-facts strong{font-size:23px}
+.current-switch,.current-switch>label,.charge-table-wrap,.charging-tool,.charge-output,.charge-example{border-radius:4px;box-shadow:none}
+.charge-split article,.charge-home-grid>article{border:0;border-top:2px solid #9ab6a0;border-radius:0;padding:16px 0;background:white}
+.charge-split article:first-child,.charge-split article:nth-child(2){border-top:2px solid var(--green)}
+.charge-split{gap:28px}
+.charge-inputs input,.charge-inputs select{border-radius:4px}
+.charge-meter-track{border-radius:3px}
+.charge-intro.feature-intro{padding-top:30px}
+.charge-section{padding-top:36px;padding-bottom:36px}
+.charge-heading h2{font-size:clamp(26px,3vw,35px);letter-spacing:-.025em}

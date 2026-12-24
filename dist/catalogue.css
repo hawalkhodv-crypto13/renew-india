@@ -78,3 +78,53 @@ body:has(.compare-dialog[open]){overflow:hidden}
 @media(max-width:700px){.compare-spec-table{min-width:320px}.compare-spec-table:has(.compare-model:nth-child(4)){min-width:535px}}
 @media(min-width:701px){.compare-model img{height:175px;aspect-ratio:auto}}
 .compare-dialog{position:fixed;inset:0}
+
+/* Catalogue as a practical buying guide, not a dashboard of floating tiles. */
+.ev-catalogue{padding-top:28px}
+.ev-catalogue .section-head h1{font-size:clamp(33px,4vw,48px);line-height:1.15;max-width:690px}
+.ev-catalogue .section-head>p{max-width:390px;font-size:14px}
+.ev-toolbar{gap:12px;padding:12px 0 18px}
+.ev-toolbar .search{background:#fff}
+.ev-grid{gap:20px;margin-top:22px}
+.ev-card{border-radius:4px;border:1px solid #dfe4e0;box-shadow:none;transition:border-color .15s}
+.ev-card:hover{box-shadow:none;transform:none;border-color:#9daea1}
+.ev-card-photo{aspect-ratio:16/9;border-bottom:1px solid var(--line);background:#f4f6f4}
+.ev-card-photo>span{background:white;border-radius:2px;color:#454e48;left:10px;bottom:10px;font-size:10px;padding:3px 7px;letter-spacing:0}
+.ev-card-body{padding:17px 18px}
+.ev-card-body .maker{font-size:11px;letter-spacing:.025em;color:#5d6860;font-weight:650;text-transform:none}
+.ev-card h2{font-size:23px;letter-spacing:-.03em;margin:4px 0 13px;line-height:1.2}
+.ev-card-specs{padding-top:12px;gap:13px}
+.ev-card-specs dt{font-size:11px}
+.ev-card-specs dd{font-size:13px}
+.ev-card-price{font-size:19px!important;color:var(--ink)!important;margin-top:14px}
+.ev-price-note{font-size:11px!important;line-height:1.5}
+.ev-card-action{font-size:13px;color:var(--green);padding-top:8px}
+.ev-compare{background:white;border-top:1px solid var(--line);font-size:12px;padding:11px 18px}
+.model-page{padding-top:26px}
+.model-title h1{font-size:clamp(33px,4vw,49px);letter-spacing:-.035em}
+.model-summary,.gallery-main-button,.gallery-thumbnails button{border-radius:4px}
+.gallery-thumbnails button{border-color:var(--line)}
+.model-benefits article{border-radius:3px;background:#fff;border-top:2px solid var(--green)}
+.model-summary .model-price{color:var(--ink)}
+.model-section-nav{gap:18px}
+.model-details h2{font-size:clamp(25px,3vw,33px);letter-spacing:-.025em}
+.compare-tray{border-radius:5px;box-shadow:0 5px 20px #11111120}
+.compare-chip,.compare-primary,.compare-close{border-radius:4px}
+.compare-dialog{border-radius:5px;box-shadow:0 12px 40px #10201830}
+.compare-guide,.compare-scroll,.compare-model img{border-radius:4px}
+.compare-dialog::backdrop{backdrop-filter:none}
+@media(max-width:700px){.ev-catalogue{padding-top:22px}.ev-toolbar{gap:11px}.ev-grid{gap:16px}.ev-card-body{padding:15px 16px}.ev-card h2{font-size:21px}.compare-dialog{border-radius:5px}.compare-tray{border-radius:5px}}
+.ev-catalogue .section-head{display:block;margin-bottom:12px}
+.ev-catalogue .section-head>p{max-width:none;margin-top:8px}
+.ev-catalogue .section-links{margin:12px 0 15px}
+.ev-toolbar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;align-items:end;gap:12px 16px;border:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0;background:#fff;box-shadow:none;margin-top:0;padding:14px 0}
+.ev-toolbar>.tabs{grid-column:1/3;align-self:center}
+.ev-toolbar .search{grid-column:3/5;max-width:none;width:100%;min-width:0;margin-left:0}
+.ev-toolbar .search input{width:100%}
+.ev-toolbar .ev-brand-label,.ev-toolbar .ev-budget-label{display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.ev-toolbar .ev-brand-label select,.ev-toolbar .ev-budget-label select{max-width:none;width:100%;min-height:42px}
+.ev-toolbar .ev-reset{align-self:end;min-height:42px;padding:0 10px}
+.ev-card-specs{border-top:1px solid var(--line);padding-top:12px;gap:12px}
+.ev-card-specs>div{border:0;border-radius:0;padding:0;background:white}
+.ev-card-specs>div:nth-child(2){border-left:1px solid var(--line);padding-left:12px}
+@media(max-width:700px){.ev-toolbar{grid-template-columns:1fr 1fr;gap:10px;padding:12px 0}.ev-toolbar>.tabs,.ev-toolbar .search{grid-column:1/-1}.ev-toolbar .ev-reset{justify-self:start}.ev-card-specs{gap:10px}}
