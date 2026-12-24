@@ -1,39 +1,61 @@
-"""Refresh the home page counts and vehicle finder from the published catalogue and news data."""
-from pathlib import Path
+"""Build the home page from the catalogue and news data. The header and footer come from site_chrome.py."""
 from html import escape
-import json,re
+from pathlib import Path
+import json, re
 from components import split_price
-root=Path(__file__).resolve().parents[1]
-p=root/'dist/index.html';s=p.read_text()
-models=json.loads((root/'vehicle-catalogue.json').read_text())
-priority={'Tata':0,'Mahindra':1,'Maruti Suzuki':2,'MG':3,'Hyundai':4}
-models.sort(key=lambda v:(priority.get(v['brand'],10),v['brand'].lower(),v['priceMin'] or 1e10,v['name'].lower()))
-values={'catalogue-count':len(models),'news-article-count':len(json.loads((root/'news-content.json').read_text())['stories'])}
-for name,value in values.items():
- s,n=re.subn(r'(<strong id="'+name+r'">)\d+(</strong>)',lambda m:m[1]+str(value)+m[2],s)
- if n!=1:raise ValueError('Missing home stat '+name)
-# Compact data for dist/home.js.
-kinds={'car':'car','scooter':'two-wheeler','motorcycle':'two-wheeler','three-wheeler':'three-wheeler'}
-data=[{'slug':v['slug'],'brand':v['brand'],'name':v['name'],'type':kinds[v['type']],'price':split_price(v['price'])[0],'note':split_price(v['price'])[1],'min':v['priceMin'] or 0,
-       'image':v['images'][0]['path'],'backdrop':v['images'][0].get('backdrop','photo')} for v in models]
-(root/'dist/finder-data.js').write_text('window.finderModels='+json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')+';')
-# Render the finder's starting answer (cars under ₹15 lakh) so it works before scripts load.
-# Keep this order in step with pick() in dist/home.js: one per brand first, clean photos first.
-def pick(kind,limit):
- matches=[v for v in data if v['type']==kind and 0<v['min']<=limit]
- seen={}
- for v in matches:
-  v['turn']=seen.get(v['brand'],0);seen[v['brand']]=v['turn']+1
- return matches,sorted(matches,key=lambda v:(v['turn'],v['backdrop']=='photo'))[:8]
-matches,shown=pick('car',1500000)
-e=lambda x:escape(str(x),quote=True)
-shelf=''.join('<li><a href="/explore-evs/'+e(v['slug'])+'/" target="_self"><img src="'+e(v['image'])+'" alt="" width="664" height="415" data-backdrop="'+e(v['backdrop'])+'"><h3>'+e(v['brand']+' '+v['name'])+'</h3><span class="plate">'+e(v['price'])+'</span>'+('<span class="plate-note">'+e(v['note'])+'</span>' if v['note'] else '')+'</a></li>' for v in shown)
-s,n=re.subn(r'(<ul id="finder-shelf"[^>]*>).*?(</ul>)',lambda m:m[1]+shelf+m[2],s,flags=re.S)
-if n!=1:raise ValueError('Missing home finder')
-s=re.sub(r'(<button class="button" id="finder-go"[^>]*>).*?(</button>)',lambda m:m[1]+f'See all {len(matches)} cars'+m[2],s)
-p.write_text(s)
-print('Refreshed home catalogue/news counts and finder.')
-
-# Revalidate stylesheet URLs after generating pages.
+from site_chrome import PRELOAD, header, footer
 from version_styles import version_styles
+
+ROOT = Path(__file__).resolve().parents[1]
+e = lambda x: escape(str(x), quote=True)
+models = {v['slug']: v for v in json.loads((ROOT / 'vehicle-catalogue.json').read_text())}
+news = sorted(json.loads((ROOT / 'news-content.json').read_text())['stories'], key=lambda n: n['date'], reverse=True)
+
+# Popular vehicles. When new sales figures come out, update the slugs and the basis text together.
+CARS = ['tata-punch-ev', 'mahindra-xev-9s', 'mg-windsor-ev', 'tata-nexon-ev']
+SCOOTERS = ['tvs-iqube', 'bajaj-chetak', 'ather-rizta', 'vida-vx2']
+BASIS = ('Cars: India’s four highest-selling electric cars in October 2026, by dispatches to dealers '
+         '(<a href="https://www.autopunditz.com/post/electric-car-sales-october-2026-india" target="_self">Autopunditz</a>). Scooters: one model from each of the four brands that sold '
+         'most electric two-wheelers in November 2026 (<a href="https://bikeadvice.in/electric-two-wheeler-sales-nov-2026-tvs-bajaj-ather-vida-ola/" target="_self">BikeAdvice</a>). Ex-showroom prices.')
+TOOLS = [('/explore-evs/#running-cost', 'EV running costs', 'Compare electricity and petrol for your driving.'), ('/explore-evs/#price', 'On-road price', 'Add road tax and fees for your city.'),
+         ('/solar/#solar-calculator', 'Solar savings', 'Estimate generation, bills and payback.'), ('/solar/#farming', 'Solar farming', 'Solar pumps, irrigation and selling power.'),
+         ('/explore-evs/#schemes', 'Government support for EVs', 'Eligibility, dates and official links.'), ('/solar/#schemes', 'Government support for solar', 'PM Surya Ghar and PM-KUSUM.')]
+
+MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
+
+
+def link(url, body, cls=''):
+    return f'<a href="{url}"' + (f' class="{cls}"' if cls else '') + f' target="_self">{body}</a>'
+
+
+def date(d):
+    return f'{int(d[8:])} {MONTHS[int(d[5:7]) - 1]} {d[:4]}'
+
+
+def vehicle(slug, lazy=True):
+    v = models[slug]
+    photo = next((i for i in v['images'] if i.get('backdrop') == 'studio'), v['images'][0])
+    km = [int(x) for x in re.findall(r'\d+', v['range'].split('km')[0])] if 'km' in v['range'] else []
+    return (f'<li><a href="/explore-evs/{slug}/" target="_self"><img src="{e(photo["path"])}" alt="" width="664" height="415" data-backdrop="{e(photo.get("backdrop", "photo"))}"' + (' loading="lazy"' if lazy else '')
+            + f'><h3>{e(v["brand"] + " " + v["name"])}</h3><p class="price">{e(split_price(v["price"])[0])}</p>' + (f'<p class="reach">Up to {max(km)} km claimed range</p>' if km else '') + '</a></li>')
+
+
+main = f'''<main id="main" class="home"><section class="hero"><div class="wrap"><h1>Electric vehicles and solar, explained for India</h1><p>Compare <span id="catalogue-count">{len(models)}</span> vehicles, work out what solar would save you, and follow the links to our sources.</p><h2>Popular electric cars</h2>
+<ul class="line">{''.join(vehicle(s, lazy=False) for s in CARS)}</ul><p class="all">{link('/explore-evs/', 'See all electric vehicles', 'button')}</p></div></section>
+<section class="wrap block"><h2>Popular electric scooters</h2><ul class="line">{''.join(vehicle(s) for s in SCOOTERS)}</ul><p class="micro basis">{BASIS}</p></section>
+<section class="roof" id="pathways"><figure><img src="/assets/editorial/rooftop-kerala.jpg" alt="Rooftop solar panels on a building in Kerala" width="1280" height="960" loading="lazy"><figcaption>Kerala. <a href="https://commons.wikimedia.org/wiki/File:Rooftop_Solar_Panels_3KW.jpg" target="_self">Dr. Chinchu C.</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_self">CC BY 4.0</a>, resized</figcaption></figure>
+<div><h2>What would rooftop solar save you?</h2><label class="units"><span>We use <output id="home-units-value" for="home-units">240</output> units a month</span><input id="home-units" type="range" min="120" max="600" step="60" value="240"></label>
+<dl class="roof-answer"><div><dt>System size</dt><dd id="home-kw">2 kW</dd></div><div><dt>Cost before subsidy</dt><dd id="home-cost">₹1.30 lakh</dd></div><div><dt>Saving a year</dt><dd id="home-saving">₹10,380</dd></div></dl>
+<p class="micro">A planning estimate at ₹8 a unit, with half the output used at home and nothing earned for exports.</p><div class="actions">{link('/solar/#solar-calculator', 'Open the full calculator', 'button')}{link('/solar/', 'Read the solar guide', 'more')}</div></div></section>
+<section class="wrap block two"><div><h2>Charging times</h2><dl class="stay"><div><dt>Scooter, 3 kWh <span>on a 0.75 kW charger</span></dt><dd>2 hr 40 min</dd></div><div><dt>Car, 40 kWh <span>on a 7.2 kW home charger</span></dt><dd>3 hr 42 min</dd></div><div><dt>Car, 60 kWh <span>on a 50 kW fast charger</span></dt><dd>48 min</dd></div></dl>
+<p class="micro">From 20% to 80%, assuming steady power and 90% efficiency. Charging slows as a battery fills.</p><p>{link('/ev-charging/', 'Read the charging guide', 'more')}</p></div>
+<div id="daily-renew"><h2>Latest news</h2><ul class="heads">{''.join(f'<li><time datetime="{n["date"]}">{date(n["date"])}</time>{link("/news/" + n["id"] + "/", e(n["title"]))}</li>' for n in news[:4])}</ul><p>{link('/news/', f'All <span id="news-article-count">{len(news)}</span> articles', 'more')}</p></div></section>
+<section class="wrap block ruled"><h2>Calculators and guidance</h2><ul class="tools">{''.join(f'<li>{link(u, t)}<p>{d}</p></li>' for u, t, d in TOOLS)}</ul></section>
+<section class="wrap block ruled about"><h2>About Renew India</h2><p>An independent educational project built in Bengaluru. We link to original sources and show the assumptions behind our estimates. {link('/about/', 'About the project', 'more')}</p></section></main>'''
+
+page = ROOT / 'dist/index.html'
+head = re.search(r'<head>.*?</head>', page.read_text(), re.S).group()
+page.write_text(f'<!doctype html><html lang="en">{head}<body><a class="skip" href="#main" target="_self">Skip to content</a>{header("/")}{main}{footer()}'
+                '<script src="/calculations.js?v=6"></script><script src="/home.js?v=3"></script></body></html>')
 version_styles()
+print('Built the home page.')

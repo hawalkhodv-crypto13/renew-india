@@ -8,16 +8,14 @@ PAGES = [('/', 'Home'), ('/explore-evs/', 'Explore EVs'), ('/ev-charging/', 'EV 
 # The arrow in the square is drawn in CSS; the wordmark uses a six-letter cut of Manrope.
 LOGO = ('<a class="logo" href="/" target="_self" aria-label="Renew India, home"><span class="brandmark" aria-hidden="true"></span>'
         '<span class="wordmark">renew<b>india</b></span></a>')
-PRELOAD = '<link rel="preload" href="/assets/fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>'
+PRELOAD = '<link rel="preload" href="/assets/fonts/albert-sans.woff2" as="font" type="font/woff2" crossorigin>'
 
 
 def header(route):
     links = ''.join(
         f'<a href="{url}"' + (' aria-current="page"' if (route == url if url == '/' else route.startswith(url)) else '')
         + f' target="_self">{label}</a>' for url, label in PAGES)
-    cta = ('/solar/#solar-calculator', 'Solar savings') if route.startswith('/solar/') else ('/explore-evs/#running-cost', 'EV savings')
-    return (f'<header>{LOGO}<nav aria-label="Main navigation">{links}</nav>'
-            f'<a class="button small" href="{cta[0]}" target="_self">{cta[1]}</a></header>')
+    return f'<header>{LOGO}<nav aria-label="Main navigation">{links}</nav></header>'
 
 
 def footer():
@@ -39,6 +37,7 @@ def apply_chrome(dist=DIST):
         new = re.sub(r'<header>.*?</header>', lambda _: header(route), old, flags=re.S)
         new = re.sub(r'<footer>.*?</footer>', lambda _: footer(), new, flags=re.S)
         new = re.sub(r'<link rel="stylesheet" href="/improvements\.css[^"]*">', '', new)
+        new = re.sub(r'<link rel="preload"[^>]*as="font"[^>]*>', '', new)
         if PRELOAD not in new:
             new = new.replace('<link rel="stylesheet"', PRELOAD + '<link rel="stylesheet"', 1)
         if new != old:

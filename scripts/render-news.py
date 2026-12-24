@@ -19,10 +19,8 @@ def meta(a):
 def photo(a,article=False):
  im=a.get('photo')
  if not im:return ''
- # Our own illustrations need no licence credit.
- illustrated=im.get('illustration')
- credit='' if illustrated else e(im['author'])+', '+e(im['license'])
- if article and not illustrated:
+ credit=e(im['author'])+', '+e(im['license'])
+ if article:
   credit='<a href="'+e(im['sourceUrl'],quote=True)+'" target="_self">'+e(im['author'])+'</a> · <a href="'+e(im['licenseUrl'],quote=True)+'" target="_self">'+e(im['license'])+'</a>'
  return '<figure class="news-photo'+(' article-photo' if article else '')+'"><img src="'+e(im['path'],quote=True)+'" alt="'+e(im['alt'],quote=True)+'" loading="lazy" decoding="async"><figcaption>'+e(im['caption'])+' <span>'+credit+'</span></figcaption></figure>'
 def heading_link(a,tag):return '<'+tag+'><a class="news-card-link" href="'+route(a)+'" target="_self">'+e(a['title'])+'</a></'+tag+'>'
@@ -38,14 +36,7 @@ for f in dist.rglob('*.html'):
  s=f.read_text();hm=re.search(r'<header>.*?</header>',s,re.S)
  if hm and 'href="/news/"' not in hm.group(): f.write_text(s.replace('<a href="/about/"','<a href="/news/" target="_self">News</a><a href="/about/"'))
 home=dist/'index.html';s=home.read_text()
-featured=[a for a in stories if a['featured']][:3]
-news='<section id="daily-renew" class="section daily-renew"><div class="section-head"><h2>Latest news</h2><div><p class="micro">Last updated '+pretty(data['updated'])+'</p><a class="news-all" href="/news/" target="_self">All news</a></div></div><div class="news-highlights">'+''.join(card(a,'news-highlight',i==0) for i,a in enumerate(featured))+'</div></section>'
-if 'id="daily-renew"' in s:s=re.sub(r'<section id="daily-renew".*?</section>',lambda _:news,s,flags=re.S)
-else:s=re.sub(r'(<section id="pathways".*?</section>)',lambda m:m.group()+news,s,count=1,flags=re.S)
-css='<link rel="stylesheet" href="/news-articles.css?v=1">'
-if '/news-articles.css' not in s:s=s.replace('</head>',css+'</head>')
-home.write_text(s)
-basehead=re.search(r'<head>.*?</head>',s,re.S).group()
+basehead=re.sub(r'/home\.css[^"]*','/news-articles.css',re.search(r'<head>.*?</head>',s,re.S).group())
 def head(title,desc,path):
  h=re.sub(r'<title>.*?</title>','<title>'+e(title)+'</title>',basehead)
  h=re.sub(r'<meta name="description"[^>]*>',lambda _:'<meta name="description" content="'+e(desc,quote=True)+'">',h)
@@ -85,7 +76,7 @@ for a in stories:
  if u not in urls: ET.SubElement(ET.SubElement(r,'{'+ns+'}url'),'{'+ns+'}loc').text=u
 tree.write(sitemap,encoding='utf-8',xml_declaration=True)
 subprocess.run([sys.executable,str(root/'scripts/build-home.py')],check=True)
-print('Rendered',len(stories),'stories, article routes and',len(featured),'homepage highlights')
+print('Rendered',len(stories),'stories and article routes')
 
 # Revalidate stylesheet URLs after generating pages.
 from version_styles import version_styles
