@@ -64,3 +64,7 @@ for v in models:
 compact=[{**{k:v[k] for k in ['slug','brand','name','type','body','range','battery','price','priceMin','priceNote','availabilityNote','variants']}, 'charging':v.get('charging'), 'image':{'path':v['images'][0]['path'],'alt':v['images'][0]['alt']}} for v in models]
 (dist/'catalogue-data.js').write_text('window.evCatalogue='+json.dumps(compact,ensure_ascii=False).replace('<','\\u003c')+';')
 print('Built',len(models),'model pages with',sum(len(v['images']) for v in models),'photos')
+
+# Revalidate stylesheet URLs after generating pages.
+from version_styles import version_styles
+version_styles()

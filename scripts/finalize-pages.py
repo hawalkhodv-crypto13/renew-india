@@ -21,3 +21,7 @@ for p in dist.rglob('*.html'):
  if '/improvements.css' not in s:s=s.replace('</head>','<link rel="stylesheet" href="/improvements.css?v=7"></head>')
  p.write_text(s)
 print('Finalized navigation and legacy calculator links.')
+
+# Revalidate stylesheet URLs after generating pages.
+from version_styles import version_styles
+version_styles()

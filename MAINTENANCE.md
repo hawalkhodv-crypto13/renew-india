@@ -43,3 +43,7 @@ The owner requested a less AI-generated look and feel. Keep the new, restrained 
 ## December 24 unified green colour revision
 
 The earlier blue/yellow/green trial was rejected by the owner. Use one coordinated green family: deep evergreen hero bands, jade and leaf-green guide panels, a fresh mint/lime accent and readable white-on-green headings only in prominent introductions. Keep the neutral white reading surfaces, black article text, neutral car cards and editorial layout. Use shared CSS tokens; avoid unrelated blue and yellow topic accents, gradients, decorative widget grids and motion. These changes are CSS only; data, calculations, navigation and all content remain intact.
+
+## Stylesheet cache freshness
+
+The custom domain caches CSS for up to four hours. Every local stylesheet link is now versioned using the first 12 hexadecimal characters of its SHA-256 content hash. Run `python scripts/version_styles.py` after CSS-only changes and before validating or deploying; the existing page generators also run it automatically. The site test verifies that every local stylesheet link carries the current version. Do not edit hashes by hand or bypass this check.

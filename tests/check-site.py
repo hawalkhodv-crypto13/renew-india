@@ -4,7 +4,7 @@ class Parser(HTMLParser):
  def __init__(self,text):
   super().__init__();self.items=[];self.feed(text)
  def handle_starttag(self,tag,attrs):self.items.append((tag,dict(attrs)))
-from urllib.parse import urlparse,unquote
+from urllib.parse import urlparse,unquote,parse_qs
 from PIL import Image
 import json,hashlib
 root=Path(__file__).resolve().parents[1];dist=root/'dist';models=json.loads((root/'vehicle-catalogue.json').read_text());errors=[];pages=list(dist.rglob('*.html'));parsed={p:Parser(p.read_text()) for p in pages}
@@ -16,6 +16,7 @@ for p,s in parsed.items():
   path=(dist/u.path.lstrip('/')) if u.path.startswith('/') else p.parent/u.path
   if path.is_dir():path=path/'index.html'
   if not path.exists():errors.append(f'{p.relative_to(dist)}: missing {u.path}')
+  elif tag=='link' and x.get('rel')=='stylesheet' and path.suffix=='.css' and parse_qs(u.query).get('v') != [hashlib.sha256(path.read_bytes()).hexdigest()[:12]]:errors.append(f'{p.relative_to(dist)}: stale stylesheet version {u.path}')
   elif u.fragment and path.suffix=='.html' and path in parsed and not any(a.get('id')==unquote(u.fragment) for t,a in parsed[path].items):errors.append(f'{p.relative_to(dist)}: missing anchor {u.path}#{u.fragment}')
   if tag=='a' and x.get('target')=='_blank':errors.append('Internal new tab '+str(p))
 for m in models:

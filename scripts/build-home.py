@@ -9,3 +9,7 @@ for name,value in values.items():
  if n!=1:raise ValueError('Missing home stat '+name)
 p.write_text(s)
 print('Refreshed home catalogue/news counts.')
+
+# Revalidate stylesheet URLs after generating pages.
+from version_styles import version_styles
+version_styles()

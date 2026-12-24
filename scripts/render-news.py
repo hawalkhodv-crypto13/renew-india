@@ -84,3 +84,7 @@ for a in stories:
 tree.write(sitemap,encoding='utf-8',xml_declaration=True)
 subprocess.run([sys.executable,str(root/'scripts/build-home.py')],check=True)
 print('Rendered',len(stories),'stories, article routes and',len(featured),'homepage highlights')
+
+# Revalidate stylesheet URLs after generating pages.
+from version_styles import version_styles
+version_styles()
