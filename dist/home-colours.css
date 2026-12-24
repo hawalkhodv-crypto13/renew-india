@@ -30,4 +30,4 @@
 .colour-switch button[aria-pressed=true]{background:#fff;color:#14211a}
 .colour-switch i{width:16px;height:16px;margin-top:-3px;border-radius:50%;box-shadow:0 0 0 1.5px #fff}
 footer{padding-bottom:96px}
-@media(max-width:480px){.colour-switch{max-width:calc(100vw - 12px);padding:4px;gap:2px;font-size:14px}.colour-switch button{padding-inline:9px;gap:6px}}
+@media(max-width:480px){.colour-switch{max-width:calc(100vw - 12px);padding:4px;gap:2px;font-size:13px}.colour-switch button{padding-inline:6px;gap:5px}}
