@@ -23,7 +23,7 @@ Official deployment instructions: https://developers.cloudflare.com/pages/framew
 
 ## Fonts and external links
 
-Original `dist/style.css` is unchanged and still imports DM Sans and Manrope from Google Fonts. This is an internet dependency, **not a ChatGPT dependency**. Supplemental font copies, a local font stylesheet and their licenses are included in `font-assets/`; they do not change the original site's font-loading behaviour. The original site is not fully offline: Google Fonts and outbound manufacturer, government and news links still require internet access.
+The site serves its own fonts, Anek Latin and Mukta, from `dist/assets/fonts/` with their licences. `font-assets/` holds the fonts of the earlier design and is no longer used. Outbound manufacturer, government and news links still require internet access.
 
 The old hosting origin appearing in `navigation.js` is only an allowed-origin check for legacy links. Normal navigation uses the current origin and relative routes, so it works on the new Pages domain without editing that file. ChatGPT's hosting access gate is not application code and is not included; configure access on your new host if desired.
 

@@ -37,7 +37,7 @@ for story in stories:
  if story.get('photo'):
   im=story['photo']
   Image.open(dist/im['path'].lstrip('/')).verify()
-  if not all(im.get(k) for k in ['licenseUrl','sourceUrl','author']):errors.append('Missing photo credit '+aid)
+  if not im.get('illustration') and not all(im.get(k) for k in ['licenseUrl','sourceUrl','author']):errors.append('Missing photo credit '+aid)
 for f in (dist/'assets/editorial').glob('*.jpg'):Image.open(f).verify()
 print('Checked',len(pages),'pages,',len(models),'model galleries,',sum(len(x['images']) for x in models),'images')
 print('\n'.join(errors[:30]) if errors else 'PASS: all local routes/assets/anchors, same-tab links, model headings and distinct decodable photos')

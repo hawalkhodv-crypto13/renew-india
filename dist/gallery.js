@@ -2,7 +2,7 @@
   const data=document.querySelector('#gallery-data');if(!data)return;
   const photos=JSON.parse(data.textContent),main=document.querySelector('#gallery-main'),dialog=document.querySelector('#photo-dialog'),large=document.querySelector('#dialog-image');
   const thumbs=[...document.querySelectorAll('[data-photo]')];let index=0;
-  function show(next){index=(next+photos.length)%photos.length;const photo=photos[index];main.src=photo.src;main.alt=photo.alt;large.src=photo.src;large.alt=photo.alt;document.querySelector('#gallery-caption').textContent=photo.alt;document.querySelector('#dialog-caption').textContent=photo.alt;document.querySelector('#gallery-count').textContent=`${index+1} / ${photos.length}`;document.querySelector('#dialog-count').textContent=`Photo ${index+1} of ${photos.length}`;thumbs.forEach((t,i)=>t.setAttribute('aria-pressed',String(i===index)));}
+  function show(next){index=(next+photos.length)%photos.length;const photo=photos[index];main.src=photo.src;main.alt=photo.alt;main.dataset.backdrop=photo.backdrop||"";large.src=photo.src;large.alt=photo.alt;document.querySelector('#gallery-caption').textContent=photo.alt;document.querySelector('#dialog-caption').textContent=photo.alt;document.querySelector('#gallery-count').textContent=`${index+1} / ${photos.length}`;document.querySelector('#dialog-count').textContent=`Photo ${index+1} of ${photos.length}`;thumbs.forEach((t,i)=>t.setAttribute('aria-pressed',String(i===index)));}
   thumbs.forEach(t=>t.addEventListener('click',()=>show(+t.dataset.photo)));
   ['gallery-prev','dialog-prev'].forEach(id=>document.getElementById(id).addEventListener('click',()=>show(index-1)));
   ['gallery-next','dialog-next'].forEach(id=>document.getElementById(id).addEventListener('click',()=>show(index+1)));
