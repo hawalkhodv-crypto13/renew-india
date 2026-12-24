@@ -1,0 +1,18 @@
+# Browsers must fetch pages fresh, so a normal reload always shows the latest version.
+# Stylesheets and scripts carry a content hash in their address, and images keep the default.
+/
+  Cache-Control: no-store
+/about/*
+  Cache-Control: no-store
+/ev-charging/*
+  Cache-Control: no-store
+/explore-evs/*
+  Cache-Control: no-store
+/government-schemes/*
+  Cache-Control: no-store
+/news/*
+  Cache-Control: no-store
+/savings/*
+  Cache-Control: no-store
+/solar/*
+  Cache-Control: no-store

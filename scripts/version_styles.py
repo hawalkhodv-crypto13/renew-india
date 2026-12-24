@@ -1,10 +1,11 @@
-"""Version local CSS URLs by file content, avoiding stale custom-domain cache entries."""
+"""Version local CSS and JavaScript URLs by file content, avoiding stale custom-domain cache entries."""
 from hashlib import sha256
 from pathlib import Path
 import re
 
 DIST = Path(__file__).resolve().parents[1] / 'dist'
 CSS_HREF = re.compile(r'(<link\b[^>]*\bhref=")(/[^"?#]+\.css)(?:\?[^"#]*)?(")')
+JS_SRC = re.compile(r'(<script\b[^>]*\bsrc=")(/[^"?#]+\.js)(?:\?[^"#]*)?(")')
 
 
 def version_styles(dist=DIST):
@@ -19,7 +20,7 @@ def version_styles(dist=DIST):
     changed = 0
     for page in dist.rglob('*.html'):
         old = page.read_text()
-        new = CSS_HREF.sub(replace, old)
+        new = JS_SRC.sub(replace, CSS_HREF.sub(replace, old))
         if new != old:
             page.write_text(new)
             changed += 1
@@ -27,4 +28,4 @@ def version_styles(dist=DIST):
 
 
 if __name__ == '__main__':
-    print('Versioned stylesheets in', version_styles(), 'pages.')
+    print('Versioned stylesheets and scripts in', version_styles(), 'pages.')

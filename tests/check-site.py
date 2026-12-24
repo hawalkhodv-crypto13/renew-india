@@ -18,8 +18,15 @@ for p,s in parsed.items():
   if path.is_dir():path=path/'index.html'
   if not path.exists():errors.append(f'{p.relative_to(dist)}: missing {u.path}')
   elif tag=='link' and x.get('rel')=='stylesheet' and path.suffix=='.css' and parse_qs(u.query).get('v') != [hashlib.sha256(path.read_bytes()).hexdigest()[:12]]:errors.append(f'{p.relative_to(dist)}: stale stylesheet version {u.path}')
+  elif tag=='script' and path.suffix=='.js' and parse_qs(u.query).get('v') != [hashlib.sha256(path.read_bytes()).hexdigest()[:12]]:errors.append(f'{p.relative_to(dist)}: stale script version {u.path}')
   elif u.fragment and path.suffix=='.html' and path in parsed and not any(a.get('id')==unquote(u.fragment) for t,a in parsed[path].items):errors.append(f'{p.relative_to(dist)}: missing anchor {u.path}#{u.fragment}')
   if tag=='a' and x.get('target')=='_blank':errors.append('Internal new tab '+str(p))
+# Every section must be listed in _headers, or browsers may keep old pages.
+fresh=set((dist/'_headers').read_text().split())
+for p in pages:
+ if p.name=='index.html':
+  parts=p.relative_to(dist).parts;rule='/' if len(parts)==1 else '/'+parts[0]+'/*'
+  if rule not in fresh:errors.append(f'{rule}: missing from _headers')
 # All index routes must use the custom public domain in every SEO signal.
 origin='https://renewindia.org'
 ns='{http://www.sitemaps.org/schemas/sitemap/0.9}'
