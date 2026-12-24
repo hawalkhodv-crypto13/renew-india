@@ -52,13 +52,13 @@ The custom domain caches CSS for up to four hours. Every local stylesheet link i
 
 This replaces the look described in the three December 23–24 design sections above. Their rules on data, sources, credits and accessibility still apply.
 
-- **Idea:** electric vehicles in India carry green number plates, with white letters for private vehicles and yellow for commercial ones. The `.plate` class is used for prices and the logo is drawn the same way. Commercial autos get `.plate.commercial`. Do not use plates for anything else.
+- **Idea:** electric vehicles in India carry green number plates, with white letters for private vehicles and yellow for commercial ones. The `.plate` class is used for prices. Commercial autos get `.plate.commercial`. Do not use plates for anything else. The logo is the original arrow square and lower-case wordmark, restored at the owner's request; its colours are fixed and do not follow the tokens.
 - **Colour:** tokens are at the top of `dist/style.css`. Plate green, deep green and mint carry the site; marigold marks the main action and calculator answers only. `--ground` matches the studio backdrop of the vehicle photos, so change both or neither.
 - **Type:** Anek Latin for headings and Mukta for text, both from the Indian foundry Ek Type and self-hosted in `dist/assets/fonts/` with their licences. The `-rupee` files hold only the ₹ sign.
 - **Avoid:** small labels above headings, arrows on internal links, identical bordered card grids and numbering that is not a sequence.
 - **Stylesheets:** `style.css` is shared; `catalogue.css`, `charging.css`, `news-articles.css` and `about.css` are per section. `improvements.css` is gone. Edit rules in place instead of adding overrides at the end.
 - **Header and footer** come from `scripts/site_chrome.py` and are applied to every page by `finalize-pages.py`.
-- **Home finder:** `scripts/build-home.py` writes `dist/finder-data.js` and the starting shelf; `dist/home.js` runs it. Budget values must match the "Maximum budget" options on Explore EVs. The rooftop slider uses `RenewCalc.solar` with the Solar page's planning defaults.
+- **Home finder:** `scripts/build-home.py` writes `dist/finder-data.js` and the starting shelf; `dist/home.js` runs it. Budget values must match the "Maximum budget" options on Explore EVs. The street behind the finder, `street-skyline.svg`, has no sky, so the `--field` colour shows through. The rooftop slider uses `RenewCalc.solar` with the Solar page's planning defaults.
 - **Photo backdrops:** each image in `vehicle-catalogue.json` has `backdrop`: `studio` (off-white #f4f5ef), `white`, or `photo` (a real location). A missing value is treated as `photo`.
 - **Build order:** `build-catalogue.py`, `build-solar.py`, `render-news.py`, `finalize-pages.py`. When a script file changes, raise its `?v=` number.
 - **Illustrations:** `scripts/build-illustrations.py` draws the SVG scenes in `dist/assets/illustrations/`. They are original, so they need no licence credit, but always label them as illustrations. `highway-stop.jpg` is a crop for news cards; a story photo with `"illustration": true` skips the credit check.

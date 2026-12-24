@@ -201,10 +201,10 @@ def highway():
     svg('highway-stop.svg', 1600, 800, 'Electric car charging at a highway stop beside a kilometre stone', o)
 
 
-def street():
-    """A Bengaluru street with an electric auto, scooter and car."""
+def street(name='street.svg', sky=True):
+    """A Bengaluru street with an electric auto, scooter and car. Without the sky, the page colour shows through."""
     rnd = random.Random(9)
-    o = rect(0, 0, 1800, 700, '#ffe195') + rect(0, 0, 1800, 150, '#ffd05c') + circle(1390, 230, 92, '#fff8df')
+    o = (rect(0, 0, 1800, 700, '#ffe195') + rect(0, 0, 1800, 150, '#ffd05c') if sky else '') + circle(1390, 230, 92, '#fff8df')
     for i, (x, w, h, c) in enumerate(((0, 170, 330, '#8cc79a'), (150, 130, 420, '#79bb8a'), (300, 190, 280, '#8cc79a'), (1180, 150, 400, '#79bb8a'), (1310, 210, 300, '#8cc79a'), (1500, 140, 450, '#79bb8a'), (1630, 180, 340, '#8cc79a'))):
         o += rect(x, 560 - h, w, h, c)
         for a in range(3):
@@ -212,6 +212,7 @@ def street():
     # shopfronts
     for x, w, h, wall, trim, awn in ((40, 330, 300, '#f7efda', PLATE, '#d8432f'), (370, 300, 372, '#d8432f', '#fff6de', GOLD), (670, 340, 270, '#fff', PLATE, PLATE), (1010, 300, 340, GOLD, DEEP, '#fff'), (1310, 360, 290, '#cfe9d6', DEEP, '#d8432f')):
         top = 570 - h
+        if not sky and trim == PLATE: trim = DEEP  # green roofs would vanish into the green band behind
         o += rect(x, top, w, h, wall) + rect(x - 8, top - 14, w + 16, 20, trim)
         for a in range(3):
             wx = x + 30 + a * (w - 60 - 58) / 2
@@ -229,9 +230,10 @@ def street():
     o += tag('ellipse', cx=390, cy=724, rx=180, ry=11, fill='#28312c') + group(auto('#0b7341', '#07402a', GOLD), 216, 452, 1.040)
     o += tag('ellipse', cx=800, cy=736, rx=130, ry=10, fill='#28312c') + group(scooter('#ffffff', '#cfdcd3'), 680, 548, .990)
     o += tag('ellipse', cx=1360, cy=724, rx=310, ry=12, fill='#28312c') + group(car('#2f7fb5', '#21618c', '#56a0d0'), 1066, 480, .920)
-    svg('street.svg', 1800, 750, 'Electric auto, scooter and car on an Indian street', o)
+    svg(name, 1800, 750, 'Electric auto, scooter and car on an Indian street', o)
 
 
 if __name__ == '__main__':
     for scene in (home_charging, farm, highway, street): scene()
+    street('street-skyline.svg', sky=False)
     print('Drew', len(list(OUT.glob('*.svg'))), 'illustrations.')

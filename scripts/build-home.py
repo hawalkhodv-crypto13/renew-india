@@ -24,10 +24,10 @@ def pick(kind,limit):
  seen={}
  for v in matches:
   v['turn']=seen.get(v['brand'],0);seen[v['brand']]=v['turn']+1
- return matches,sorted(matches,key=lambda v:(v['turn'],v['backdrop']=='photo'))[:10]
+ return matches,sorted(matches,key=lambda v:(v['turn'],v['backdrop']=='photo'))[:8]
 matches,shown=pick('car',1500000)
 e=lambda x:escape(str(x),quote=True)
-shelf=''.join('<li><a href="/explore-evs/'+e(v['slug'])+'/" target="_self"><img src="'+e(v['image'])+'" alt="" width="664" height="415" data-backdrop="'+e(v['backdrop'])+'"><h2>'+e(v['brand']+' '+v['name'])+'</h2><span class="plate">'+e(v['price'])+'</span>'+('<span class="plate-note">'+e(v['note'])+'</span>' if v['note'] else '')+'</a></li>' for v in shown)
+shelf=''.join('<li><a href="/explore-evs/'+e(v['slug'])+'/" target="_self"><img src="'+e(v['image'])+'" alt="" width="664" height="415" data-backdrop="'+e(v['backdrop'])+'"><h3>'+e(v['brand']+' '+v['name'])+'</h3><span class="plate">'+e(v['price'])+'</span>'+('<span class="plate-note">'+e(v['note'])+'</span>' if v['note'] else '')+'</a></li>' for v in shown)
 s,n=re.subn(r'(<ul id="finder-shelf"[^>]*>).*?(</ul>)',lambda m:m[1]+shelf+m[2],s,flags=re.S)
 if n!=1:raise ValueError('Missing home finder')
 s=re.sub(r'(<button class="button" id="finder-go"[^>]*>).*?(</button>)',lambda m:m[1]+f'See all {len(matches)} cars'+m[2],s)
