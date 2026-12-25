@@ -1,6 +1,162 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "stories": [
+    {
+      "id": "pm-kusum-2026-year-end-review",
+      "title": "PM-KUSUM added 6.7 GW of solar capacity through November 2026",
+      "date": "2026-12-25",
+      "categories": [
+        "Solar farming",
+        "Government schemes",
+        "Solar"
+      ],
+      "source": "MNRE year-end review via PIB",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2355165&lang=2&reg=48",
+      "summary": "MNRE’s year-end review records more than 8.25 lakh agricultural pumps installed or solarised during 2026 through November, while eligible projects face the 31 December financing deadline.",
+      "detail": "In its 25 December year-end review, the Ministry of New and Renewable Energy reported 6,702 MW of additional solar capacity under PM-KUSUM during 2026 through 30 November. That represents about 38% of the programme’s cumulative 17,649 MW. The figures describe completed work rather than new funding available to individual applicants.",
+      "featured": true,
+      "sections": [
+        {
+          "heading": "What the three components achieved",
+          "text": "By 30 November, Component A had delivered 3,035.92 MW of decentralised solar generation capacity. Component B had installed more than 12.05 lakh independent solar irrigation pumps; Component C had solarised more than 17.97 lakh grid-connected agricultural pumps. Across B and C, over 8.25 lakh pumps were added or solarised during the reported period in 2026. Component C includes shared feeder solarisation, so its count does not mean each farm owns a separate set of panels."
+        },
+        {
+          "heading": "Which deadline matters now?",
+          "text": "For qualifying existing projects under A and C, MNRE’s November timeline update extended the financial closure deadline to 31 December 2026. For projects with a qualifying power purchase agreement or notice to proceed by 31 December 2025, completion remains due by 31 March 2027. These dates do not reopen the original national scheme for all new applicants."
+        },
+        {
+          "heading": "What farmers should check",
+          "text": "Ask the state implementing agency whether any allocation or successor programme covers your farm. A standalone pump needs sizing based on water demand and total pumping head; an existing grid-connected connection may instead be eligible for an individual or feeder arrangement. Do not treat national installation totals as a personal subsidy entitlement."
+        }
+      ],
+      "sources": [
+        {
+          "label": "MNRE November timeline update",
+          "url": "https://mnre.gov.in/static/uploads/2026/12/489e528f9cdb91c1248287fe7312fee4.pdf#page=5"
+        }
+      ],
+      "guideLinks": [
+        {
+          "url": "/solar/#farming",
+          "label": "Solar irrigation and farming guide"
+        },
+        {
+          "url": "/solar/#schemes",
+          "label": "PM-KUSUM eligibility and scheme guidance"
+        }
+      ]
+    },
+    {
+      "id": "nise-derms-rooftop-solar-pilot-addendum-december-2026",
+      "title": "NISE expands proposed rooftop solar grid-management pilots",
+      "date": "2026-12-23",
+      "categories": [
+        "Solar",
+        "Government schemes"
+      ],
+      "source": "NISE Addendum 1, 23 December",
+      "url": "https://nise.res.in/uploads/pages/17980060667740-addendum-1-cfp-derms-pmsg.pdf",
+      "summary": "The revised utility pilot allows up to ₹5 crore per DISCOM and up to 50 proposals, with submissions due on 20 January 2027. It is not an extra household grant.",
+      "detail": "A 23 December addendum to the National Institute of Solar Energy’s call for innovative projects changes the proposed funding and timetable for distribution utilities testing a Distributed Energy Resource Management System (DERMS). The pilot is part of the innovation component of PM Surya Ghar, not a separate residential rooftop subsidy.",
+      "featured": true,
+      "sections": [
+        {
+          "heading": "Why utilities need a clearer picture of rooftop solar",
+          "text": "Electricity generation from rooftop panels can vary from neighbourhood to neighbourhood and hour to hour. When many panels produce electricity simultaneously, particularly when local consumption is low, distribution networks may experience voltage and capacity challenges. A DERMS combines information from distributed energy resources so a utility can monitor generation, forecast changes and manage local network constraints. The pilot would test whether this type of tool helps a distribution division manage its electricity network more effectively."
+        },
+        {
+          "heading": "What changed in the call for proposals",
+          "text": "The addendum raises the funding ceiling from ₹2 crore to ₹5 crore per DISCOM, while retaining a maximum 60% share of the approved project cost. Financial support can now cover up to 50 selected proposals rather than 15, contingent on merit, available budget and approval. Applications close on 20 January 2027 and queries may be raised until 10 January. The older summary on the NISE landing page still shows the previous ceiling and selection count; the dated addendum is the controlling update."
+        },
+        {
+          "heading": "What this means for households",
+          "text": "The call is for distribution utilities and power departments, not individual solar customers. Selection and rollout have not been announced. Better grid monitoring may support future rooftop integration, but the notice does not change household eligibility, subsidy amounts or the separately scheduled January application reopening."
+        }
+      ],
+      "sources": [
+        {
+          "label": "NISE project information",
+          "url": "https://nise.res.in/page/pmsg-derms-projects"
+        },
+        {
+          "label": "Original call for proposals",
+          "url": "https://nise.res.in/upload/CfP_Innovative.pdf"
+        }
+      ],
+      "guideLinks": [
+        {
+          "url": "/solar/#rooftop",
+          "label": "How grid-connected rooftop solar works"
+        },
+        {
+          "url": "/solar/#schemes",
+          "label": "Residential solar scheme guidance"
+        }
+      ]
+    },
+    {
+      "id": "electricpe-five-electric-scooters-december-2026",
+      "title": "ElectricPe announces five budget electric scooters with two battery choices",
+      "date": "2026-12-23",
+      "categories": [
+        "EVs"
+      ],
+      "source": "ElectricPe model listings",
+      "url": "https://electricpe.com/ev/kaido",
+      "summary": "Kaido, Xypro, 4ALL, Igris and Drakon are listed with lead-acid or lithium-ion batteries. The maker’s current prices range from ₹38,300 to ₹69,000.",
+      "detail": "ElectricPe has announced a five-model scooter range, as reported by Mint on 24 December. The brand lists two battery choices for each model, which means the price of a scooter depends on more than its name. The published ₹40,000 launch headline matches the Xypro lead-acid version; ElectricPe’s current Kaido page shows a lower ₹38,300 list figure.",
+      "featured": true,
+      "sections": [
+        {
+          "heading": "Five scooters, ten listed prices",
+          "text": "Checked on 25 December, ElectricPe’s lead-acid and lithium-ion prices respectively are: Kaido ₹38,300 and ₹55,600; Xypro ₹40,000 and ₹60,000; 4ALL ₹52,000 and ₹69,000; Igris ₹53,000 and ₹66,000; and Drakon ₹55,400 and ₹68,500. These are the displayed online prices, not verified on-road or city-specific ex-showroom quotations. Ask for an itemised price before comparing them with another brand."
+        },
+        {
+          "heading": "How the battery choice changes the comparison",
+          "text": "ElectricPe’s model tables give 60 km per charge and an eight-hour recharge for the lead-acid variants, compared with 100 km and five hours for lithium-ion. These are manufacturer-listed figures without a specified certified range cycle, so actual distance and charging time can differ. The company’s warranty page gives lead-acid batteries one year of cover and lithium-ion batteries three years or 40,000 km, subject to the invoice terms, with one year on the motor, controller and charger."
+        },
+        {
+          "heading": "Before buying",
+          "text": "Consider daily distance, charging access and battery replacement costs rather than choosing purely by the lowest upfront figure. Confirm the actual battery chemistry on the quote, local service and spare-parts support, the exact warranty exclusions, applicable registration requirements and a delivery date. The online listing alone does not establish local stock or subsidy eligibility."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Mint launch coverage",
+          "url": "https://www.livemint.com/auto-news/electricpe-launches-five-electric-scooters-in-india-targets-budget-buyers-with-40-000-starting-price-11798088792533.html"
+        },
+        {
+          "label": "Xypro model details",
+          "url": "https://electricpe.com/ev/xypro"
+        },
+        {
+          "label": "4ALL model details",
+          "url": "https://electricpe.com/ev/4all"
+        },
+        {
+          "label": "Igris model details",
+          "url": "https://electricpe.com/ev/igris"
+        },
+        {
+          "label": "Drakon model details",
+          "url": "https://electricpe.com/ev/drakon"
+        },
+        {
+          "label": "ElectricPe warranty terms",
+          "url": "https://electricpe.com/warranty"
+        }
+      ],
+      "guideLinks": [
+        {
+          "url": "/explore-evs/",
+          "label": "Compare electric two-wheelers"
+        },
+        {
+          "url": "/ev-charging/#calculators",
+          "label": "Estimate home charging costs"
+        }
+      ]
+    },
     {
       "id": "bescom-pm-edrive-operator-proposals-december-2026",
       "title": "BESCOM displays 30 December deadline for public charging proposals",

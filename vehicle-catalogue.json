@@ -12324,14 +12324,15 @@
     "body": "SUV",
     "range": "275–489 km (MIDC P1+P2; 30/45 kWh)",
     "battery": "30–45 kWh",
-    "price": "₹11.63 lakh – ₹17.89 lakh",
-    "officialUrl": "https://www.carwale.com/tata-cars/nexon-ev/",
-    "sourceLabel": "CarWale",
+    "price": "₹12.49 lakh – ₹17.99 lakh",
+    "officialUrl": "https://ev.tata.cars/nexon/ev.html",
+    "sourceLabel": "Tata.ev and CarWale Bengaluru",
     "sources": [
-      "https://www.carwale.com/tata-cars/nexon-ev/",
-      "https://ev.tata.cars/support.html",
+      "https://ev.tata.cars/nexon/ev/price.html",
+      "https://www.carwale.com/tata-cars/nexon-ev/price-in-bangalore/",
       "https://ev.tata.cars/nexon/ev/specifications.html",
-      "https://ev.tata.cars/nexon/ev.html"
+      "https://ev.tata.cars/support.html",
+      "https://www.carwale.com/tata-cars/nexon-ev/"
     ],
     "benefits": [
       "Seating Capacity: 5.",
@@ -12340,17 +12341,11 @@
     ],
     "facts": [
       "Specification examples refer to Creative 45.0 kWh. Other variants can have different equipment and performance.",
-      "The source lists 8 variants. Review the variant table and confirm the exact model year before booking.",
+      "The variant table uses one Bengaluru ex-showroom listing from CarWale, with the battery included, rather than combining prices across cities or ownership plans. Tata.ev independently lists the ₹12.49 lakh Creative Plus MR starting price.",
       "Tata’s range table reports 275 km on MIDC Parts 1+2 for the 30 kWh model and 325 km on MIDC Part 1 alone. The 45 kWh model is rated at 489 km on Parts 1+2. Compare like test cycles, not the old mixed-cycle endpoints."
     ],
-    "availabilityNote": "Listed as available in CarWale’s India catalogue, checked 14 October 2026. Confirm local stock, variant and delivery dates.",
+    "availabilityNote": "CarWale Bengaluru lists eight battery-inclusive trims as of 25 December 2026. Confirm local inventory, model year and delivery timing with the seller.",
     "variants": [
-      {
-        "name": "Creative 45.0 kWh",
-        "battery": "45 kWh",
-        "range": "489 km (MIDC P1+P2)",
-        "price": 1163481
-      },
       {
         "name": "Creative Plus 30.0 kWh",
         "battery": "30 kWh",
@@ -12364,34 +12359,40 @@
         "price": 1329000
       },
       {
+        "name": "Creative 45.0 kWh",
+        "battery": "45 kWh",
+        "range": "489 km (MIDC P1+P2)",
+        "price": 1444000
+      },
+      {
         "name": "Fearless 45.0 kWh",
         "battery": "45 kWh",
         "range": "489 km (MIDC P1+P2)",
-        "price": 1534000
+        "price": 1544000
       },
       {
         "name": "Empowered 45.0 kWh",
         "battery": "45 kWh",
         "range": "489 km (MIDC P1+P2)",
-        "price": 1634000
+        "price": 1644000
       },
       {
-        "name": "Empowered Plus A  45.0 kWh",
+        "name": "Empowered Plus A 45.0 kWh",
         "battery": "45 kWh",
         "range": "489 km (MIDC P1+P2)",
-        "price": 1769000
+        "price": 1779000
       },
       {
-        "name": "Empowered Plus A  45.0 kWh Dark Edition",
+        "name": "Empowered Plus A 45.0 kWh Dark Edition",
         "battery": "45 kWh",
         "range": "489 km (MIDC P1+P2)",
-        "price": 1789000
+        "price": 1799000
       },
       {
-        "name": "Empowered Plus A  45.0 kWh Red Dark Edition",
+        "name": "Empowered Plus A 45.0 kWh Red Dark Edition",
         "battery": "45 kWh",
         "range": "489 km (MIDC P1+P2)",
-        "price": 1789000
+        "price": 1799000
       }
     ],
     "images": [
@@ -12424,10 +12425,10 @@
         "backdrop": "photo"
       }
     ],
-    "priceMin": 1163481,
-    "priceMax": 1789000,
-    "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote. Available with Battery as a Service option - costs approx. Rs 5.35 Lakh less, with an additional charge Rs 4.4/km battery rental charge.",
-    "priceChecked": "14 October 2026",
+    "priceMin": 1249000,
+    "priceMax": 1799000,
+    "priceNote": "Battery-inclusive Bengaluru ex-showroom reference prices from CarWale; Tata.ev confirms ₹12.49 lakh starting price. Confirm the chosen trim and local invoice; battery rental and finance quotes are separate.",
+    "priceChecked": "25 December 2026",
     "charging": "45 kWh model: about 40 min, 10–80% at a 60 kW DC charger (Tata claim)",
     "verifiedOn": "2026-12-24"
   },
@@ -13663,7 +13664,8 @@
     "facts": [
       "The manufacturer quotes up to 330 kW DC on a compatible charging station of at least 800 V.",
       "The listed 10–80% time is about 22 minutes under suitable conditions; ordinary chargers may take longer.",
-      "Gallery photographs show the electric GLC outside India. Confirm the equipment of the local car."
+      "Gallery photographs show the electric GLC outside India. Confirm the equipment of the local car.",
+      "Mercedes-Benz India lists a choice of an AC wall-mounted charger kit or 2,500 kWh of charging credits valid for two years. Confirm the selected benefit, installation costs, redemption terms and eligibility with the franchise partner."
     ],
     "availabilityNote": "Launched on 4 November 2026. Check delivery timing with a Mercedes-Benz franchise partner.",
     "variants": [
