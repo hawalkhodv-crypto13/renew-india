@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "stories": [
+    {
+      "id": "telangana-ev-tax-waiver-december-2026-deadline",
+      "title": "Telangana EV tax waiver has a 31 December cutoff; extension under review",
+      "date": "2026-12-23",
+      "categories": [
+        "EVs",
+        "Government schemes"
+      ],
+      "source": "Telangana Transport Department dashboard",
+      "url": "https://tgtransport.net/onlinedashboard/Dashboard/Flagship.aspx",
+      "summary": "Eligible vehicles must be purchased and registered by 31 December under the existing order. An extension is being considered, but no replacement order was verified by 26 December.",
+      "detail": "Telangana’s Transport Department continues to list the two-year road-tax and registration-fee exemption introduced by G.O. Ms. No. 41 of 16 November 2024 as ending on 31 December 2026. Reports of the Transport Minister’s 23 December Legislative Council statement describe a possible extension under consideration, not an approved replacement rule.",
+      "featured": true,
+      "sections": [
+        {
+          "heading": "The current cutoff",
+          "text": "The state dashboard specifies qualifying electric vehicles purchased and registered in Telangana before or on the end date. A booking or advance alone does not meet both conditions. The dashboard records 2,33,675 EVs receiving exemptions totalling ₹2,577.55 crore from 16 November 2024 through 30 November 2026; this is the combined state total across eligible vehicle categories, not just privately owned cars."
+        },
+        {
+          "heading": "What remains uncertain for January",
+          "text": "The reported Council statement indicates that the government is evaluating how to continue or revise the incentive. As of 26 December, we have not verified a signed successor order. Until one is confirmed, a buyer should not budget on the assumption that the current waiver will apply to a registration completed in January. Other fees, insurance and dealer charges may still apply even when the vehicle qualifies for road-tax relief."
+        },
+        {
+          "heading": "What to check before committing",
+          "text": "Ask for an itemised quote for the exact vehicle and a realistic registration date. Check the official state source for any newer order and its vehicle-category, price, purchase and registration conditions. Renew India’s price calculator keeps the existing Hyderabad waiver through its documented expiry and marks subsequent tax as unknown unless an updated rule is verified; readers can enter a confirmed itemised road-tax quote instead."
+        }
+      ],
+      "sources": [
+        {
+          "label": "23 December Council statement coverage, Hyderabad Mail",
+          "url": "https://hyderabadmail.com/telangana-ev-tax-exemption-extension-ponnam-prabhakar/"
+        },
+        {
+          "label": "25 December follow-up, Siasat",
+          "url": "https://www.siasat.com/telangana-mulls-extending-ev-road-tax-waiver-beyond-dec-31-3607624/"
+        }
+      ],
+      "guideLinks": [
+        {
+          "url": "/explore-evs/#price",
+          "label": "EV on-road price calculator"
+        },
+        {
+          "url": "/explore-evs/#schemes",
+          "label": "EV government support guide"
+        }
+      ]
+    },
     {
       "id": "pm-kusum-2026-year-end-review",
       "title": "PM-KUSUM added 6.7 GW of solar capacity through November 2026",
@@ -886,17 +934,31 @@
         },
         {
           "heading": "What the July–August figure means",
-          "text": "The reported 4.2% refers to solar generation that could not be absorbed in the two-month period described by Reuters. The larger figure of roughly 1.8 billion units covers curtailed renewable electricity. These are grid-scale figures, not a promise about the output of an individual rooftop system."
+          "text": "CREA’s original report estimates that 1,462 million units of solar electricity and 373 million units of wind electricity were curtailed in July and August 2026, a combined 1,835 million units. Reuters reports that the solar figure was about 4.2% of solar generation over that two-month period. These are energy quantities across the grid, not the capacity of installed equipment or the output loss of an individual home system."
         },
         {
           "heading": "Why the issue matters",
           "text": "Adding solar capacity is only one part of a reliable energy system. Transmission, demand patterns, storage, planning and coordination also influence how much generation is used. For a homeowner, the local connection and export conditions remain distinct from the national grid-level statistic."
+        },
+        {
+          "heading": "December update: carrying more renewable power",
+          "text": "MNRE’s 25 December review says India added 44.73 GW of solar capacity from January to November 2026. The seven-state Green Energy Corridor Phase II had connected 6 GW of renewable capacity and energised 1,913 circuit-kilometres of transmission lines by 30 November. Phase III, approved in September, aims to connect about 135 GW and enable up to 50 GWh of battery storage by FY 2032–33. These are distinct from rooftop distribution pilots: transmission moves power between locations, while storage shifts its use in time. Future targets are not operating assets."
         }
       ],
       "guideLinks": [
         {
           "url": "/solar/#rooftop",
           "label": "rooftop solar and local grid connection guide"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CREA original quarterly energy snapshot",
+          "url": "https://energyandcleanair.org/quarterly-energy-snapshot-for-india-q2-2026-27/"
+        },
+        {
+          "label": "MNRE 25 December year-end review",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355165&lang=2&reg=48"
         }
       ]
     },

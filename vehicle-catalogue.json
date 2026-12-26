@@ -586,120 +586,40 @@
     "name": "Konarc",
     "type": "scooter",
     "body": "Scooters",
-    "range": "100–161 km (listed; varies by variant)",
-    "battery": "2.1–3.5 kWh",
-    "price": "₹1.01 lakh – ₹1.46 lakh",
-    "officialUrl": "https://www.bikewale.com/ather-bikes/konarc/",
-    "sourceLabel": "BikeWale",
+    "range": "125–161 km (IDC; on-sale grades)",
+    "battery": "2.7–3.5 kWh",
+    "price": "₹1.22 lakh – ₹1.45 lakh (Bengaluru effective ex-showroom)",
+    "officialUrl": "https://www.atherenergy.com/konarc/specifications",
+    "sourceLabel": "Ather Energy (Bengaluru)",
     "sources": [
-      "https://www.bikewale.com/ather-bikes/konarc/"
+      "https://www.atherenergy.com/faq/explore-buy/ather-konarc",
+      "https://www.atherenergy.com/electric-scooter-price-in-bengaluru",
+      "https://www.atherenergy.com/blog/complete-guide-to-ather-konarc",
+      "https://www.atherenergy.com/konarc/configurator"
     ],
     "benefits": [
-      "Top Speed: 70 kmph.",
-      "Under Seat Storage: 32 litres.",
-      "Mobile Phone Connectivity: Bluetooth and Internet."
+      "70 km/h listed top speed for both grades.",
+      "31 litres of under-seat storage.",
+      "450 W onboard charger; additional 450 W charger optional on S 125 and included on S 161 per specifications."
     ],
     "facts": [
-      "Specification examples refer to S 2.1 kWh Majestic Grey. Other variants can have different equipment and performance.",
-      "The source lists 16 variants. Review the variant table and confirm the exact model year before booking."
+      "Ather lists only the S 125 and S 161 as available for sale in select cities. The advertised ₹99,999 S 100 (2.1 kWh, 100 km IDC) is planned for January–March 2027, not a current priced sale variant. S 200 is expected October–December 2027 and Z 125/161 April–June 2027; timing can change.",
+      "The Bengaluru pricing page lists S 125 at ₹1,33,998 ex-showroom before ₹5,000 PM E-DRIVE and ₹6,999 price benefit, and S 161 at ₹1,56,998 before the same benefits. The effective reference prices are ₹1,21,999 and ₹1,44,999 respectively; eligibility and applicable benefits must be confirmed. AtherStack Pro, colours and other add-ons may cost extra.",
+      "Manufacturer-rated home charging from 0–80% is 4 h 30 min / 5 h 40 min on S 125 / S 161 with the built-in charger, or 2 h 25 min / 3 h 10 min with combined charging. Standard battery warranty is three years or 30,000 km; Pro and optional extended coverage have separate conditions."
     ],
-    "availabilityNote": "Listed as available in BikeWale’s India catalogue, checked 14 October 2026. Confirm local stock, variant and delivery dates.",
+    "availabilityNote": "S 125 and S 161 on sale in select cities per Ather FAQ. Check local stock, exact effective price and delivery date before ordering.",
     "variants": [
       {
-        "name": "S 2.1 kWh Majestic Grey",
-        "battery": "2.1 kWh",
-        "range": "100 km",
-        "price": 101209
-      },
-      {
-        "name": "S 2.1 kWh Majestic Grey - Ather Stack Pro",
-        "battery": "2.1 kWh",
-        "range": "100 km",
-        "price": 101269
-      },
-      {
-        "name": "S 2.1 kWh Quartz White",
-        "battery": "2.1 kWh",
-        "range": "100 km",
-        "price": 102179
-      },
-      {
-        "name": "S 2.1 kWh Quartz White - Ather Stack Pro",
-        "battery": "2.1 kWh",
-        "range": "100 km",
-        "price": 102269
-      },
-      {
-        "name": "S 2.7 kWh Majestic Grey - Ather Stack Pro",
+        "name": "S 125 (2.7 kWh)",
         "battery": "2.7 kWh",
-        "range": "125 km",
-        "price": 121426
+        "range": "125 km IDC; 100 km TrueRange (maker estimate)",
+        "price": 121999
       },
       {
-        "name": "S 2.7 kWh Majestic Grey",
-        "battery": "2.7 kWh",
-        "range": "125 km",
-        "price": 121440
-      },
-      {
-        "name": "S 2.7 kWh Quartz White - Lumen Copper",
-        "battery": "2.7 kWh",
-        "range": "125 km",
-        "price": 122410
-      },
-      {
-        "name": "S 2.7 kWh Quartz White - Lumen Copper - Ather Stack Pro",
-        "battery": "2.7 kWh",
-        "range": "125 km",
-        "price": 122426
-      },
-      {
-        "name": "S 2.7 kWh Celestial Gold",
-        "battery": "2.7 kWh",
-        "range": "125 km",
-        "price": 123380
-      },
-      {
-        "name": "S 2.7 kWh Celestial Gold - Ather Stack Pro",
-        "battery": "2.7 kWh",
-        "range": "125 km",
-        "price": 123426
-      },
-      {
-        "name": "S 3.5 kWh Majestic Grey - Ather Stack Pro",
+        "name": "S 161 (3.5 kWh)",
         "battery": "3.5 kWh",
-        "range": "161 km",
-        "price": 144126
-      },
-      {
-        "name": "S 3.5 kWh Majestic Grey",
-        "battery": "3.5 kWh",
-        "range": "161 km",
-        "price": 144155
-      },
-      {
-        "name": "S 3.5 kWh Quartz White - Lumen Copper",
-        "battery": "3.5 kWh",
-        "range": "161 km",
-        "price": 145125
-      },
-      {
-        "name": "S 3.5 kWh Quartz White - Lumen Copper - Ather Stack Pro",
-        "battery": "3.5 kWh",
-        "range": "161 km",
-        "price": 145126
-      },
-      {
-        "name": "S 3.5 kWh Celestial Gold",
-        "battery": "3.5 kWh",
-        "range": "161 km",
-        "price": 146095
-      },
-      {
-        "name": "S 3.5 kWh Celestial Gold - Ather Stack Pro",
-        "battery": "3.5 kWh",
-        "range": "161 km",
-        "price": 146126
+        "range": "161 km IDC; 130 km TrueRange (maker estimate)",
+        "price": 144999
       }
     ],
     "images": [
@@ -732,10 +652,12 @@
         "backdrop": "photo"
       }
     ],
-    "priceMin": 101209,
-    "priceMax": 146126,
-    "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote.",
-    "priceChecked": "14 October 2026"
+    "priceMin": 121999,
+    "priceMax": 144999,
+    "priceNote": "Bengaluru effective ex-showroom reference, including ₹5,000 PM E-DRIVE and ₹6,999 price benefit as displayed by Ather on 26 Dec. Check eligibility and invoice basis; no subsidy deducted again. Enter your actual quote if ineligible.",
+    "priceChecked": "26 December 2026",
+    "verifiedOn": "2026-12-26",
+    "charging": "0–80%: S 125 / S 161 4 h 30 min / 5 h 40 min onboard; combined 2 h 25 min / 3 h 10 min (maker estimates)"
   },
   {
     "slug": "ather-rizta",
@@ -2368,29 +2290,33 @@
     "name": "QC3",
     "type": "scooter",
     "body": "Scooters",
-    "range": "145 km (listed; varies by variant)",
-    "battery": "3 kWh",
-    "price": "₹1.35 lakh",
-    "officialUrl": "https://www.bikewale.com/honda-bikes/qc3/",
-    "sourceLabel": "BikeWale",
+    "range": "144 km Standard / 151 km Econ (certified)",
+    "battery": "3 kWh (fixed; 2 × 1.5 kWh)",
+    "price": "₹1.35 lakh (Delhi launch reference)",
+    "officialUrl": "https://www.honda2wheelersindia.com/content/dam/e2w/apac/india/products/qc3/QC3%20Spec%20Sheet%20A4.pdf.coredownload.pdf#page=1",
+    "sourceLabel": "Honda India, BikeWale (launch price)",
     "sources": [
+      "https://www.honda2wheelersindia.com/content/dam/e2w/apac/india/products/qc3/QC3_Brochure.pdf.coredownload.pdf#page=10",
+      "https://www.bikewale.com/news/honda-qc3-launched-at-rs-135-lakh/",
+      "https://www.autocarindia.com/bike-news/honda-qc3-full-specifications-revealed-441543",
       "https://www.bikewale.com/honda-bikes/qc3/"
     ],
     "benefits": [
-      "Under Seat Storage: 32 litres.",
-      "GPS & Navigation: Turn by Turn Navigation.",
-      "Instrument Console: 5 \" TFT Display."
+      "32 litres under-seat storage.",
+      "5-inch TFT display with Honda RoadSync.",
+      "4.0 kW peak motor power (3.60 kW rated)."
     ],
     "facts": [
-      "Specification examples refer to Standard. Other variants can have different equipment and performance.",
-      "Confirm the model year and included charging equipment before booking."
+      "Honda’s technical sheet certifies 144 km in Standard mode and 151 km in Econ mode. Both figures refer to the same fixed 3 kWh battery arrangement, not two separate variants or a battery-swapping plan.",
+      "The portable 950 W off-board charger has a maker-listed 0–80% time of 2 h 40 min and 0–100% time of 3 h 50 min; the brochure rounds full charging to about four hours.",
+      "The ₹1.35 lakh price was the Delhi ex-showroom launch reference; confirm the current price and delivery city before ordering."
     ],
-    "availabilityNote": "Listed as available in BikeWale’s India catalogue, checked 14 October 2026. Confirm local stock, variant and delivery dates.",
+    "availabilityNote": "Initial rollout reported for Delhi, Agra, Cuttack, Surat and Kollam; this does not establish present stock or nationwide availability.",
     "variants": [
       {
-        "name": "Standard",
-        "battery": "3 kWh",
-        "range": "145 km",
+        "name": "QC3",
+        "battery": "3 kWh (fixed)",
+        "range": "144 km Standard / 151 km Econ (certified)",
         "price": 135000
       }
     ],
@@ -2426,8 +2352,10 @@
     ],
     "priceMin": 135000,
     "priceMax": 135000,
-    "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote.",
-    "priceChecked": "14 October 2026"
+    "priceNote": "Delhi ex-showroom launch reference (not a current local quote). Confirm exact configuration and registration charges.",
+    "priceChecked": "14 October 2026",
+    "charging": "950 W portable charger; 2 h 40 min 0–80%, approx. 4 h 0–100% (Honda claim)",
+    "verifiedOn": "2026-12-26"
   },
   {
     "slug": "hop-electric-leo",
@@ -12870,37 +12798,41 @@
     "brand": "Tesla",
     "name": "Model Y",
     "type": "car",
-    "body": "Compact SUV",
-    "range": "500–681 km (listed; varies by variant)",
-    "battery": "60–88 kWh",
-    "price": "₹50.90 lakh – ₹61.99 lakh",
-    "officialUrl": "https://www.carwale.com/tesla-cars/model-y/",
-    "sourceLabel": "CarWale",
+    "body": "SUV",
+    "range": "500–681 km (WLTP; Premium RWD / L AWD)",
+    "battery": "Capacity not disclosed in Tesla India specifications",
+    "price": "₹50.89 lakh – ₹61.99 lakh (vehicle price incl. GST)",
+    "officialUrl": "https://www.tesla.com/en_in/modely",
+    "sourceLabel": "Tesla India",
     "sources": [
-      "https://www.carwale.com/tesla-cars/model-y/",
-      "https://ir.tesla.com/_flysystem/s3/sec/000162828026003952/tsla-20251231-gen.pdf#page=5"
+      "https://www.tesla.com/en_in/modely/premium",
+      "https://www.tesla.com/en_in/modely/l",
+      "https://www.tesla.com/en_in/modely/design?group=COMPARE_MODELY_CARD&modal=comparefeatures",
+      "https://www.tesla.com/event/meet-model-y-premium-rear-wheel-drive",
+      "https://www.tesla.com/en_in/event/modelyl-cfg",
+      "https://www.carwale.com/tesla-cars/model-y/"
     ],
     "benefits": [
-      "Transmission Type: Automatic.",
-      "Drivetrain: RWD.",
-      "Motor Power: 235 bhp."
+      "Premium RWD seats five; Model Y L Premium AWD seats six across three rows.",
+      "Premium RWD lists 175 kW maximum Supercharging."
     ],
     "facts": [
-      "Specification examples refer to Premium RWD 2WD 60.0 kWh. Other variants can have different equipment and performance.",
-      "The source lists 2 variants. Review the variant table and confirm the exact model year before booking."
+      "Tesla India lists the Premium RWD vehicle price as ₹50,89,000 including GST and Model Y L from ₹61,99,000. These are vehicle prices, not an on-road or monthly ownership-cost quote.",
+      "The Indian manufacturer pages specify 500 km WLTP for Premium RWD and 681 km WLTP for L Premium AWD. They do not provide a battery-capacity figure; confirm the exact pack specifications before comparing.",
+      "The longer L has a different seating layout and wheelbase. Gallery images may show the regular Model Y; confirm the exact specification and finish before ordering."
     ],
-    "availabilityNote": "Listed as available in CarWale’s India catalogue, checked 14 October 2026. Confirm local stock, variant and delivery dates.",
+    "availabilityNote": "Tesla India lists both configurations; confirm order terms and estimated local delivery with Tesla. No physical stock claim.",
     "variants": [
       {
-        "name": "Premium RWD 2WD 60.0 kWh",
-        "battery": "60 kWh",
-        "range": "500 km",
-        "price": 5089584
+        "name": "Premium RWD (5 seats)",
+        "battery": "Not disclosed by Tesla India",
+        "range": "500 km WLTP",
+        "price": 5089000
       },
       {
-        "name": "L Premium AWD 88.0 kWh",
-        "battery": "88 kWh",
-        "range": "681 km",
+        "name": "L Premium AWD (6 seats)",
+        "battery": "Not disclosed by Tesla India",
+        "range": "681 km WLTP",
         "price": 6199000
       }
     ],
@@ -12934,10 +12866,12 @@
         "backdrop": "photo"
       }
     ],
-    "priceMin": 5089584,
+    "priceMin": 5089000,
     "priceMax": 6199000,
-    "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote.",
-    "priceChecked": "14 October 2026"
+    "priceNote": "Manufacturer vehicle price including GST; registration, TCS, insurance, administration and other charges may be separate. Confirm current local quote.",
+    "priceChecked": "26 December 2026",
+    "verifiedOn": "2026-12-26",
+    "charging": "Premium RWD: 175 kW max Supercharging (Tesla India); verify L and charger conditions."
   },
   {
     "slug": "toyota-urban-cruiser-ebella",

@@ -15,10 +15,10 @@ news = sorted(content['stories'], key=lambda n: n['date'], reverse=True)
 featured = [n for n in news if n['featured']][:3]
 
 # Popular vehicles. When new sales figures come out, update the slugs and the basis text together.
-CARS = ['tata-punch-ev', 'mahindra-xev-9s', 'mg-windsor-ev', 'tata-nexon-ev']
+CARS = ['mahindra-xev-9s', 'tata-punch-ev', 'tata-nexon-ev', 'mg-windsor-ev']
 SCOOTERS = ['tvs-iqube', 'bajaj-chetak', 'ather-rizta', 'vida-vx2']
-BASIS = ('Cars: India’s four highest-selling electric cars in October 2026, by dispatches to dealers '
-         '(<a href="https://www.autopunditz.com/post/electric-car-sales-october-2026-india" target="_self">Autopunditz</a>). Scooters: one model from each of the four brands that sold '
+BASIS = ('Cars: top four in ElecTree’s November 2026 registration snapshot (includes some resales) '
+         '(<a href="https://evelectree.com/public/article/top-3-best-selling-evs-in-november-2026-xev-9s-overtakes-punch-ev-1420" target="_self">Top three</a> and <a href="https://evelectree.com/article/jsw-mgs-november-2026-retail-sales-tomahawk-has-not-lifted-total-sales-1433" target="_self">Windsor</a>). Scooters: one model from each of the four brands that sold '
          'most electric two-wheelers in November 2026 (<a href="https://bikeadvice.in/electric-two-wheeler-sales-nov-2026-tvs-bajaj-ather-vida-ola/" target="_self">BikeAdvice</a>). Ex-showroom prices.')
 TOOLS = [('/explore-evs/#running-cost', 'EV running costs', 'Compare electricity and petrol for your driving.'), ('/explore-evs/#price', 'On-road price', 'Add road tax and fees for your city.'),
          ('/solar/#solar-calculator', 'Solar savings', 'Estimate generation, bills and payback.'), ('/solar/#farming', 'Solar farming', 'Solar pumps, irrigation and selling power.'),
