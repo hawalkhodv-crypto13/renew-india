@@ -665,144 +665,53 @@
     "name": "Rizta",
     "type": "scooter",
     "body": "Scooters",
-    "range": "123–160 km (listed; varies by variant)",
-    "battery": "2.9–3.5 kWh",
-    "price": "₹1.21 lakh – ₹1.60 lakh",
-    "officialUrl": "https://www.bikewale.com/ather-bikes/rizta/",
-    "sourceLabel": "BikeWale",
+    "range": "123–161 km (IDC)",
+    "battery": "2.7 / 2.9 / 3.5 kWh",
+    "price": "₹1.22 lakh – ₹1.57 lakh (Bengaluru effective ex-showroom)",
+    "officialUrl": "https://www.atherenergy.com/rizta/specifications",
+    "sourceLabel": "Ather Energy (Bengaluru)",
     "sources": [
-      "https://www.bikewale.com/ather-bikes/rizta/"
+      "https://www.atherenergy.com/rizta",
+      "https://www.atherenergy.com/electric-scooter-price-in-bengaluru",
+      "https://www.atherenergy.com/compare-electric-scooter?model=rizta",
+      "https://www.atherenergy.com/blog/ather-konarc-vs-ather-rizta",
+      "https://shop.atherenergy.com/products/rizta-frunk"
     ],
     "benefits": [
-      "Top Speed: 80 kmph.",
-      "Under Seat Storage: 34 litres.",
-      "Mobile Phone Connectivity: Bluetooth and Internet."
+      "80 km/h top speed; 4.3 kW peak power and 22 Nm torque.",
+      "34 L under-seat storage; optional 22 L frunk accessory.",
+      "S has a 7-inch DeepView display; Z has a 7-inch TFT touchscreen."
     ],
     "facts": [
-      "Specification examples refer to S - 2.9 kwh - Mono. Other variants can have different equipment and performance.",
-      "The source lists 20 variants. Review the variant table and confirm the exact model year before booking."
+      "Current Ather specifications list 123 or 161 km IDC and 100 or 125 km TrueRange (manufacturer estimates) across S and Z. Confirm installed battery and model year for the 123 km version; both 2.7 and 2.9 kWh are listed in the family. Older scooters may have different specifications.",
+      "Ather’s Bengaluru pricing data shows S 123 / S 161 at ₹1,30,998 / ₹1,53,998 before ₹5,000 conditional PM E-DRIVE and ₹3,999 price benefit; Z 123 / Z 161 at ₹1,46,498 / ₹1,66,498 before ₹5,000 and ₹4,499 respectively. Effective references below exclude optional colours, Pro and other add-ons.",
+      "Standard battery warranty is 3 years or 30,000 km. Connected and ride-assistance features may require AtherStack Pro and vary by trim; optional extended battery coverage has separate conditions."
     ],
-    "availabilityNote": "Listed as available in BikeWale’s India catalogue, checked 14 October 2026. Confirm local stock, variant and delivery dates.",
+    "availabilityNote": "Ather’s Bengaluru price page lists four S/Z range configurations; confirm exact pack, local stock, colour, benefits and delivery dates before ordering.",
     "variants": [
       {
-        "name": "S - 2.9 kwh - Mono",
-        "battery": "2.9 kWh",
-        "range": "123 km",
-        "price": 121178
+        "name": "S 123",
+        "battery": "2.7 / 2.9 kWh (confirm pack)",
+        "range": "123 km IDC; 100 km TrueRange (maker estimate)",
+        "price": 121999
       },
       {
-        "name": "S - 2.9 kwh - Mono - Ather Stack Pro",
-        "battery": "2.9 kWh",
-        "range": "123 km",
-        "price": 121178
+        "name": "Z 123",
+        "battery": "2.7 / 2.9 kWh (confirm pack)",
+        "range": "123 km IDC; 100 km TrueRange (maker estimate)",
+        "price": 136999
       },
       {
-        "name": "S - 2.9 kwh - Super Matte",
-        "battery": "2.9 kWh",
-        "range": "123 km",
-        "price": 123493
-      },
-      {
-        "name": "S - 2.9 kwh - Super Matte - Ather Stack Pro",
-        "battery": "2.9 kWh",
-        "range": "123 km",
-        "price": 123493
-      },
-      {
-        "name": "Z - 2.9 kwh - Mono",
-        "battery": "2.9 kWh",
-        "range": "123 km",
-        "price": 137651
-      },
-      {
-        "name": "Z - 2.9 kwh - Mono - Ather Stack Pro",
-        "battery": "2.9 kWh",
-        "range": "123 km",
-        "price": 137651
-      },
-      {
-        "name": "Z - 2.9 kwh - Duo",
-        "battery": "2.9 kWh",
-        "range": "123 km",
-        "price": 139306
-      },
-      {
-        "name": "Z - 2.9 kwh - Duo - Ather Stack Pro",
-        "battery": "2.9 kWh",
-        "range": "123 km",
-        "price": 139306
-      },
-      {
-        "name": "Z - 2.9 kwh - Super Matte",
-        "battery": "2.9 kWh",
-        "range": "123 km",
-        "price": 140304
-      },
-      {
-        "name": "Z - 2.9 kwh - Super Matte - Ather Stack Pro",
-        "battery": "2.9 kWh",
-        "range": "123 km",
-        "price": 140304
-      },
-      {
-        "name": "S - 3.5 kwh - Mono - Ather Stack Pro",
+        "name": "S 161",
         "battery": "3.5 kWh",
-        "range": "160 km",
-        "price": 144004
+        "range": "161 km IDC; 125 km TrueRange (maker estimate)",
+        "price": 144999
       },
       {
-        "name": "S - 3.5 kwh - Mono",
+        "name": "Z 161",
         "battery": "3.5 kWh",
-        "range": "160 km",
-        "price": 144209
-      },
-      {
-        "name": "S - 3.5 kwh - Super Matte",
-        "battery": "3.5 kWh",
-        "range": "160 km",
-        "price": 146205
-      },
-      {
-        "name": "S - 3.5 kwh - Super Matte - Ather Stack Pro",
-        "battery": "3.5 kWh",
-        "range": "160 km",
-        "price": 146205
-      },
-      {
-        "name": "Z - 3.5 kwh - Mono",
-        "battery": "3.5 kWh",
-        "range": "160 km",
-        "price": 157943
-      },
-      {
-        "name": "Z - 3.5 kwh - Mono - Ather Stack Pro",
-        "battery": "3.5 kWh",
-        "range": "160 km",
-        "price": 157943
-      },
-      {
-        "name": "Z - 3.5 kwh - Duo",
-        "battery": "3.5 kWh",
-        "range": "160 km",
-        "price": 159306
-      },
-      {
-        "name": "Z - 3.5 kwh - Duo - Ather Stack Pro",
-        "battery": "3.5 kWh",
-        "range": "160 km",
-        "price": 159306
-      },
-      {
-        "name": "Z - 3.5 kwh - Super Matte",
-        "battery": "3.5 kWh",
-        "range": "160 km",
-        "price": 160304
-      },
-      {
-        "name": "Z - 3.5 kwh - Super Matte - Ather Stack Pro",
-        "battery": "3.5 kWh",
-        "range": "160 km",
-        "price": 160304
+        "range": "161 km IDC; 125 km TrueRange (maker estimate)",
+        "price": 156999
       }
     ],
     "images": [
@@ -835,10 +744,12 @@
         "backdrop": "studio"
       }
     ],
-    "priceMin": 121178,
-    "priceMax": 160304,
-    "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote. Price includes Ex-Showroom Price and eligible subsidies. Dealer verifies eligibility; if ineligible, the subsidy is payable at the dealership.",
-    "priceChecked": "14 October 2026"
+    "priceMin": 121999,
+    "priceMax": 156999,
+    "priceNote": "Bengaluru effective ex-showroom references as displayed by Ather on 27 Dec; include conditional ₹5,000 PM E-DRIVE and grade-specific price benefit. Confirm invoice and eligibility; no subsidy deducted again. Optional paint and Pro are extra.",
+    "priceChecked": "27 December 2026",
+    "verifiedOn": "2026-12-27",
+    "charging": "Maker estimates, depending on charger/pack: 0–80% 6 h / 3 h 25 min; 0–100% 7 h 25 min / 4 h 30 min; 450/900 W home chargers"
   },
   {
     "slug": "avore-ex1",
@@ -10490,48 +10401,49 @@
     "name": "e Vitara",
     "type": "car",
     "body": "Compact SUV",
-    "range": "440–543 km (listed; varies by variant)",
+    "range": "440–543 km (certified; 49/61 kWh)",
     "battery": "49–61 kWh",
     "price": "₹16.19 lakh – ₹19.99 lakh",
-    "officialUrl": "https://www.carwale.com/maruti-suzuki-cars/e-vitara/",
-    "sourceLabel": "CarWale",
+    "officialUrl": "https://www.nexaexperience.com/e-vitara/price",
+    "sourceLabel": "NEXA (New Delhi)",
     "sources": [
-      "https://www.carwale.com/maruti-suzuki-cars/e-vitara/",
-      "https://www.nexaexperience.com/e-vitara/price-in-new-delhi"
+      "https://www.nexaexperience.com/e-vitara/price-in-new-delhi",
+      "https://www.nexaexperience.com/content/dam/msil/ev/in/en/assets/cars/e-vitara/brochure/NEXA-EVITARA-Brochure-2026.pdf"
     ],
     "benefits": [
-      "Seating Capacity: 5.",
-      "Transmission: Automatic.",
-      "Drivetrain: FWD."
+      "Five-seat electric compact SUV with front-wheel drive.",
+      "49 / 61 kWh LFP batteries; 193 Nm motor torque.",
+      "8-year / 160,000 km battery warranty as listed by NEXA."
     ],
     "facts": [
-      "Specification examples refer to Delta 49.0 kWh. Other variants can have different equipment and performance.",
-      "The source lists 4 variants. Review the variant table and confirm the exact model year before booking."
+      "NEXA lists Delhi standard-colour battery-inclusive ex-showroom prices of ₹16.19 lakh (Delta), ₹17.94 lakh (Zeta) and ₹19.99 lakh (Alpha). Alpha Dual Tone is displayed at ₹20.21 lakh, a ₹22,000 optional paint difference; the estimator and headline use standard colours. Enter the actual quote for paint or other options.",
+      "NEXA lists 440 km certified range for Delta 49 kWh and 543 km for the 61 kWh grades. The quoted figures depend on test conditions, not a guarantee of real-world range.",
+      "With a 7.4 kW AC charger NEXA estimates 10–100% in about 6 h 30 min for 49 kWh or 9 h for 61 kWh. The 45-minute 10–80% DC claim is based on the 61 kWh pack using a rapid charger rated at least 70 kW, not a published peak vehicle acceptance rate or an independently timed 49 kWh result."
     ],
-    "availabilityNote": "Listed as available in CarWale’s India catalogue, checked 14 October 2026. Confirm local stock, variant and delivery dates.",
+    "availabilityNote": "NEXA’s current Delhi model page lists the variants; confirm actual model, paint, invoice and local delivery availability.",
     "variants": [
       {
         "name": "Delta 49.0 kWh",
         "battery": "49 kWh",
-        "range": "440 km",
+        "range": "440 km (certified)",
         "price": 1619000
       },
       {
         "name": "Zeta 61.0 kWh",
         "battery": "61 kWh",
-        "range": "543 km",
+        "range": "543 km (certified)",
         "price": 1794000
       },
       {
         "name": "Alpha 61.0 kWh",
         "battery": "61 kWh",
-        "range": "543 km",
+        "range": "543 km (certified)",
         "price": 1999000
       },
       {
-        "name": "Alpha 61.0 kWh Dual Tone",
+        "name": "Alpha 61.0 kWh Dual Tone (optional ₹20.21 lakh Delhi)",
         "battery": "61 kWh",
-        "range": "543 km"
+        "range": "543 km (certified)"
       }
     ],
     "images": [
@@ -10566,8 +10478,10 @@
     ],
     "priceMin": 1619000,
     "priceMax": 1999000,
-    "priceNote": "New Delhi ex-showroom prices for standard colours with the battery included. Optional paint and separate battery-financing terms are not included.",
-    "priceChecked": "21 December 2026"
+    "priceNote": "New Delhi standard-colour battery-inclusive ex-showroom references; Alpha Dual Tone ₹20.21 lakh is optional and not in the numeric default. Battery-financing terms excluded.",
+    "priceChecked": "27 December 2026",
+    "verifiedOn": "2026-12-27",
+    "charging": "7.4 kW AC 10–100%: ~6 h 30 min (49 kWh) / ~9 h (61 kWh); DC ~45 min 10–80% on 61 kWh with ≥70 kW rated rapid charger"
   },
   {
     "slug": "mercedes-benz-amg-eqs",

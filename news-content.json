@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "stories": [
     {
       "id": "telangana-ev-tax-waiver-december-2026-deadline",
@@ -25,7 +25,7 @@
         },
         {
           "heading": "What to check before committing",
-          "text": "Ask for an itemised quote for the exact vehicle and a realistic registration date. Check the official state source for any newer order and its vehicle-category, price, purchase and registration conditions. Renew India’s price calculator keeps the existing Hyderabad waiver through its documented expiry and marks subsequent tax as unknown unless an updated rule is verified; readers can enter a confirmed itemised road-tax quote instead."
+          "text": "Ask for an itemised quote for the exact vehicle and a realistic registration date. Check the official state source for any newer order and its vehicle-category, price, purchase and registration conditions. Renew India’s price calculator keeps the existing Hyderabad waiver through its documented expiry and marks subsequent tax as unknown unless an updated rule is verified; readers can enter a confirmed itemised road-tax quote instead. The automatic estimate uses the current India date, not the buyer’s planned registration date: a December ₹0 result should not be used to budget a January registration unless a successor order is confirmed."
         }
       ],
       "sources": [
@@ -596,14 +596,28 @@
           "text": "The December memorandum describes a case-by-case process for certain projects with prior commitments. Relevant evidence dates and the application deadline matter, and an owner should not assume that an old quotation or order alone establishes eligibility. The decision for an individual case must come from the stated authority."
         },
         {
+          "heading": "How eligible developers file",
+          "text": "Under MNRE’s Category II for net-metered projects, a DISCOM application (or acknowledgement), an order covering every required module, full payment and the corresponding GST invoices must establish the conditions by 31 December 2026. Open-access projects have a different evidence test. NISE’s online guide and FAQ explain the submission workflow for eligible developers: file by 15 January 2027, complete the one-time-password submission, and resubmit with an OTP if you edit a submitted application. Saving a draft does not count as filing. An earlier May–June application does not replace this filing. The decision is case-specific."
+        },
+        {
           "heading": "Household subsidy remains separate",
-          "text": "The residential PM Surya Ghar programme has its own domestic-content and application conditions. A sourcing-rule exception should not be interpreted as a fresh subsidy slot or a blanket change to residential eligibility. Ask an installer to document compliant equipment and verify any exemption through the official source before proceeding."
+          "text": "The residential PM Surya Ghar programme has its own domestic-content and application conditions. A sourcing-rule exception should not be interpreted as a fresh subsidy slot or a blanket change to residential eligibility. Ask an installer to document compliant equipment and verify any exemption through the official source before proceeding. Eligible residential applicants who selected Give It Up through the PM Surya Ghar National Portal do not need a separate NISE filing; that limited exception ends by 31 March 2027, and Give It Up means foregoing central subsidy. For net-metering projects with an approved exemption certificate, validity ends on commissioning or 31 March, whichever comes first."
         }
       ],
       "guideLinks": [
         {
           "url": "/solar/#rooftop",
           "label": "rooftop solar installation guide"
+        }
+      ],
+      "sources": [
+        {
+          "label": "NISE exemption FAQ",
+          "url": "https://solardcrportal.nise.res.in/assets/images/guide/ALMM_II_Exemption_FAQ.html"
+        },
+        {
+          "label": "NISE illustrated filing guide",
+          "url": "https://solardcrportal.nise.res.in/assets/images/guide/DCR_Portal_ALMM_II_Exemption_User_Guide_English.pdf"
         }
       ]
     },
@@ -1048,6 +1062,39 @@
         {
           "heading": "Making a decision",
           "text": "Homeowners should check the official portal and local distributor’s current rules before calculating a subsidy. Compare written installation quotations, the proposed system size and expected output. Use the same eligibility and cost assumptions across quotations, and treat any savings estimate as conditional on actual generation and consumption."
+        }
+      ]
+    },
+    {
+      "id": "swrel-uttar-pradesh-solar-storage-order-december-2026",
+      "title": "Sterling and Wilson wins a 600 MW solar project with battery storage in Uttar Pradesh",
+      "date": "2026-12-21",
+      "categories": [
+        "Solar"
+      ],
+      "source": "Sterling and Wilson Renewable Energy exchange filing",
+      "url": "https://nsearchives.nseindia.in/corporate/SWSOLAR_21122026085556_PressRelease.pdf#page=2",
+      "summary": "An approximately ₹2,410 crore contract combines solar generation with a 275 MW / 550 MWh battery system; this is an award, not yet commissioned capacity.",
+      "detail": "Sterling and Wilson Renewable Energy disclosed two new domestic contracts on 21 December 2026, totalling more than ₹2,520 crore with taxes. The larger award is for a public-sector customer in Uttar Pradesh, combining a 600 MW solar plant and grid-scale battery storage. The company did not identify the customer in the release.",
+      "featured": false,
+      "sections": [
+        {
+          "heading": "What the contract covers",
+          "text": "The Uttar Pradesh award includes project design, equipment supply, installation, testing, commissioning and five years of operations and maintenance. The storage system is rated at 275 MW of power and 550 MWh of energy. That is the nominal equivalent of two hours at rated discharge power; actual operation will depend on usable capacity, losses and the power system’s requirements. The company estimates 1,056 million units of annual generation, not measured output from an operating plant."
+        },
+        {
+          "heading": "Why storage enters the picture",
+          "text": "Solar output rises and falls with sunlight. Co-located batteries can store some electricity for later delivery rather than requiring all generation to be used or exported immediately. The exact dispatch plan, commissioning date and operational results were not specified in the filing. This utility-scale order is separate from the proposed distribution-grid pilots for household rooftop solar."
+        },
+        {
+          "heading": "Other work and the limits of the announcement",
+          "text": "A separate order of more than ₹110 crore covers balance-of-system work for battery storage at a private developer’s thermal-power site in central India. Its storage capacity was not specified. The company also disclosed cancellation of an earlier ₹467 crore, 400 MW balance-of-system order in Uttar Pradesh due to land acquisition issues. Contracts should not be counted as operating plants, new household subsidies or guaranteed electricity savings."
+        }
+      ],
+      "guideLinks": [
+        {
+          "url": "/solar/#rooftop",
+          "label": "Rooftop solar guide"
         }
       ]
     }
