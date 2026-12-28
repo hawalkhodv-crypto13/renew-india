@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "stories": [
     {
       "id": "telangana-ev-tax-waiver-december-2026-deadline",
@@ -1095,6 +1095,54 @@
         {
           "url": "/solar/#rooftop",
           "label": "Rooftop solar guide"
+        }
+      ]
+    },
+    {
+      "id": "mnre-draft-solar-inverter-almm-december-2026",
+      "title": "MNRE proposes approved list for solar inverters; comments due 31 December",
+      "date": "2026-12-17",
+      "categories": [
+        "Solar",
+        "Government schemes"
+      ],
+      "source": "Ministry of New and Renewable Energy",
+      "url": "https://mnre.gov.in/static/uploads/2026/12/2d61c4672151ccec2d109470c2765d31.pdf",
+      "summary": "A consultation draft would introduce model and manufacturer listing requirements for specified grid-connected solar installations. It is not a final rule.",
+      "detail": "The Ministry of New and Renewable Energy (MNRE) issued an inverter-listing consultation on 17 December 2026. Stakeholders have until 31 December to comment. The proposal is concerned with equipment that links solar arrays to the electricity network, where reliable operation and secure communications matter. It would create a separate Approved List of Models and Manufacturers (ALMM) for inverters, rather than changing the existing solar-cell list.",
+      "featured": false,
+      "sections": [
+        {
+          "heading": "Which installations would be affected",
+          "text": "The draft covers several types of inverter, including equipment for household rooftop systems, larger solar plants and hybrid systems. If adopted, the proposed listing requirement would apply to government-supported installations, grid-connected projects selling electricity to distribution companies, rooftop net-metering arrangements and open-access projects. Standalone systems disconnected from the utility grid and specifically exempted pilot or research projects would be outside its scope."
+        },
+        {
+          "heading": "How the proposed list would work",
+          "text": "Manufacturers would need to meet relevant product standards and demonstrate manufacturing, testing and software capabilities. The proposal gives the National Institute of Solar Energy (NISE) an implementation role and sets out phased capability requirements starting from 31 December 2027. These are proposed manufacturer requirements, not a direction for householders to replace working equipment on that date."
+        },
+        {
+          "heading": "A separate change for solar panels",
+          "text": "A second memorandum issued on 17 December revises the minimum efficiency for crystalline-silicon rooftop and solar-pumping modules seeking inclusion in ALMM List-I: 19.5% currently, 20.5% from 1 April 2027 and 22.5% from 1 January 2029. These are module listing thresholds, not promised system energy output or a new inverter rule. The January 2027 List-II cell requirement remains separate."
+        },
+        {
+          "heading": "What buyers should do now",
+          "text": "Ask installers to identify the exact panel and inverter models, demonstrate applicable compliance and explain service, warranty and grid-connection terms. The inverter proposal does not create a new subsidy, ban existing household inverters or change the scheduled PM Surya Ghar application reopening. Check the eventual final order before treating draft conditions as binding."
+        }
+      ],
+      "sources": [
+        {
+          "label": "MNRE signed module efficiency memorandum, 17 December",
+          "url": "https://mnre.gov.in/static/uploads/2026/12/113a6e10aa26974200d5273747aab24d.pdf#page=2"
+        }
+      ],
+      "guideLinks": [
+        {
+          "url": "/solar/#rooftop",
+          "label": "Rooftop solar installation guide"
+        },
+        {
+          "url": "/solar/#farming",
+          "label": "Solar pumping guide"
         }
       ]
     }

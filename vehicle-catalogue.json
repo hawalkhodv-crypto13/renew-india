@@ -12542,8 +12542,8 @@
     "range": "226–285 km (certified MIDC; next-gen)",
     "battery": "19.2–24 kWh",
     "price": "From ₹6.99 lakh",
-    "officialUrl": "https://www.carwale.com/tata-cars/tiago-ev/",
-    "sourceLabel": "CarWale",
+    "officialUrl": "https://ev.tata.cars/tiago/ev.html",
+    "sourceLabel": "Tata.ev; CarWale listing",
     "sources": [
       "https://www.carwale.com/tata-cars/tiago-ev/",
       "https://ev.tata.cars/tiago/ev/price.html",
@@ -12552,16 +12552,17 @@
       "https://ev.tata.cars/tiago/ev.html"
     ],
     "benefits": [
-      "Seating Capacity: 5.",
-      "Transmission: Automatic.",
-      "Drivetrain: FWD."
+      "Five seats and single-speed automatic front-wheel drive.",
+      "Six airbags standard on the next-generation model.",
+      "Two driving modes (City and Sport) and four regenerative-braking levels."
     ],
     "facts": [
-      "Specification examples refer to Smart 19.2 kWh. Other variants can have different equipment and performance.",
-      "The source lists 4 variants. Review the variant table and confirm the exact model year before booking.",
-      "The Next Gen Tiago.ev specification table lists certified MIDC range of 226 km (19.2 kWh) and 285 km (24 kWh); the C75 estimates of 160–170 and 205–215 km are different, not certified test-cycle ranges. This corrects the earlier C75 figures shown as claimed range."
+      "The current next-generation lineup comprises Smart 19, Pure+ 19, Pure+ 24 and Creative+ 24. Confirm the model year, trim and any optional equipment in the dealer quote.",
+      "The Next Gen Tiago.ev specification table lists certified MIDC ranges of 226 km (19.2 kWh) and 285 km (24 kWh). Tata’s C75 estimates of 160–170 and 205–215 km are not certified test-cycle ranges.",
+      "Tata lists a 3.3 kW home wall box and portable 15 A charging cable; its FAQ estimates about 6.9 hours (19.2 kWh) or 8.7 hours (24 kWh) on 3.3 kW, and about 35 minutes from 10–80% using a 30 kW DC charger. Confirm included equipment and installation conditions in writing.",
+      "The 24 kWh pack has a conditional first-owner high-voltage battery warranty for 15 years from registration with unlimited kilometres, for eligible private individual and company perk-car registrations under Tata’s fair-use terms. For the 19.2 kWh pack, and for the 24 kWh pack after transfer, the standard 8-year/160,000 km limit applies from first registration, whichever comes first. Subsequent owners must notify Tata of transfer. Check the warranty booklet for exclusions."
     ],
-    "availabilityNote": "Listed as available in CarWale’s India catalogue, checked 14 October 2026. Confirm local stock, variant and delivery dates.",
+    "availabilityNote": "Tata lists four configurations for the next-generation Tiago.ev. Confirm local stock and delivery, and request a battery-inclusive quote; local listed prices for upper trims differ between sources.",
     "variants": [
       {
         "name": "Smart 19.2 kWh",
@@ -12620,7 +12621,7 @@
     "priceNote": "Tata’s battery-inclusive ex-showroom starting price for Smart 19. Confirm the other trim prices with your dealer; separate battery financing is not included.",
     "priceChecked": "22 December 2026",
     "charging": "Both packs: about 35 min, 10–80% at a 30 kW DC charger (Tata claim)",
-    "verifiedOn": "2026-12-24"
+    "verifiedOn": "2026-12-28"
   },
   {
     "slug": "tata-tigor-ev",
