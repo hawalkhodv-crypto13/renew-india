@@ -28,7 +28,7 @@ def footer():
             f'<nav aria-label="Footer navigation">{links}'
             '<a href="/explore-evs/#running-cost" target="_self">EV savings</a>'
             '<a href="/solar/#solar-calculator" target="_self">Solar savings</a></nav>'
-            '<small>Independent education. Content reviewed 8 October 2026.</small></footer>')
+            '<small>Independent education.</small></footer>')
 
 
 def apply_chrome(dist=DIST):

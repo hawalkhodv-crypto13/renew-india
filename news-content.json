@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "stories": [
     {
       "id": "telangana-ev-tax-waiver-december-2026-deadline",
@@ -1143,6 +1143,100 @@
         {
           "url": "/solar/#farming",
           "label": "Solar pumping guide"
+        }
+      ],
+      "publishedOn": "2026-12-28"
+    },
+    {
+      "id": "morth-used-vehicle-transfer-january-2027",
+      "title": "Used-vehicle transfers face new document checks from 1 January",
+      "date": "2026-12-11",
+      "publishedOn": "2026-12-29",
+      "categories": [
+        "EVs",
+        "Government schemes"
+      ],
+      "source": "MoRTH Gazette notification G.S.R. 1059(E)",
+      "url": "https://egazette.gov.in/WriteReadData/2026/278734.pdf#page=11",
+      "summary": "New ownership-transfer rules address expired documents, pending challans and unpaid user fees. Battery-electric buyers should not be asked for an exhaust-emissions certificate.",
+      "detail": "The Ministry of Road Transport and Highways notified the Central Motor Vehicles (Eighteenth Amendment) Rules, 2026, on 11 December. They take effect on 1 January 2027. The changes affect used-vehicle transfers, including electric cars and scooters, and separately regulate the movement of vehicles through authorised used-vehicle dealers.",
+      "featured": false,
+      "sections": [
+        {
+          "heading": "What buyers and sellers should check",
+          "text": "Under amended Rule 55, transfer is barred if the vehicle has invalid registration or insurance, applicable pollution paperwork is invalid, or traffic challans or user fees remain unpaid. Before paying a seller, check the registration record, current insurance and outstanding dues through official transport services. The notification retains the applicable transfer fee and asks for nominee identity proof if there is a nominee. The pollution-under-control requirement concerns vehicles subject to that test; battery-operated vehicles are excluded from the emissions rules identified in AIS-049. Do not obtain an exhaust PUC for a pure battery EV; confirm portal handling with the registering authority."
+        },
+        {
+          "heading": "Authorised dealer transactions are separate",
+          "text": "The revised rules record a vehicle delivered by its owner to an authorised dealer through Form 29C. Dealer-to-dealer movement is separately recorded through Form 29CA; the notice introduces a ten-day waiting period after Form 29C before onward dealer delivery or ownership transfer and limits subsequent dealer-to-dealer handovers. If ownership has not been transferred within six months after the original Form 29C, the rules provide for automatic transfer to the dealer then holding the vehicle. These are consignment rules, not an extra six-month waiting period for an ordinary private sale."
+        },
+        {
+          "heading": "For a second-hand EV",
+          "text": "Check the battery warranty and transfer conditions with the manufacturer as well as the updated registration record. Obtain a battery condition assessment and verify charging equipment; registration transfer alone says nothing about battery health. Keep the official acknowledgement and confirm that ownership actually changes in the portal."
+        }
+      ],
+      "sources": [
+        {
+          "label": "MoRTH AIS-049, battery-operated vehicles and non-applicable emission rules",
+          "url": "https://morth.nic.in/sites/default/files/ASI/413201592619AM13_7_AIS_049_Amd_2.pdf#page=6"
+        },
+        {
+          "label": "Parivahan vehicle services",
+          "url": "https://parivahan.gov.in/"
+        }
+      ],
+      "guideLinks": [
+        {
+          "url": "/explore-evs/#price",
+          "label": "EV ownership and price guide"
+        }
+      ]
+    },
+    {
+      "id": "ncrtc-sarai-kale-khan-ev-charging-hub-tender",
+      "title": "Delhi’s Sarai Kale Khan station plans an EV charging hub",
+      "date": "2026-12-28",
+      "publishedOn": "2026-12-29",
+      "categories": [
+        "EVs"
+      ],
+      "source": "PTI reporting on NCRTC’s statement",
+      "url": "https://auto.economictimes.indiatimes.com/amp/news/industry/ncrtc-invites-bids-for-ev-charging-hub-at-sarai-kale-khan-namo-bharat-station/137120675",
+      "summary": "NCRTC is seeking an operator for a proposed charging hub with at least eight DC and two AC chargers near the Namo Bharat station. Bids are not operating chargers.",
+      "detail": "The National Capital Region Transport Corporation (NCRTC) has invited operators to develop an EV charging facility at Sarai Kale Khan in Delhi. Its 18 December invitation identifies approximately 605 square metres at ground level. A statement reported by PTI on 28 December describes a proposed minimum of eight DC fast chargers and two AC chargers.",
+      "featured": true,
+      "sections": [
+        {
+          "heading": "What NCRTC is proposing",
+          "text": "The identified space is near a major transport interchange linking the Namo Bharat corridor, Delhi Metro, railway and bus services. The operator would develop and run the hub for private electric cars and commercial EVs such as taxis, including the supporting electrical equipment. The procurement notice proposes a nine-year licence from the commencement date, with a possible three-year extension by mutual agreement. This describes a commercial operating arrangement, not a construction completion date."
+        },
+        {
+          "heading": "The procurement timetable",
+          "text": "The published 18 December invitation schedules a pre-bid meeting for 29 December and an online bid deadline of 19 January 2027 at 3 pm IST. Operators should search for tender ID 2026_NCRTC_300942_1 on the central procurement portal and consult the latest original documents and amendments. The schedule concerns bidding businesses, not drivers reserving a charging slot."
+        },
+        {
+          "heading": "What it means for an EV driver",
+          "text": "A hub beside transit and taxi access could make charging during a stop or between trips more convenient. For now, the operator has not been confirmed in the sources reviewed, and there is no published customer tariff or opening date. Until an official operational listing confirms connector types, access and availability, plan journeys using existing working chargers."
+        }
+      ],
+      "sources": [
+        {
+          "label": "PTI report dated 28 December",
+          "url": "https://www.thesamaja.com/en/science-technology/ncrtc-invites-bids-to-set-up-ev-charging-hub-at-sarai-kale-khan-namo-bharat-station"
+        },
+        {
+          "label": "NCRTC 18 December invitation for bids (public document mirror)",
+          "url": "https://indiatendersregister.com/tender/delhi/dm-rrb-cor-of-334-selection-of-licensee-for-setting-up-electric-vehicle-charging-T9FFCD0469785/document/3492355"
+        },
+        {
+          "label": "Central Public Procurement portal, tender ID 2026_NCRTC_300942_1",
+          "url": "https://etenders.gov.in/eprocure/app"
+        }
+      ],
+      "guideLinks": [
+        {
+          "url": "/ev-charging/",
+          "label": "EV charging guide"
         }
       ]
     }

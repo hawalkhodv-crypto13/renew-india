@@ -11915,14 +11915,21 @@
     "name": "Curvv EV",
     "type": "car",
     "body": "SUV",
-    "range": "502 km (listed; varies by variant)",
+    "range": "502 km (MIDC Parts 1+2; 55 kWh)",
     "battery": "55 kWh",
-    "price": "₹14.06 lakh – ₹19.69 lakh",
+    "price": "₹17.29 lakh – ₹19.79 lakh (Bengaluru ex-showroom)",
     "officialUrl": "https://www.carwale.com/tata-cars/curvv-ev/",
-    "sourceLabel": "CarWale",
+    "sourceLabel": "Tata.ev; Bengaluru CarWale and ZigWheels",
     "sources": [
       "https://www.carwale.com/tata-cars/curvv-ev/",
-      "https://ev.tata.cars/enterprise-search.html"
+      "https://ev.tata.cars/enterprise-search.html",
+      "https://ev.tata.cars/support.html",
+      "https://ev.tata.cars/curvv/ev.html",
+      "https://ev.tata.cars/curvv/ev/specifications.html",
+      "https://ev.tata.cars/curvv/ev/price.html",
+      "https://www.carwale.com/tata-cars/curvv-ev/price-in-bangalore/",
+      "https://www.zigwheels.com/tata-cars/curvv-ev/on-road-price-bangalore/",
+      "https://www.autocarindia.com/cars/tata/curvv-ev/price-in-bangalore"
     ],
     "benefits": [
       "Seating Capacity: 5.",
@@ -11930,28 +11937,29 @@
       "Drivetrain: FWD."
     ],
     "facts": [
-      "Specification examples refer to Accomplished X 55.0 kWh. Other variants can have different equipment and performance.",
-      "The source lists 3 variants. Review the variant table and confirm the exact model year before booking."
+      "The current Series X grades use a 55 kWh battery. Tata’s support table gives 502 km on MIDC Parts 1+2 and 585 km on Part 1; the C75 estimate is 400–425 km. The earlier 45 kWh pack gave 430 km on Parts 1+2 and 502 km on Part 1. Do not compare that 502 km number to the current 55 kWh on a different cycle.",
+      "Tata lists a 70 kW DC charger top-up from 10–80% in approximately 40 minutes for the 55 kWh model under test conditions. Charging will vary with temperature and the charger.",
+      "The three Bengaluru battery-inclusive prices are ₹17.29 lakh for Accomplished X, ₹19.49 lakh for Empowered X and ₹19.79 lakh for Empowered X Dark. The maker’s earlier Series X launch FAQ has lower figures. Check for subsequent price changes and any separately financed battery, charger or accessories before booking."
     ],
-    "availabilityNote": "Listed as available in CarWale’s India catalogue, checked 14 October 2026. Confirm local stock, variant and delivery dates.",
+    "availabilityNote": "Current Series X listings show three 55 kWh grades. Confirm stock, model year, delivery date and exact written price locally. The earlier 45 kWh configuration is not a current listed grade.",
     "variants": [
       {
         "name": "Accomplished X 55.0 kWh",
         "battery": "55 kWh",
-        "range": "502 km",
-        "price": 1405501
+        "range": "502 km (MIDC P1+P2); 585 km (P1)",
+        "price": 1729000
       },
       {
         "name": "Empowered X 55.0 kWh",
         "battery": "55 kWh",
-        "range": "502 km",
-        "price": 1939000
+        "range": "502 km (MIDC P1+P2); 585 km (P1)",
+        "price": 1949000
       },
       {
         "name": "Empowered X 55.0 kWh Dark edition",
         "battery": "55 kWh",
-        "range": "502 km",
-        "price": 1969000
+        "range": "502 km (MIDC P1+P2); 585 km (P1)",
+        "price": 1979000
       }
     ],
     "images": [
@@ -11984,10 +11992,14 @@
         "backdrop": "photo"
       }
     ],
-    "priceMin": 1405501,
-    "priceMax": 1969000,
-    "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote. Available with Battery as a Service option - costs approx. Rs 6.2 Lakh less, with an additional charge Rs 5/km battery rental charge.",
-    "priceChecked": "14 October 2026"
+    "priceMin": 1729000,
+    "priceMax": 1979000,
+    "priceNote": "Bengaluru battery-inclusive ex-showroom reference, matching CarWale and ZigWheels on 29 December. Not on-road, not a separate battery-financing or promotional offer. Tata’s price FAQ retains the earlier Series X introductory figures; confirm your local written invoice quote and charger inclusions.",
+    "priceChecked": "29 December 2026",
+    "charging": "10–80% in about 40 min at 70 kW DC (55 kWh; Tata claim)",
+    "verifiedOn": "2026-12-29",
+    "reviewScope": "Range specifications",
+    "reviewedOn": "2026-12-29"
   },
   {
     "slug": "tata-harrier-ev",
@@ -11995,13 +12007,15 @@
     "name": "Harrier EV",
     "type": "car",
     "body": "Compact SUV",
-    "range": "538–627 km (listed; varies by variant)",
+    "range": "538–627 km (MIDC Parts 1+2)",
     "battery": "65–75 kWh",
     "price": "₹18.10 lakh – ₹30.54 lakh",
     "officialUrl": "https://www.carwale.com/tata-cars/harrier-ev/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/tata-cars/harrier-ev/"
+      "https://www.carwale.com/tata-cars/harrier-ev/",
+      "https://ev.tata.cars/harrier/ev/price.html",
+      "https://ev.tata.cars/support.html"
     ],
     "benefits": [
       "Seating Capacity: 5.",
@@ -12010,116 +12024,117 @@
     ],
     "facts": [
       "Specification examples refer to Adventure 2WD 65.0 kWh No Charger. Other variants can have different equipment and performance.",
-      "The source lists 18 variants. Review the variant table and confirm the exact model year before booking."
+      "The source lists 18 variants. Review the variant table and confirm the exact model year before booking.",
+      "Tata’s official range table specifies 538 km (65 kWh rear-wheel drive), 627 km (75 kWh rear-wheel drive) and 622 km (75 kWh QWD/AWD), all on MIDC Parts 1+2. Optional wall chargers do not change these listed battery/drivetrain range ratings."
     ],
     "availabilityNote": "Listed as available in CarWale’s India catalogue, checked 14 October 2026. Confirm local stock, variant and delivery dates.",
     "variants": [
       {
         "name": "Adventure 2WD 65.0 kWh No Charger",
         "battery": "65 kWh",
-        "range": "538 km",
+        "range": "538 km (MIDC P1+P2)",
         "price": 1809880
       },
       {
         "name": "Adventure 2WD 65.0 kWh 7.2kW Charger",
         "battery": "65 kWh",
-        "range": "538 km",
+        "range": "538 km (MIDC P1+P2)",
         "price": 2229000
       },
       {
         "name": "Adventure S  2WD 65.0 kWh No Charger",
         "battery": "65 kWh",
-        "range": "538 km",
+        "range": "538 km (MIDC P1+P2)",
         "price": 2229000
       },
       {
         "name": "Adventure S  2WD 65.0 kWh 7.2kW Charger",
         "battery": "65 kWh",
-        "range": "538 km",
+        "range": "538 km (MIDC P1+P2)",
         "price": 2279000
       },
       {
         "name": "Fearless Plus 2WD 65.0 kWh No Charger",
         "battery": "65 kWh",
-        "range": "538 km",
+        "range": "538 km (MIDC P1+P2)",
         "price": 2429000
       },
       {
         "name": "Fearless Plus 2WD 65.0 kWh 7.2kW Charger",
         "battery": "65 kWh",
-        "range": "538 km",
+        "range": "538 km (MIDC P1+P2)",
         "price": 2479000
       },
       {
         "name": "Fearless Plus 2WD 75.0 kWh No Charger",
         "battery": "75 kWh",
-        "range": "627 km",
+        "range": "627 km (MIDC P1+P2)",
         "price": 2529000
       },
       {
         "name": "Fearless Plus 2WD 75.0 kWh 7.2kW Charger",
         "battery": "75 kWh",
-        "range": "627 km",
+        "range": "627 km (MIDC P1+P2)",
         "price": 2579000
       },
       {
         "name": "Fearless Plus AWD 75.0 kWh No Charger",
         "battery": "75 kWh",
-        "range": "622 km",
+        "range": "622 km (MIDC P1+P2)",
         "price": 2679000
       },
       {
         "name": "Fearless Plus AWD 75.0 kWh 7.2kW Charger",
         "battery": "75 kWh",
-        "range": "627 km",
+        "range": "622 km (MIDC P1+P2)",
         "price": 2729000
       },
       {
         "name": "Empowered 2WD 75.0 kWh No Charger",
         "battery": "75 kWh",
-        "range": "627 km",
+        "range": "627 km (MIDC P1+P2)",
         "price": 2779000
       },
       {
         "name": "Empowered 2WD 75.0 kWh 7.2kW Charger",
         "battery": "75 kWh",
-        "range": "627 km",
+        "range": "627 km (MIDC P1+P2)",
         "price": 2829000
       },
       {
         "name": "Empowered Stealth Edition 2WD 75.0 kWh No Charger",
         "battery": "75 kWh",
-        "range": "627 km",
+        "range": "627 km (MIDC P1+P2)",
         "price": 2854000
       },
       {
         "name": "Empowered Stealth Edition 2WD 75.0 kWh 7.2kW Charger",
         "battery": "75 kWh",
-        "range": "627 km",
+        "range": "627 km (MIDC P1+P2)",
         "price": 2904000
       },
       {
         "name": "Empowered AWD 75.0 kWh No Charger",
         "battery": "75 kWh",
-        "range": "622 km",
+        "range": "622 km (MIDC P1+P2)",
         "price": 2929000
       },
       {
         "name": "Empowered AWD 75.0 kWh 7.2kW Charger",
         "battery": "75 kWh",
-        "range": "622 km",
+        "range": "622 km (MIDC P1+P2)",
         "price": 2979000
       },
       {
         "name": "Empowered Stealth Edition AWD 75.0 kWh No Charger",
         "battery": "75 kWh",
-        "range": "622 km",
+        "range": "622 km (MIDC P1+P2)",
         "price": 3004000
       },
       {
         "name": "Empowered Stealth Edition AWD 75.0 kWh 7.2kW Charger",
         "battery": "75 kWh",
-        "range": "622 km",
+        "range": "622 km (MIDC P1+P2)",
         "price": 3054000
       }
     ],
@@ -12156,7 +12171,10 @@
     "priceMin": 1809880,
     "priceMax": 3054000,
     "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote. Available with Battery as a Service option - costs approx. Rs 7.3 Lakh less, with an additional charge Rs 5.9/km battery rental charge.",
-    "priceChecked": "14 October 2026"
+    "priceChecked": "14 October 2026",
+    "verifiedOn": "2026-12-29",
+    "reviewScope": "Range specifications",
+    "reviewedOn": "2026-12-29"
   },
   {
     "slug": "tata-nexon-ev",
@@ -12379,7 +12397,7 @@
     "name": "Sierra EV",
     "type": "car",
     "body": "Compact SUV",
-    "range": "535–665 km (listed; varies by variant)",
+    "range": "535–665 km (MIDC Parts 1+2)",
     "battery": "63–75 kWh",
     "price": "₹18.89 lakh – ₹26.58 lakh",
     "officialUrl": "https://www.carwale.com/tata-cars/sierra-ev/",
@@ -12388,7 +12406,8 @@
       "https://www.carwale.com/tata-cars/sierra-ev/",
       "https://ev.tata.cars/sierra/ev/specifications.html",
       "https://thatsmyev.com/blogs/tata-sierra-ev-which-variant-to-buy-on-road-price",
-      "https://www.carwale.com/news/tata-sierra-ev-prices-hiked-by-rs-10000/"
+      "https://www.carwale.com/news/tata-sierra-ev-prices-hiked-by-rs-10000/",
+      "https://ev.tata.cars/support.html"
     ],
     "benefits": [
       "Seating Capacity: 5.",
@@ -12397,104 +12416,105 @@
     ],
     "facts": [
       "Specification examples refer to Pure 2WD 63.0 kWh No Charger. Other variants can have different equipment and performance.",
-      "The source lists 16 variants. Review the variant table and confirm the exact model year before booking."
+      "The source lists 16 variants. Review the variant table and confirm the exact model year before booking.",
+      "Tata’s range table specifies 535 km (63 kWh rear-wheel drive), 665 km (75 kWh rear-wheel drive) and 624 km (75 kWh QWD/AWD), all on MIDC Parts 1+2. Optional wall chargers do not change these listed battery/drivetrain range ratings."
     ],
     "availabilityNote": "Listed as available in CarWale’s India catalogue, checked 14 October 2026. Confirm local stock, variant and delivery dates.",
     "variants": [
       {
         "name": "Pure 2WD 63.0 kWh No Charger",
         "battery": "63 kWh",
-        "range": "535 km",
+        "range": "535 km (MIDC P1+P2)",
         "price": 1889000
       },
       {
         "name": "Pure 2WD 63.0 kWh 7.2kW Charger",
         "battery": "63 kWh",
-        "range": "535 km",
+        "range": "535 km (MIDC P1+P2)",
         "price": 1938000
       },
       {
         "name": "Pure S 2WD 63.0 kWh No Charger",
         "battery": "63 kWh",
-        "range": "535 km",
+        "range": "535 km (MIDC P1+P2)",
         "price": 2009000
       },
       {
         "name": "Pure S 2WD 63.0 kWh 7.2kW Charger",
         "battery": "63 kWh",
-        "range": "535 km",
+        "range": "535 km (MIDC P1+P2)",
         "price": 2058000
       },
       {
         "name": "Adventure 2WD 63.0 kWh No Charger",
         "battery": "63 kWh",
-        "range": "535 km",
+        "range": "535 km (MIDC P1+P2)",
         "price": 2109000
       },
       {
         "name": "Adventure 2WD 63.0 kWh 7.2kW Charger",
         "battery": "63 kWh",
-        "range": "535 km",
+        "range": "535 km (MIDC P1+P2)",
         "price": 2158000
       },
       {
         "name": "Adventure 2WD 75.0 kWh No Charger",
         "battery": "75 kWh",
-        "range": "665 km",
+        "range": "665 km (MIDC P1+P2)",
         "price": 2229000
       },
       {
         "name": "Adventure 2WD 75.0 kWh 7.2kW Charger",
         "battery": "75 kWh",
-        "range": "665 km",
+        "range": "665 km (MIDC P1+P2)",
         "price": 2278000
       },
       {
         "name": "Empowered 2WD 63.0 kWh No Charger",
         "battery": "63 kWh",
-        "range": "535 km",
+        "range": "535 km (MIDC P1+P2)",
         "price": 2289000
       },
       {
         "name": "Empowered 2WD 63.0 kWh 7.2kW Charger",
         "battery": "63 kWh",
-        "range": "535 km",
+        "range": "535 km (MIDC P1+P2)",
         "price": 2338000
       },
       {
         "name": "Empowered 2WD 75.0 kWh No Charger",
         "battery": "75 kWh",
-        "range": "665 km",
+        "range": "665 km (MIDC P1+P2)",
         "price": 2389000
       },
       {
         "name": "Empowered 2WD 75.0 kWh 7.2kW Charger",
         "battery": "75 kWh",
-        "range": "665 km",
+        "range": "665 km (MIDC P1+P2)",
         "price": 2438000
       },
       {
         "name": "Empowered A 2WD 75.0 kWh No Charger",
         "battery": "75 kWh",
-        "range": "665 km",
+        "range": "665 km (MIDC P1+P2)",
         "price": 2489000
       },
       {
         "name": "Empowered A 2WD 75.0 kWh 7.2kW Charger",
         "battery": "75 kWh",
-        "range": "665 km",
+        "range": "665 km (MIDC P1+P2)",
         "price": 2538000
       },
       {
         "name": "Empowered A AWD 75.0 kWh No Charger",
         "battery": "75 kWh",
-        "range": "624 km",
+        "range": "624 km (MIDC P1+P2)",
         "price": 2609000
       },
       {
         "name": "Empowered A AWD 75.0 kWh 7.2kW Charger",
         "battery": "75 kWh",
-        "range": "624 km",
+        "range": "624 km (MIDC P1+P2)",
         "price": 2658000
       }
     ],
@@ -12531,7 +12551,10 @@
     "priceMin": 1889000,
     "priceMax": 2658000,
     "priceNote": "December Mumbai battery-inclusive ex-showroom reference for listed variants. ACFC versions include the optional 7.2 kW wall charger; confirm installation costs and your local invoice price.",
-    "priceChecked": "22 December 2026"
+    "priceChecked": "22 December 2026",
+    "verifiedOn": "2026-12-29",
+    "reviewScope": "Range specifications",
+    "reviewedOn": "2026-12-29"
   },
   {
     "slug": "tata-tiago-ev",
@@ -12621,7 +12644,9 @@
     "priceNote": "Tata’s battery-inclusive ex-showroom starting price for Smart 19. Confirm the other trim prices with your dealer; separate battery financing is not included.",
     "priceChecked": "22 December 2026",
     "charging": "Both packs: about 35 min, 10–80% at a 30 kW DC charger (Tata claim)",
-    "verifiedOn": "2026-12-28"
+    "verifiedOn": "2026-12-28",
+    "reviewScope": "Specifications and ownership details",
+    "reviewedOn": "2026-12-28"
   },
   {
     "slug": "tata-tigor-ev",
@@ -12629,13 +12654,15 @@
     "name": "Tigor EV",
     "type": "car",
     "body": "Compact Sedan",
-    "range": "315 km (listed; varies by variant)",
+    "range": "265 km (MIDC Parts 1+2; 26 kWh)",
     "battery": "26 kWh",
     "price": "₹12.49 lakh – ₹13.75 lakh",
     "officialUrl": "https://www.carwale.com/tata-cars/tigor-ev/",
     "sourceLabel": "CarWale",
     "sources": [
-      "https://www.carwale.com/tata-cars/tigor-ev/"
+      "https://www.carwale.com/tata-cars/tigor-ev/",
+      "https://ev.tata.cars/support.html",
+      "https://ev.tata.cars/tigor/ev.html"
     ],
     "benefits": [
       "Seating Capacity: 5.",
@@ -12644,32 +12671,33 @@
     ],
     "facts": [
       "Specification examples refer to XE 26.0 kWh. Other variants can have different equipment and performance.",
-      "The source lists 4 variants. Review the variant table and confirm the exact model year before booking."
+      "The source lists 4 variants. Review the variant table and confirm the exact model year before booking.",
+      "Tata’s 26 kWh Ziptron battery range table distinguishes 265 km on the combined MIDC Parts 1+2 cycle from 315 km on Part 1, the number advertised on the model page. Its C75 estimate is 200–220 km. Compare cars using like test cycles; none is a guaranteed real-world distance. These figures do not describe the separate fleet Xpres-T or 24 kWh model."
     ],
     "availabilityNote": "Listed as available in CarWale’s India catalogue, checked 14 October 2026. Confirm local stock, variant and delivery dates.",
     "variants": [
       {
         "name": "XE 26.0 kWh",
         "battery": "26 kWh",
-        "range": "315 km",
+        "range": "265 km (MIDC P1+P2); 315 km (P1)",
         "price": 1249000
       },
       {
         "name": "XT 26.0 kWh",
         "battery": "26 kWh",
-        "range": "315 km",
+        "range": "265 km (MIDC P1+P2); 315 km (P1)",
         "price": 1299000
       },
       {
         "name": "XZ Plus 26.0 kWh",
         "battery": "26 kWh",
-        "range": "315 km",
+        "range": "265 km (MIDC P1+P2); 315 km (P1)",
         "price": 1349000
       },
       {
         "name": "XZ Plus LUX 26.0 kWh",
         "battery": "26 kWh",
-        "range": "315 km",
+        "range": "265 km (MIDC P1+P2); 315 km (P1)",
         "price": 1375000
       }
     ],
@@ -12706,7 +12734,10 @@
     "priceMin": 1249000,
     "priceMax": 1375000,
     "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote.",
-    "priceChecked": "14 October 2026"
+    "priceChecked": "14 October 2026",
+    "verifiedOn": "2026-12-29",
+    "reviewScope": "Range specifications",
+    "reviewedOn": "2026-12-29"
   },
   {
     "slug": "tesla-model-y",

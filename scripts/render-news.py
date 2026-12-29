@@ -15,7 +15,7 @@ def route(a): return '/news/'+a['id']+'/'
 def sections(a): return a.get('sections',[])
 def readtime(a): return max(1,math.ceil(len((' '.join([a['summary'],a['detail']]+[p['heading']+' '+p['text'] for p in sections(a)])).split())/200))
 def meta(a):
- return '<div class="news-meta"><span>'+e(', '.join(a['categories']))+'</span><span class="news-date"><time datetime="'+a['date']+'">'+pretty(a['date'])+'</time>, '+str(readtime(a))+' min read</span></div>'
+ return '<div class="news-meta"><span>'+e(', '.join(a['categories']))+'</span><span class="news-date">Source date: <time datetime="'+a['date']+'">'+pretty(a['date'])+'</time>, '+str(readtime(a))+' min read</span></div>'
 def photo(a,article=False):
  im=a.get('photo')
  if not im:return ''
@@ -54,12 +54,12 @@ for cat in ['All','EVs','Solar','Solar farming','Government schemes']:
  body+='<button type="button" data-news-filter="'+cat+'" aria-pressed="'+str(cat=='All').lower()+'"'+(' class="active"' if cat=='All' else '')+'>'+cat+'</button>'
 body+='</div><div class="news-search-row"><label class="search"><span aria-hidden="true">⌕</span><input id="news-search" type="search" aria-label="Search news" placeholder="Search stories, topics or sources"></label><label class="news-sort">Sort by <select id="news-sort"><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select></label></div></div><p class="micro" id="news-count" role="status">'+str(len(stories))+' stories</p><div class="news-list" id="news-list">'
 body+=''.join(card(a,'news-story',i==0) for i,a in enumerate(stories))
-body+='</div><div id="news-empty" class="news-empty" hidden><h2>No stories found</h2><p>Try another search or topic.</p><button class="button" id="news-reset" type="button">Show all news</button></div><p class="micro news-disclosure">Publication dates belong to the original reporting. Our articles summarize and contextualize the linked sources. New stories are added when details can be verified.</p></section>'
+body+='</div><div id="news-empty" class="news-empty" hidden><h2>No stories found</h2><p>Try another search or topic.</p><button class="button" id="news-reset" type="button">Show all news</button></div><p class="micro news-disclosure">Source dates refer to the underlying announcement or original reporting. Our articles summarize and contextualize the linked sources. New stories are added when details can be verified.</p></section>'
 (dist/'news/index.html').write_text(document('EV, Solar & Clean Energy News in India — Renew India','Source-linked reporting on Indian electric vehicles, charging, rooftop solar, farm solar pumps and government schemes. Read dated news and practical explanations.','/news/',body,'<script src="/news.js?v=3"></script>'))
 for a in stories:
  assert re.fullmatch(r'[a-z0-9-]+',a['id']),a['id']
  source='<a href="'+e(a['url'],quote=True)+'" target="_self" rel="noopener">'+e(a['source'])+' ↗</a>'
- body=crumbs(a)+'<article class="news-article"><div class="article-heading">'+meta(a)+'<h1>'+e(a['title'])+'</h1><p class="article-deck">'+e(a['summary'])+'</p><p class="article-byline">Renew India, based on '+source+'</p></div>'+photo(a,True)+'<div class="article-reading"><section class="article-lead"><h2>What happened</h2><p>'+e(a['detail'])+'</p><p class="article-reference">Source: '+source+'</p></section>'
+ body=crumbs(a)+'<article class="news-article"><div class="article-heading">'+meta(a)+'<h1>'+e(a['title'])+'</h1><p class="article-deck">'+e(a['summary'])+'</p><p class="article-byline">Renew India, based on '+source+('. Published on Renew India <time datetime="'+a['publishedOn']+'">'+pretty(a['publishedOn'])+'</time>.' if a.get('publishedOn') else '')+'</p></div>'+photo(a,True)+'<div class="article-reading"><section class="article-lead"><h2>What happened</h2><p>'+e(a['detail'])+'</p><p class="article-reference">Source: '+source+'</p></section>'
  for p in sections(a): body+='<section><h2>'+e(p['heading'])+'</h2><p>'+e(p['text'])+'</p></section>'
  guides=a.get('guideLinks',[])
  if guides:

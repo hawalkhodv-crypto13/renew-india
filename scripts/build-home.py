@@ -47,7 +47,7 @@ def vehicle(slug, lazy=True):
 def story(n):
     p = n.get('photo')
     figure = (f'<figure><img src="{e(p["path"])}" alt="{e(p["alt"])}" loading="lazy"><figcaption>{e(p["caption"])} {e(p["author"])}, {e(p["license"])}</figcaption></figure>') if p else ''
-    return (f'<article>{figure}<p class="when"><span>{e(", ".join(n["categories"]))}</span> <time datetime="{n["date"]}">{date(n["date"])}</time></p><h3>{link("/news/" + n["id"] + "/", e(n["title"]))}</h3>'
+    return (f'<article>{figure}<p class="when"><span>{e(", ".join(n["categories"]))}</span> Source date: <time datetime="{n["date"]}">{date(n["date"])}</time></p><h3>{link("/news/" + n["id"] + "/", e(n["title"]))}</h3>'
             f'<p>{e(n["summary"])}</p><p class="from"><span>{e(n["source"])}</span><span class="read" aria-hidden="true">Read article</span></p></article>')
 
 
