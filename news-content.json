@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "stories": [
     {
       "id": "telangana-ev-tax-waiver-december-2026-deadline",
-      "title": "Telangana EV tax waiver has a 31 December cutoff; extension under review",
+      "title": "Telangana announces EV tax waiver extension to December 2027; order awaited",
       "date": "2026-12-23",
       "categories": [
         "EVs",
@@ -11,8 +11,8 @@
       ],
       "source": "Telangana Transport Department dashboard",
       "url": "https://tgtransport.net/onlinedashboard/Dashboard/Flagship.aspx",
-      "summary": "Eligible vehicles must be purchased and registered by 31 December under the existing order. An extension is being considered, but no replacement order was verified by 26 December.",
-      "detail": "Telangana’s Transport Department continues to list the two-year road-tax and registration-fee exemption introduced by G.O. Ms. No. 41 of 16 November 2024 as ending on 31 December 2026. Reports of the Transport Minister’s 23 December Legislative Council statement describe a possible extension under consideration, not an approved replacement rule.",
+      "summary": "The Transport Minister announced a one-year extension on 29 December. The signed successor order is still awaited; the current dashboard lists the 2026 cutoff.",
+      "detail": "On 29 December, Transport Minister Ponnam Prabhakar told the Legislative Assembly that the 100% road-tax and registration-fee waiver for eligible EVs would continue until 31 December 2027, according to PTI and other reporting. He said implementing orders would follow. On 30 December, the official Transport Department dashboard still identified G.O. Ms. No. 41 of 16 November 2024 and its 31 December 2026 expiry; Renew India has not verified a signed successor.",
       "featured": true,
       "sections": [
         {
@@ -20,8 +20,8 @@
           "text": "The state dashboard specifies qualifying electric vehicles purchased and registered in Telangana before or on the end date. A booking or advance alone does not meet both conditions. The dashboard records 2,33,675 EVs receiving exemptions totalling ₹2,577.55 crore from 16 November 2024 through 30 November 2026; this is the combined state total across eligible vehicle categories, not just privately owned cars."
         },
         {
-          "heading": "What remains uncertain for January",
-          "text": "The reported Council statement indicates that the government is evaluating how to continue or revise the incentive. As of 26 December, we have not verified a signed successor order. Until one is confirmed, a buyer should not budget on the assumption that the current waiver will apply to a registration completed in January. Other fees, insurance and dealer charges may still apply even when the vehicle qualifies for road-tax relief."
+          "heading": "What the extension announcement means for January",
+          "text": "The December 29 announcement is a concrete policy decision, beyond the earlier discussion of a possible extension. But the operative order has not yet been verified, so its final eligibility conditions and effective dates should not be inferred. Until the signed text is available, buyers should obtain an itemised quote for the intended registration date rather than counting on a zero-tax result. Insurance, dealer charges and other applicable fees remain separate from road tax."
         },
         {
           "heading": "What to check before committing",
@@ -36,6 +36,14 @@
         {
           "label": "25 December follow-up, Siasat",
           "url": "https://www.siasat.com/telangana-mulls-extending-ev-road-tax-waiver-beyond-dec-31-3607624/"
+        },
+        {
+          "label": "29 December Assembly announcement, PTI",
+          "url": "https://www.ptinews.com/story/national/telangana-extends-tax-and-fee-waiver-for-evs-till-end-of-2027/4407197"
+        },
+        {
+          "label": "30 December coverage; orders to follow",
+          "url": "https://www.newindianexpress.com/states/telangana/2026/Dec/30/telangana-govt-extends-ev-tax-waiver-plans-fossil-fuel-free-hyderabad-by-2028"
         }
       ],
       "guideLinks": [
@@ -295,6 +303,10 @@
           "text": "A seven-day vendor-selection period is short if a homeowner has not compared installers. Shortlist two registered vendors, discuss roof size and the installation timetable, and verify that they can accept a portal case. The 30-day installation-submission period applies to non-loan cases and runs from vendor selection. A loan-funded project has its own milestones. Do not assume that switching vendor restarts the clock. The selected vendor also has seven days to upload the signed agreement. A “Give It Up” application receives no central subsidy and cannot switch back to the subsidised route."
         },
         {
+          "heading": "Different deadlines for apartment associations",
+          "text": "Clause 3(i) exempts resident welfare associations and group housing societies from the seven-day vendor selection and 30-day non-loan installation clocks. It does not list the separate seven-day agreement-upload rule as exempt. To qualify for central assistance, associations still need to complete installation and submit the required details on the portal by 31 March 2027. The Give It Up route is not subject to the active-application cap, but forfeits central assistance and cannot be reversed for that application."
+        },
+        {
           "heading": "The funding question",
           "text": "A submitted application is not the same as an approved grant. Before ordering panels, check the official portal for the current application status and make sure the proposed equipment and installer meet the scheme conditions. The March completion/submission deadline remains a separate milestone."
         },
@@ -313,6 +325,10 @@
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
       },
       "sources": [
+        {
+          "label": "Signed MNRE memorandum circulated by UPCL, clauses 3(b), 3(i), 3(j) and paragraph 4",
+          "url": "https://cdnbbsr.s3waas.gov.in/s303412aef4dcdee4f934f7bf599f89783/uploads/2026/12/20261222474458017.pdf#page=3"
+        },
         {
           "label": "MNRE progress release, 23 December",
           "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2353984&lang=1&reg=3"
@@ -1237,6 +1253,93 @@
         {
           "url": "/ev-charging/",
           "label": "EV charging guide"
+        }
+      ]
+    },
+    {
+      "id": "up-model-solar-village-three-district-tenders",
+      "title": "Uttar Pradesh invites bids for solar projects in three model villages",
+      "date": "2026-12-26",
+      "publishedOn": "2026-12-30",
+      "categories": [
+        "Solar",
+        "Government schemes"
+      ],
+      "source": "UPNEDA tender notice",
+      "url": "https://upneda.org.in/MediaGallery/News/MSV%2003%20Districts%20NIT.pdf#page=1",
+      "summary": "Three proposed community solar packages cover villages in Ghaziabad, Kanpur Nagar and Hamirpur, with bids due on 18 January 2027.",
+      "detail": "The Uttar Pradesh New and Renewable Energy Development Agency (UPNEDA) has invited separate bids for solar equipment and associated works in three selected Model Solar Villages. The estimated amounts, including GST, are ₹76.67 lakh for Surana (Ghaziabad), ₹100.28 lakh for Rampur Bhimsen (Kanpur Nagar), and ₹88.86 lakh for Patara (Hamirpur), together about ₹2.66 crore. Tender documents were made available from 26 December.",
+      "featured": true,
+      "sections": [
+        {
+          "heading": "The procurement timetable",
+          "text": "The notice sets a pre-bid meeting for 6 January at 12:30 pm IST and a submission deadline of 18 January at 6 pm IST. Each package provides for supply, installation, testing, commissioning and five years of comprehensive warranty and maintenance. The four-month completion period runs from the issue of the work order, not the advertisement date. At this stage these are estimated tender packages, not confirmed awards or operating installations."
+        },
+        {
+          "heading": "How the Model Solar Village component works",
+          "text": "MNRE’s guideline provides ₹1 crore of central support for each selected model village. Public-use projects can receive up to full assistance through the village plan, while community collective projects require at least a 10% contribution. Assets are to be operated and owned by the village panchayat or relevant community collective. The village plan does not distribute this grant directly to individual households."
+        },
+        {
+          "heading": "What villagers and applicants should know",
+          "text": "The three packages are for captive use in the named villages. They are distinct from the individual household rooftop subsidy application, which is scheduled to reopen in regular mode on 4 January, and from the PM-KUSUM pump programme. Households seeking their own rooftop system should use the national portal and check eligibility. Interested suppliers should check the UP e-tender portal for the complete bid conditions and any revisions."
+        }
+      ],
+      "sources": [
+        {
+          "label": "MNRE Model Solar Village guidelines",
+          "url": "https://mnre.gov.in/static/uploads/2025/08/12e605fbb4f28e392af5102662257576.pdf#page=5"
+        },
+        {
+          "label": "UP e-tender portal",
+          "url": "https://etender.up.nic.in"
+        }
+      ],
+      "guideLinks": [
+        {
+          "url": "/solar/#schemes",
+          "label": "Solar and government scheme guide"
+        },
+        {
+          "url": "/news/pm-surya-ghar-january-reopening-and-timelines/",
+          "label": "PM Surya Ghar household application timetable"
+        }
+      ]
+    },
+    {
+      "id": "maharashtra-samruddhi-highway-solar-work-order",
+      "title": "44 MW solar work order targets Maharashtra highway green projects",
+      "date": "2026-12-28",
+      "publishedOn": "2026-12-30",
+      "categories": [
+        "Solar"
+      ],
+      "source": "Power & Instrumentation (Gujarat) NSE disclosure",
+      "url": "https://nsearchives.nseindia.in/corporate/PIGL_28122026155505_Disclosureunderregulation30SD.pdf#page=1",
+      "summary": "A joint bidder has received a ₹225.11 crore work order for ground-mounted solar across locations along the Samruddhi Mahamarg.",
+      "detail": "Power & Instrumentation (Gujarat) disclosed on 28 December that it, as lead bidder alongside Teras New and Renewable Energies LLP, received a work order from Mahasamruddhi Renewable Energy Limited (MREL). The order covers cumulative 44 MW AC of ground-mounted solar power at multiple locations along Maharashtra’s Samruddhi Mahamarg. Its stated value excludes taxes and duties.",
+      "featured": true,
+      "sections": [
+        {
+          "heading": "What the contract includes",
+          "text": "The project covers engineering, supply, construction, testing and commissioning of solar photovoltaic systems together with comprehensive operations and maintenance. The filing gives a 12-month execution period. It describes generating power for green projects at highways controlled by Maharashtra State Road Development Corporation, rather than announcing equipment already in operation."
+        },
+        {
+          "heading": "Understanding the capacity figure",
+          "text": "The 44 MW AC figure is the aggregate alternating-current capacity of the proposed plants. It is not a measure of how many units of electricity they will produce each year: that depends on site conditions, equipment, operating performance and commissioning. The filing does not give a site-wise capacity breakdown or an electricity tariff."
+        },
+        {
+          "heading": "What it means for road users",
+          "text": "Solar generation associated with highway infrastructure can support lower-carbon electricity use as development proceeds. But this notice is a work order, not proof of commissioned solar plants or public EV chargers. A driver should not treat it as a list of charging stops. Actual charging locations, availability and tariffs need to be checked separately before a trip."
+        }
+      ],
+      "guideLinks": [
+        {
+          "url": "/ev-charging/",
+          "label": "EV charging planning guide"
+        },
+        {
+          "url": "/solar/",
+          "label": "Solar energy guide"
         }
       ]
     }

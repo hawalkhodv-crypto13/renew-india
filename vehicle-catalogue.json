@@ -12009,13 +12009,15 @@
     "body": "Compact SUV",
     "range": "538–627 km (MIDC Parts 1+2)",
     "battery": "65–75 kWh",
-    "price": "₹18.10 lakh – ₹30.54 lakh",
+    "price": "₹21.89 lakh – ₹30.64 lakh",
     "officialUrl": "https://www.carwale.com/tata-cars/harrier-ev/",
     "sourceLabel": "CarWale",
     "sources": [
       "https://www.carwale.com/tata-cars/harrier-ev/",
       "https://ev.tata.cars/harrier/ev/price.html",
-      "https://ev.tata.cars/support.html"
+      "https://ev.tata.cars/support.html",
+      "https://www.carwale.com/tata-cars/harrier-ev/price-in-bangalore/",
+      "https://www.zigwheels.com/tata-cars/harrier-ev/on-road-price-bangalore/"
     ],
     "benefits": [
       "Seating Capacity: 5.",
@@ -12025,117 +12027,118 @@
     "facts": [
       "Specification examples refer to Adventure 2WD 65.0 kWh No Charger. Other variants can have different equipment and performance.",
       "The source lists 18 variants. Review the variant table and confirm the exact model year before booking.",
-      "Tata’s official range table specifies 538 km (65 kWh rear-wheel drive), 627 km (75 kWh rear-wheel drive) and 622 km (75 kWh QWD/AWD), all on MIDC Parts 1+2. Optional wall chargers do not change these listed battery/drivetrain range ratings."
+      "Tata’s official range table specifies 538 km (65 kWh rear-wheel drive), 627 km (75 kWh rear-wheel drive) and 622 km (75 kWh QWD/AWD), all on MIDC Parts 1+2. Optional wall chargers do not change these listed battery/drivetrain range ratings.",
+      "The Bengaluru city tables corroborate the outright entry price of ₹21.89 lakh. The 18-row battery-inclusive CarWale table is used consistently here; other listings disagree on at least one Stealth grade, so confirm the exact price with the dealer. No January price increase has been applied in advance."
     ],
-    "availabilityNote": "Listed as available in CarWale’s India catalogue, checked 14 October 2026. Confirm local stock, variant and delivery dates.",
+    "availabilityNote": "Listed in the Bengaluru catalogue on 30 December 2026; confirm local stock, exact grade, charger and delivery date.",
     "variants": [
       {
         "name": "Adventure 2WD 65.0 kWh No Charger",
         "battery": "65 kWh",
         "range": "538 km (MIDC P1+P2)",
-        "price": 1809880
+        "price": 2189000
       },
       {
         "name": "Adventure 2WD 65.0 kWh 7.2kW Charger",
         "battery": "65 kWh",
         "range": "538 km (MIDC P1+P2)",
-        "price": 2229000
+        "price": 2239000
       },
       {
         "name": "Adventure S  2WD 65.0 kWh No Charger",
         "battery": "65 kWh",
         "range": "538 km (MIDC P1+P2)",
-        "price": 2229000
+        "price": 2239000
       },
       {
         "name": "Adventure S  2WD 65.0 kWh 7.2kW Charger",
         "battery": "65 kWh",
         "range": "538 km (MIDC P1+P2)",
-        "price": 2279000
+        "price": 2289000
       },
       {
         "name": "Fearless Plus 2WD 65.0 kWh No Charger",
         "battery": "65 kWh",
         "range": "538 km (MIDC P1+P2)",
-        "price": 2429000
+        "price": 2439000
       },
       {
         "name": "Fearless Plus 2WD 65.0 kWh 7.2kW Charger",
         "battery": "65 kWh",
         "range": "538 km (MIDC P1+P2)",
-        "price": 2479000
+        "price": 2489000
       },
       {
         "name": "Fearless Plus 2WD 75.0 kWh No Charger",
         "battery": "75 kWh",
         "range": "627 km (MIDC P1+P2)",
-        "price": 2529000
+        "price": 2539000
       },
       {
         "name": "Fearless Plus 2WD 75.0 kWh 7.2kW Charger",
         "battery": "75 kWh",
         "range": "627 km (MIDC P1+P2)",
-        "price": 2579000
+        "price": 2589000
       },
       {
         "name": "Fearless Plus AWD 75.0 kWh No Charger",
         "battery": "75 kWh",
         "range": "622 km (MIDC P1+P2)",
-        "price": 2679000
+        "price": 2689000
       },
       {
         "name": "Fearless Plus AWD 75.0 kWh 7.2kW Charger",
         "battery": "75 kWh",
         "range": "622 km (MIDC P1+P2)",
-        "price": 2729000
+        "price": 2739000
       },
       {
         "name": "Empowered 2WD 75.0 kWh No Charger",
         "battery": "75 kWh",
         "range": "627 km (MIDC P1+P2)",
-        "price": 2779000
+        "price": 2789000
       },
       {
         "name": "Empowered 2WD 75.0 kWh 7.2kW Charger",
         "battery": "75 kWh",
         "range": "627 km (MIDC P1+P2)",
-        "price": 2829000
+        "price": 2839000
       },
       {
         "name": "Empowered Stealth Edition 2WD 75.0 kWh No Charger",
         "battery": "75 kWh",
         "range": "627 km (MIDC P1+P2)",
-        "price": 2854000
+        "price": 2864000
       },
       {
         "name": "Empowered Stealth Edition 2WD 75.0 kWh 7.2kW Charger",
         "battery": "75 kWh",
         "range": "627 km (MIDC P1+P2)",
-        "price": 2904000
+        "price": 2914000
       },
       {
         "name": "Empowered AWD 75.0 kWh No Charger",
         "battery": "75 kWh",
         "range": "622 km (MIDC P1+P2)",
-        "price": 2929000
+        "price": 2939000
       },
       {
         "name": "Empowered AWD 75.0 kWh 7.2kW Charger",
         "battery": "75 kWh",
         "range": "622 km (MIDC P1+P2)",
-        "price": 2979000
+        "price": 2989000
       },
       {
         "name": "Empowered Stealth Edition AWD 75.0 kWh No Charger",
         "battery": "75 kWh",
         "range": "622 km (MIDC P1+P2)",
-        "price": 3004000
+        "price": 3014000
       },
       {
         "name": "Empowered Stealth Edition AWD 75.0 kWh 7.2kW Charger",
         "battery": "75 kWh",
         "range": "622 km (MIDC P1+P2)",
-        "price": 3054000
+        "price": 3064000
       }
     ],
     "images": [
@@ -12168,10 +12171,10 @@
         "backdrop": "photo"
       }
     ],
-    "priceMin": 1809880,
-    "priceMax": 3054000,
-    "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote. Available with Battery as a Service option - costs approx. Rs 7.3 Lakh less, with an additional charge Rs 5.9/km battery rental charge.",
-    "priceChecked": "14 October 2026",
+    "priceMin": 2189000,
+    "priceMax": 3064000,
+    "priceNote": "Battery-inclusive Bengaluru ex-showroom reference from CarWale’s December 2026 variant table; not a rental or finance price. Optional 7.2 kW charger variants are listed separately. Local quotes and offers may differ; compare exact grade, battery and charger before booking.",
+    "priceChecked": "30 December 2026",
     "verifiedOn": "2026-12-29",
     "reviewScope": "Range specifications",
     "reviewedOn": "2026-12-29"
