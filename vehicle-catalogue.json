@@ -10999,12 +10999,14 @@
     "name": "Comet EV",
     "type": "car",
     "body": "Hatchback",
-    "range": "230 km (listed; varies by variant)",
+    "range": "230 km (ARAI certified)",
     "battery": "17.3–17.4 kWh",
-    "price": "₹6.41 lakh – ₹8.72 lakh",
-    "officialUrl": "https://www.carwale.com/mg-cars/comet-ev/",
-    "sourceLabel": "CarWale",
+    "price": "₹7.90 lakh – ₹10.17 lakh",
+    "officialUrl": "https://www.mgmotor.co.in/vehicles/comet-ev-electric-car-in-india",
+    "sourceLabel": "MG Motor India",
     "sources": [
+      "https://www.mgmotor.co.in/vehicles/comet-ev-electric-car-in-india",
+      "https://www.carwale.com/mg-cars/comet-ev/price-in-bangalore/",
       "https://www.carwale.com/mg-cars/comet-ev/"
     ],
     "benefits": [
@@ -11013,40 +11015,41 @@
       "Drivetrain: RWD."
     ],
     "facts": [
-      "Specification examples refer to Executive 17.3 kWh. Other variants can have different equipment and performance.",
-      "The source lists 5 variants. Review the variant table and confirm the exact model year before booking."
+      "MG lists five standard grades with a 230 km ARAI-certified range. Its product specifications list 17.4 kWh; other sources list 17.3–17.4 kWh depending on grade. Check the specific grade specification before ordering.",
+      "7.4 kW AC fast charging is limited to Excite FC and Exclusive FC. The Comet does not accept public DC fast charging.",
+      "The prices shown are standard grade starting amounts; no separate dual-tone quote is inferred from them."
     ],
-    "availabilityNote": "Listed as available in CarWale’s India catalogue, checked 14 October 2026. Confirm local stock, variant and delivery dates.",
+    "availabilityNote": "Five standard grades listed by MG Motor India on 31 December 2026; stock and delivery are not verified. Confirm the exact trim and paint with a dealer.",
     "variants": [
       {
-        "name": "Executive 17.3 kWh",
+        "name": "Executive",
         "battery": "17.3 kWh",
-        "range": "230 km",
-        "price": 640838
+        "range": "230 km (ARAI)",
+        "price": 789800
       },
       {
-        "name": "Excite 17.3 kWh",
+        "name": "Excite",
         "battery": "17.3 kWh",
-        "range": "230 km",
-        "price": 750371
+        "range": "230 km (ARAI)",
+        "price": 899800
       },
       {
-        "name": "Excite FC 17.4 kWh",
+        "name": "Excite FC",
         "battery": "17.4 kWh",
-        "range": "230 km",
-        "price": 777371
+        "range": "230 km (ARAI)",
+        "price": 926800
       },
       {
-        "name": "Exclusive 17.3 kWh Dual Tone",
+        "name": "Exclusive",
         "battery": "17.3 kWh",
-        "range": "230 km",
-        "price": 845336
+        "range": "230 km (ARAI)",
+        "price": 989800
       },
       {
-        "name": "Exclusive FC 17.4 kWh Dual Tone",
+        "name": "Exclusive FC",
         "battery": "17.4 kWh",
-        "range": "230 km",
-        "price": 872336
+        "range": "230 km (ARAI)",
+        "price": 1016800
       }
     ],
     "images": [
@@ -11079,10 +11082,14 @@
         "backdrop": "photo"
       }
     ],
-    "priceMin": 640838,
-    "priceMax": 872336,
-    "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote.",
-    "priceChecked": "14 October 2026"
+    "priceMin": 789800,
+    "priceMax": 1016800,
+    "priceNote": "Manufacturer-listed starting ex-showroom prices including the battery; the Executive Bengaluru base is corroborated by CarWale. Paint, city, options and offers may change a quote. BaaS is separate: ₹4.99 lakh upfront plus ₹3.30/km battery rental for the base grade, with charging costs and finance terms separate. Outright prices only feed the estimator.",
+    "priceChecked": "31 December 2026",
+    "charging": "Type 2 AC only; no DC fast charging. MG estimates 0–100% in about 7 h at 3.3 kW; FC-equipped grades about 3.5 h at 7.4 kW (10–80% about 2.5 h).",
+    "reviewedOn": "2026-12-31",
+    "reviewScope": "Price, certified range and charging",
+    "verifiedOn": "2026-12-31"
   },
   {
     "slug": "mg-cyberster",
@@ -11323,12 +11330,16 @@
     "name": "Windsor EV",
     "type": "car",
     "body": "MUV/MPV",
-    "range": "331–449 km (listed; varies by variant)",
+    "range": "332–449 km (MIDC Parts 1+2)",
     "battery": "38–52.9 kWh",
-    "price": "₹12.36 lakh – ₹17.89 lakh",
-    "officialUrl": "https://www.carwale.com/mg-cars/windsor-ev/",
-    "sourceLabel": "CarWale",
+    "price": "₹14.85 lakh – ₹19.15 lakh",
+    "officialUrl": "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india",
+    "sourceLabel": "MG Motor India",
     "sources": [
+      "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india",
+      "https://www.carwale.com/mg-cars/windsor-ev/price-in-bangalore/",
+      "https://www.mgmotor.co.in/media-center/newsroom/india-s-no--1-ev--is-now-ready-to-indulge-",
+      "https://www.carwale.com/mg-cars/windsor-ev/indulge-edition/",
       "https://www.carwale.com/mg-cars/windsor-ev/"
     ],
     "benefits": [
@@ -11337,46 +11348,41 @@
       "Drivetrain: FWD."
     ],
     "facts": [
-      "Specification examples refer to Excite 38.0 kWh. Other variants can have different equipment and performance.",
-      "The source lists 6 variants. Review the variant table and confirm the exact model year before booking."
+      "MG specifies 332 km for the 38 kWh battery and 449 km for the 52.9 kWh battery on MIDC Parts 1+2. These are certified test figures, not guaranteed real-world distances.",
+      "Standard grades are Excite, Exclusive and Essence (38 kWh), plus Exclusive Pro and Essence Pro (52.9 kWh).",
+      "The separate 38 kWh INDULGE Edition launched on 14 October 2026 at ₹17,99,800 ex-showroom with 332 km certified range. That dated launch reference is not a current exact city quote and is not an estimator choice. Confirm current pricing with MG."
     ],
-    "availabilityNote": "Listed as available in CarWale’s India catalogue, checked 14 October 2026. Confirm local stock, variant and delivery dates.",
+    "availabilityNote": "Five standard grades listed on MG’s India site as of 31 December 2026. INDULGE separately advertised; confirm exact local availability, quote and delivery.",
     "variants": [
       {
         "name": "Excite 38.0 kWh",
         "battery": "38 kWh",
-        "range": "331 km",
-        "price": 1235973
+        "range": "332 km (MIDC P1+P2)",
+        "price": 1484800
       },
       {
         "name": "Exclusive 38.0 kWh",
         "battery": "38 kWh",
-        "range": "331 km",
-        "price": 1364365
+        "range": "332 km (MIDC P1+P2)",
+        "price": 1614800
       },
       {
         "name": "Essence 38.0 kWh",
         "battery": "38 kWh",
-        "range": "331 km",
-        "price": 1464373
+        "range": "332 km (MIDC P1+P2)",
+        "price": 1714800
       },
       {
         "name": "Exclusive Pro 52.9 kWh",
         "battery": "52.9 kWh",
-        "range": "449 km",
-        "price": 1539858
+        "range": "449 km (MIDC P1+P2)",
+        "price": 1804800
       },
       {
         "name": "Essence Pro 52.9 kWh",
         "battery": "52.9 kWh",
-        "range": "449 km",
-        "price": 1649858
-      },
-      {
-        "name": "Indulge Edition 38.0 kWh",
-        "battery": "38 kWh",
-        "range": "331 km",
-        "price": 1788900
+        "range": "449 km (MIDC P1+P2)",
+        "price": 1914800
       }
     ],
     "images": [
@@ -11409,10 +11415,13 @@
         "backdrop": "photo"
       }
     ],
-    "priceMin": 1235973,
-    "priceMax": 1788900,
-    "priceNote": "Source-listed average ex-showroom price; city, variant and model year can change the quote. Available with Battery as a Service option - starting at Rs 9.99 Lakh, with an additional charge Rs 3.99/km battery rental charge.",
-    "priceChecked": "14 October 2026"
+    "priceMin": 1484800,
+    "priceMax": 1914800,
+    "priceNote": "Manufacturer-listed standard trim starting ex-showroom prices with battery, not a rental price; Bengaluru Excite base corroborated by CarWale. City, paint and options may change the quote. Separate BaaS base starts at ₹9.99 lakh plus ₹4.30/km (38 kWh); Pro grades list ₹4.60/km, charging costs extra. Confirm finance terms; rental not used in the estimator.",
+    "priceChecked": "31 December 2026",
+    "reviewScope": "Price and certified range",
+    "reviewedOn": "2026-12-31",
+    "verifiedOn": "2026-12-31"
   },
   {
     "slug": "mg-zs-ev",

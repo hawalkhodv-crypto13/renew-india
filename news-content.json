@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "stories": [
     {
       "id": "telangana-ev-tax-waiver-december-2026-deadline",
@@ -613,7 +613,7 @@
         },
         {
           "heading": "How eligible developers file",
-          "text": "Under MNRE’s Category II for net-metered projects, a DISCOM application (or acknowledgement), an order covering every required module, full payment and the corresponding GST invoices must establish the conditions by 31 December 2026. Open-access projects have a different evidence test. NISE’s online guide and FAQ explain the submission workflow for eligible developers: file by 15 January 2027, complete the one-time-password submission, and resubmit with an OTP if you edit a submitted application. Saving a draft does not count as filing. An earlier May–June application does not replace this filing. The decision is case-specific."
+          "text": "Under MNRE’s Category II for net-metered projects, a DISCOM application (or acknowledgement), an order covering every required module, full payment and the corresponding GST invoices must establish the conditions by 31 December 2026. Open-access projects have a different evidence test. NISE’s online guide and FAQ explain the submission workflow for eligible developers: file by 15 January 2027, complete the one-time-password submission, and resubmit with an OTP if you edit a submitted application. Saving a draft does not count as filing. An earlier May–June application does not replace this filing. The decision is case-specific. The ministry’s subsequent advisory confirms that requests must be submitted through the dedicated DCR portal; physical applications will not be accepted. The January 15 filing date does not extend the December 31 evidence cutoff."
         },
         {
           "heading": "Household subsidy remains separate",
@@ -634,6 +634,10 @@
         {
           "label": "NISE illustrated filing guide",
           "url": "https://solardcrportal.nise.res.in/assets/images/guide/DCR_Portal_ALMM_II_Exemption_User_Guide_English.pdf"
+        },
+        {
+          "label": "MNRE advisory: online-only DCR portal submissions",
+          "url": "https://mnre.gov.in/static/uploads/2026/12/64a74fcc62fe0fc0750139bdd2b798ad.pdf#page=1"
         }
       ]
     },
@@ -1340,6 +1344,55 @@
         {
           "url": "/solar/",
           "label": "Solar energy guide"
+        }
+      ]
+    },
+    {
+      "id": "pm-edrive-public-charger-sanctions-december-2026",
+      "title": "PM E-DRIVE sanctions proposals for 11,864 public EV chargers",
+      "date": "2026-12-29",
+      "publishedOn": "2026-12-31",
+      "categories": [
+        "EVs",
+        "Government schemes"
+      ],
+      "source": "Ministry of Heavy Industries (PIB)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356543&lang=2&reg=48",
+      "summary": "The ministry reports ₹1,177 crore in approvals for planned chargers. A sanctioned proposal is not yet an operating charging station.",
+      "detail": "The Ministry of Heavy Industries announced on 29 December that cumulative proposals covering 11,864 public EV chargers had been sanctioned under PM E-DRIVE, worth ₹1,177 crore. The scheme earmarks ₹2,000 crore for nationwide public EV charging infrastructure. The December briefing covers proposals across 14 states, three Union Territories (Delhi, Jammu and Kashmir, and Ladakh) and three public-sector oil marketing companies.",
+      "featured": true,
+      "sections": [
+        {
+          "heading": "How the approval figure has changed",
+          "text": "The government’s October factsheet put approvals at 8,147 chargers and ₹851 crore as of 28 September. The December 29 figures represent a later cumulative snapshot, not another amount to add to September’s figures. The minister reviewed progress with five Union Territories, but attendance does not mean each of them already has a sanctioned project."
+        },
+        {
+          "heading": "Approval, installation and opening are different stages",
+          "text": "A sanctioned proposal is a step in financing and planning. The scheme’s operational FAQ explains that for eligible nodal agencies receiving advance subsidy, the final tranche follows energisation, commissioning and onboarding to the proposed unified charging hub. Neither snapshot states how many of the approved chargers are currently usable by drivers. One station can also contain multiple chargers, so counts of sites and chargers should not be directly added."
+        },
+        {
+          "heading": "What drivers can check today",
+          "text": "For a planned journey, find an existing charging location using the operator’s app. Confirm the connector type, power rating, public access hours, price and payment method, and check the live availability before leaving. Identify a backup stop in case a charger is busy or offline. The December approval count suggests future expansion, but it does not provide a local opening schedule or a guarantee about a particular route."
+        }
+      ],
+      "sources": [
+        {
+          "label": "October factsheet, September 28 snapshot",
+          "url": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151062&lang=1&reg=48"
+        },
+        {
+          "label": "MHI charging scheme operational FAQ",
+          "url": "https://pmedrive.heavyindustries.gov.in/docs/policy_document/FAQs-Operational%20Guidelines%20for%20EV%20PCS%20under%20PM%20E-DRIVE.pdf#page=3"
+        }
+      ],
+      "guideLinks": [
+        {
+          "url": "/ev-charging/",
+          "label": "EV charging and route-planning guide"
+        },
+        {
+          "url": "/news/bescom-pm-edrive-operator-proposals-december-2026/",
+          "label": "Karnataka BESCOM proposal window"
         }
       ]
     }
