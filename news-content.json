@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "stories": [
+    {
+      "id": "ather-maharashtra-auric-konarc-trial-production",
+      "title": "Ather starts trial production in Maharashtra, with Konarc first off the line",
+      "date": "2026-12-30",
+      "publishedOn": "2027-01-01",
+      "categories": [
+        "EVs"
+      ],
+      "source": "Ather Energy exchange filing",
+      "url": "https://nsearchives.nseindia.in/corporate/ATHERENERGY_30122026170713_PressReleasesigned.pdf#page=2",
+      "summary": "Ather has built its first trial Konarc at AURIC, but the new facility has not announced commercial production or a wider delivery schedule.",
+      "detail": "Ather Energy reported on 30 December that its new assembly facility at AURIC in Chhatrapati Sambhajinagar, Maharashtra, has produced its first trial scooter. The vehicle was a Konarc, a model introduced in August 2026. This is a factory milestone, not a fresh scooter launch. The plant is Ather’s third manufacturing location alongside its two Hosur facilities; construction began in September 2025.",
+      "featured": true,
+      "sections": [
+        {
+          "heading": "Trial production before customer supply",
+          "text": "Building a trial vehicle lets the manufacturer test how the line works with actual components and check whether scooters meet its quality requirements. Ather says it will validate both the manufacturing process and the vehicles themselves before increasing production in stages. The release does not give a date for the start of commercial output."
+        },
+        {
+          "heading": "Capacity is not the same as production",
+          "text": "The planned first-stage capacity at AURIC is five lakh scooters per year. Ather is targeting installation of another 1.5 lakh units of annual capacity by July–September 2027. Together with the planned 4.95 lakh at Hosur after expansion, the company projects roughly 11.4 lakh scooters of combined annual installed capacity by that quarter. These are capacity targets, not scooters already manufactured or delivered."
+        },
+        {
+          "heading": "What buyers should take away",
+          "text": "The new factory could broaden manufacturing supply as it scales, but vehicle availability depends on validation, output, distribution and local demand. The filing contains no revised Konarc price or city-specific delivery commitment. Ather’s existing Konarc FAQ separately says deliveries have started in selected cities. Compare the currently listed configurations and ask for an exact local quote and delivery date before paying."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ather Q2 FY27 capacity expansion release",
+          "url": "https://nsearchives.nseindia.in/corporate/ATHERENERGY_26102026145610_Touploadpressreleasesigned.pdf#page=2"
+        },
+        {
+          "label": "Ather Konarc buyer FAQ",
+          "url": "https://www.atherenergy.com/faq/explore-buy/ather-konarc"
+        }
+      ],
+      "guideLinks": [
+        {
+          "url": "/explore-evs/ather-konarc/",
+          "label": "Konarc price and specifications"
+        },
+        {
+          "url": "/explore-evs/?compare=ather-konarc%2Cather-rizta",
+          "label": "Compare Konarc and Rizta"
+        }
+      ]
+    },
     {
       "id": "telangana-ev-tax-waiver-december-2026-deadline",
       "title": "Telangana announces EV tax waiver extension to December 2027; order awaited",
@@ -11,12 +59,12 @@
       ],
       "source": "Telangana Transport Department dashboard",
       "url": "https://tgtransport.net/onlinedashboard/Dashboard/Flagship.aspx",
-      "summary": "The Transport Minister announced a one-year extension on 29 December. The signed successor order is still awaited; the current dashboard lists the 2026 cutoff.",
-      "detail": "On 29 December, Transport Minister Ponnam Prabhakar told the Legislative Assembly that the 100% road-tax and registration-fee waiver for eligible EVs would continue until 31 December 2027, according to PTI and other reporting. He said implementing orders would follow. On 30 December, the official Transport Department dashboard still identified G.O. Ms. No. 41 of 16 November 2024 and its 31 December 2026 expiry; Renew India has not verified a signed successor.",
+      "summary": "A one-year extension was announced on 29 December. The documented 2026 waiver has expired; the signed successor is still unverified.",
+      "detail": "On 29 December, Transport Minister Ponnam Prabhakar told the Legislative Assembly that the 100% road-tax and registration-fee waiver for eligible EVs would continue until 31 December 2027, according to PTI and other reporting. He said implementing orders would follow. On 1 January, the official Transport Department dashboard still identified G.O. Ms. No. 41 of 16 November 2024 and its now-past 31 December 2026 expiry; Renew India has not verified a signed successor.",
       "featured": true,
       "sections": [
         {
-          "heading": "The current cutoff",
+          "heading": "The documented cutoff has passed",
           "text": "The state dashboard specifies qualifying electric vehicles purchased and registered in Telangana before or on the end date. A booking or advance alone does not meet both conditions. The dashboard records 2,33,675 EVs receiving exemptions totalling ₹2,577.55 crore from 16 November 2024 through 30 November 2026; this is the combined state total across eligible vehicle categories, not just privately owned cars."
         },
         {
@@ -25,7 +73,7 @@
         },
         {
           "heading": "What to check before committing",
-          "text": "Ask for an itemised quote for the exact vehicle and a realistic registration date. Check the official state source for any newer order and its vehicle-category, price, purchase and registration conditions. Renew India’s price calculator keeps the existing Hyderabad waiver through its documented expiry and marks subsequent tax as unknown unless an updated rule is verified; readers can enter a confirmed itemised road-tax quote instead. The automatic estimate uses the current India date, not the buyer’s planned registration date: a December ₹0 result should not be used to budget a January registration unless a successor order is confirmed."
+          "text": "Ask for an itemised quote for the exact vehicle and registration date. Check the state source for any newer order and its conditions. From 1 January the Renew India Hyderabad calculator marks road tax as unknown rather than assuming zero, because the earlier order has expired and the signed successor is unverified. Buyers may enter a confirmed itemised road-tax quote in the override. This is not a claim that the extension was withdrawn or that tax is definitely payable."
         }
       ],
       "sources": [
@@ -591,7 +639,7 @@
     },
     {
       "id": "mnre-almm-list-ii-net-metering-january-2027",
-      "title": "India keeps the January solar-cell sourcing deadline",
+      "title": "January solar-cell sourcing rules take effect: how eligible projects can seek relief",
       "date": "2026-12-16",
       "categories": [
         "Solar",
@@ -599,8 +647,8 @@
       ],
       "source": "Ministry of New and Renewable Energy",
       "url": "https://mnre.gov.in/static/uploads/2026/12/73b53fd0821e88221b88f0d1e32eb0e8.pdf",
-      "summary": "Net-metered and open-access projects commissioned from 1 January generally need cells from the approved list.",
-      "detail": "Some already-committed projects may request case-by-case relief. Applicants must meet the relevant 31 December evidence conditions and apply to NISE by 15 January. This is not a general extension. The order does not lift domestic-content requirements for households claiming PM Surya Ghar assistance or reopen direct applications.",
+      "summary": "The January 1 List-II rule applies to covered net-metered and open-access projects, subject to documented exemptions.",
+      "detail": "The earlier general commissioning window ended on 31 December 2026. Eligible already-committed projects can seek case-by-case relief through NISE by 15 January using the applicable evidence from before or on the December cutoff. This is not a blanket extension or an opening for new residential subsidies.",
       "featured": false,
       "sections": [
         {
@@ -650,13 +698,13 @@
       ],
       "source": "Mahindra Electric Origin SUVs",
       "url": "https://www.mahindraelectricsuv.com/press-releases/Mahindra-expands-BE-6-SPORTEQ-and-XEV-9S-portfolio.html",
-      "summary": "The new price tables take effect on 1 January 2027 and exclude the wall charger and installation.",
-      "detail": "Mahindra lists the BE 6 SPORTEQ at ₹19.85–27.45 lakh and seven-seat XEV 9S at ₹22.35–30.85 lakh ex-showroom under the new tables. Select XEV 9S variants offer six seats for an additional ₹20,000. These are January figures, not December quotes or battery-finance entry prices.",
+      "summary": "The new prices are effective from 1 January 2027 and exclude the wall charger and installation.",
+      "detail": "Mahindra’s dated table sets BE 6 SPORTEQ prices at ₹19.85–27.45 lakh and seven-seat XEV 9S prices at ₹22.35–30.85 lakh ex-showroom. Select XEV 9S variants offer six seats for an additional ₹20,000, up to ₹31.05 lakh. These are the January battery-inclusive figures, not the December quotes or battery-finance entry prices.",
       "featured": false,
       "sections": [
         {
           "heading": "Comparing January prices",
-          "text": "The manufacturer has published a dated range of ex-showroom prices for two model lines. The figures are scheduled to take effect on 1 January, so they should remain separate from a dealer’s valid December quotation. A starting price is not the price of all batteries or trim levels."
+          "text": "The manufacturer’s January 1 table adds a 70 kWh TWO and 79 kWh THREE to the BE 6 SPORTEQ range, and lists both 70 and 79 kWh for all four XEV 9S packs. Renew India now lists the corresponding configuration prices, with the six-seat surcharge clearly identified. December quotes and remaining older stock may have different prices or charger inclusions."
         },
         {
           "heading": "What is excluded",
@@ -669,8 +717,12 @@
       ],
       "guideLinks": [
         {
-          "url": "/explore-evs/",
-          "label": "compare Indian electric vehicles and price conditions"
+          "url": "/explore-evs/mahindra-be-6-sporteq/",
+          "label": "BE 6 SPORTEQ January variants and prices"
+        },
+        {
+          "url": "/explore-evs/mahindra-xev-9s/",
+          "label": "XEV 9S seven- and six-seat January prices"
         }
       ]
     },
@@ -871,8 +923,8 @@
       ],
       "source": "Ministry of New and Renewable Energy",
       "url": "https://mnre.gov.in/static/uploads/2026/12/489e528f9cdb91c1248287fe7312fee4.pdf#page=5",
-      "summary": "The revised deadline for financial closure under Components A and C is 31 December 2026.",
-      "detail": "The change concerns eligible existing projects, not new applications. Projects with a power purchase agreement signed or a notice to proceed issued by 31 December 2025 still have a 31 March 2027 completion deadline.",
+      "summary": "The extended 31 December 2026 financial-closure deadline under Components A and C has passed; the qualifying completion deadline remains 31 March 2027.",
+      "detail": "As checked on 1 January, no further extension has been verified. This concerns eligible existing projects, not new applications. Projects with a power purchase agreement signed or a notice to proceed issued by 31 December 2025 still have a 31 March 2027 completion deadline.",
       "featured": false,
       "sections": [
         {
