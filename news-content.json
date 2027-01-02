@@ -1,6 +1,99 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "stories": [
+    {
+      "id": "tata-2026-electric-vehicle-sales-year-end",
+      "title": "Tata reports 156,448 EV sales in 2026, up 93%",
+      "date": "2027-01-01",
+      "publishedOn": "2027-01-02",
+      "categories": [
+        "EVs"
+      ],
+      "source": "Tata Motors Passenger Vehicles exchange filing",
+      "url": "https://nsearchives.nseindia.in/corporate/TATAMOTORSSJS_01012027144732_NSEBSESalesRelease.pdf#page=2",
+      "summary": "Tata’s combined domestic and international electric vehicle volume almost doubled in calendar 2026. December grew strongly year on year but was slightly below November.",
+      "detail": "In its 1 January exchange filing, Tata Motors Passenger Vehicles reported 156,448 electric vehicles sold during calendar 2026, compared with 81,125 in 2025. The October–December quarter contributed 47,900 EVs, up 99% from the same quarter of the previous financial year. These figures include both the domestic and international businesses.",
+      "featured": true,
+      "sections": [
+        {
+          "heading": "December growth in context",
+          "text": "December’s 15,764 EVs compare with 6,906 in December 2025, an increase of 128%, rounded by the company. On the same reporting basis, Tata’s November 2026 volume was 15,892. December was therefore 128 vehicles lower than November, or about 0.8%. A large year-on-year increase does not necessarily indicate a new monthly record."
+        },
+        {
+          "heading": "What the sales numbers measure",
+          "text": "The company’s EV row combines domestic and international volumes. It is not a count of new Indian vehicle registrations, nor a breakdown by model. EVs made up approximately 24% of Tata’s own October–December passenger vehicle volume: this does not mean it held 24% of India’s EV market. The filing also discusses Punch and Nexon nameplate sales across powertrains, rather than isolating their electric versions."
+        },
+        {
+          "heading": "For prospective EV buyers",
+          "text": "The full-year total is useful context for the scale of the manufacturer’s electric vehicle business. It does not establish whether a particular battery or trim is in dealer stock, whether a January delivery is available, or the current ex-showroom price of the chosen model. Compare the recorded battery-inclusive prices and claimed range, then confirm the actual quotation and local delivery schedule."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Tata November 2026 sales filing",
+          "url": "https://nsearchives.nseindia.com/corporate/TATAMOTORSSJS_01122026125935_NSEBSEINTIMATION.pdf#page=2"
+        }
+      ],
+      "guideLinks": [
+        {
+          "url": "/explore-evs/tata-punch-ev/",
+          "label": "Tata Punch EV prices and range"
+        },
+        {
+          "url": "/explore-evs/tata-nexon-ev/",
+          "label": "Tata Nexon EV prices and range"
+        },
+        {
+          "url": "/news/fada-november-2026-electric-passenger-retail/",
+          "label": "How Indian passenger EV retail differs from manufacturer volume"
+        }
+      ]
+    },
+    {
+      "id": "pm-surya-sarovar-floating-solar-storage-2026-review",
+      "title": "India’s floating solar plan pairs 5 GW with energy storage",
+      "date": "2026-12-29",
+      "publishedOn": "2027-01-02",
+      "categories": [
+        "Solar",
+        "Government schemes"
+      ],
+      "source": "PIB 2026 energy infrastructure review",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356340&lang=2&reg=48",
+      "summary": "The year-end energy review outlines the ₹5,070 crore PM Surya Sarovar scheme for floating solar and at least two hours of co-located storage.",
+      "detail": "The government’s 29 December energy infrastructure review highlighted a programme approved on 31 July 2026: Pradhan Mantri Surya Sarovar Yojana (PM-SSY). It aims to support 5,000 MW of floating photovoltaic projects paired with at least 10,000 MWh of energy storage. The total central outlay is ₹5,070 crore. These are programme targets, not newly commissioned projects.",
+      "featured": true,
+      "sections": [
+        {
+          "heading": "Why solar on water needs a different approach",
+          "text": "Instead of taking up ground space, floating panels can use suitable reservoirs and industrial ponds. Their design still depends on water-depth surveys, environmental assessment, access, anchoring and connection to the electricity network. Pairing the generation with storage lets electricity be held for later use when sunlight falls; the scheme’s two-hour minimum corresponds to 10 GWh across its 5 GW solar target."
+        },
+        {
+          "heading": "How the funding is structured",
+          "text": "The July Cabinet decision provides ₹1 crore per MW in central assistance for eligible floating solar projects, payable after commissioning, and up to ₹50 lakh per project for specified feasibility and preparation work. The sanction period spans FY 2026–27 to FY 2030–31, with payments scheduled to continue through FY 2032–33. Funding has conditions; approval of the overall scheme does not mean every site or developer has been awarded support."
+        },
+        {
+          "heading": "Not the same as a home or farm pump subsidy",
+          "text": "PM-SSY is aimed at floating generation projects with storage. It is distinct from PM Surya Ghar’s residential rooftop assistance and from PM-KUSUM’s farm pump and decentralised solar provisions. The December review does not announce a new application slot for those household or farm programmes, or make every privately owned pond eligible. A project proponent should verify the applicable implementing agency, approved site and tender or sanction terms first."
+        }
+      ],
+      "sources": [
+        {
+          "label": "31 July Cabinet approval and funding conditions",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2292433&lang=1&noshow=1&reg=3"
+        }
+      ],
+      "guideLinks": [
+        {
+          "url": "/solar/#schemes",
+          "label": "Compare residential rooftop and farm solar support"
+        },
+        {
+          "url": "/solar/#farming",
+          "label": "Solar farming and project considerations"
+        }
+      ]
+    },
     {
       "id": "ather-maharashtra-auric-konarc-trial-production",
       "title": "Ather starts trial production in Maharashtra, with Konarc first off the line",

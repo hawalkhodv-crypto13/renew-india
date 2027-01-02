@@ -12305,15 +12305,19 @@
     "name": "Punch EV",
     "type": "car",
     "body": "SUV",
-    "range": "Up to 468 km (40 kWh, MIDC P1+P2)",
+    "range": "365–468 km (MIDC P1+P2; maker quoted)",
     "battery": "30–40 kWh",
-    "price": "₹9.79 lakh – ₹12.99 lakh",
-    "officialUrl": "https://www.carwale.com/tata-cars/punch-ev/",
-    "sourceLabel": "CarWale",
+    "price": "₹9.89 lakh – ₹13.09 lakh",
+    "officialUrl": "https://ev.tata.cars/punch/ev.html",
+    "sourceLabel": "Tata.ev; CarDekho and CarWale Bengaluru",
     "sources": [
-      "https://www.carwale.com/tata-cars/punch-ev/",
-      "https://www.autocarindia.com/cars/tata/punch-ev/price-in-delhi",
-      "https://ev.tata.cars/enterprise-search.html"
+      "https://www.cardekho.com/tata/punch-ev/price-in-bangalore",
+      "https://www.carwale.com/tata-cars/punch-ev/price-in-bangalore/",
+      "https://ev.tata.cars/punch/ev/price.html",
+      "https://ev.tata.cars/support.html",
+      "https://ev.tata.cars/punch/ev/specifications.html",
+      "https://ev.tata.cars/blogs/new-punch-ev-facelift.html",
+      "https://ev.tata.cars/articles/press-releases/tata-ev-accelerates-mainstream-ev-adoption-with-the-new-punch-ev.html"
     ],
     "benefits": [
       "Seating Capacity: 5.",
@@ -12321,46 +12325,47 @@
       "Drivetrain: FWD."
     ],
     "facts": [
-      "Specification examples refer to Smart 30.0 kWh. Other variants can have different equipment and performance.",
-      "The source lists 6 variants. Review the variant table and confirm the exact model year before booking."
+      "Tata lists 365–375 km for the 30 kWh group and 468 km for the 40 kWh group on the MIDC P1+P2 cycle. The model specification page calls these certified figures, while the support table still carries an under-certification footnote. Confirm the exact 30 kWh trim’s certification with Tata.",
+      "Tata’s separately estimated C75 real-world ranges are 260–275 km for 30 kWh and 335–355 km for 40 kWh. Conditions and driving style affect actual range.",
+      "The table uses one current Bengaluru listing basis, not a uniform manufacturer price-increase announcement. Tata’s public price pages still show earlier figures; actual local invoice pricing and charger inclusions need confirmation."
     ],
-    "availabilityNote": "Listed as available in CarWale’s India catalogue, checked 14 October 2026. Confirm local stock, variant and delivery dates.",
+    "availabilityNote": "Six battery-inclusive grades appear in the Bengaluru listings. Confirm the exact variant, local stock, model year and invoice price with the seller.",
     "variants": [
       {
         "name": "Smart 30.0 kWh",
         "battery": "30 kWh",
-        "range": "Confirm certified range with Tata",
-        "price": 979000
+        "range": "365–375 km (MIDC P1+P2; 30 kWh group)",
+        "price": 989000
       },
       {
         "name": "Smart Plus 30.0 kWh",
         "battery": "30 kWh",
-        "range": "Confirm certified range with Tata",
-        "price": 1039000
+        "range": "365–375 km (MIDC P1+P2; 30 kWh group)",
+        "price": 1049000
       },
       {
         "name": "Smart Plus 40.0 kWh",
         "battery": "40 kWh",
-        "range": "468 km (MIDC P1+P2)",
-        "price": 1119000
+        "range": "468 km (MIDC P1+P2; 40 kWh group)",
+        "price": 1129000
       },
       {
         "name": "Adventure 40.0 kWh",
         "battery": "40 kWh",
-        "range": "468 km (MIDC P1+P2)",
-        "price": 1194000
+        "range": "468 km (MIDC P1+P2; 40 kWh group)",
+        "price": 1204000
       },
       {
-        "name": "Empowered  40.0 kWh",
+        "name": "Empowered 40.0 kWh",
         "battery": "40 kWh",
-        "range": "468 km (MIDC P1+P2)",
-        "price": 1269000
+        "range": "468 km (MIDC P1+P2; 40 kWh group)",
+        "price": 1279000
       },
       {
         "name": "Empowered Plus S 40.0 kWh",
         "battery": "40 kWh",
-        "range": "468 km (MIDC P1+P2)",
-        "price": 1299000
+        "range": "468 km (MIDC P1+P2; 40 kWh group)",
+        "price": 1309000
       }
     ],
     "images": [
@@ -12393,10 +12398,13 @@
         "backdrop": "photo"
       }
     ],
-    "priceMin": 979000,
-    "priceMax": 1299000,
-    "priceNote": "December New Delhi battery-inclusive ex-showroom reference. Separate battery financing, offers and January revisions are not included.",
-    "priceChecked": "21 December 2026"
+    "priceMin": 989000,
+    "priceMax": 1309000,
+    "priceNote": "Battery-inclusive Bengaluru ex-showroom listing reference (CarDekho, checked 2 January). CarWale matches both ends; Tata’s price FAQ still lists ₹9.79–12.99 lakh. Confirm a written invoice-date quote; battery financing and dealer offers are separate.",
+    "priceChecked": "2 January 2027",
+    "reviewScope": "Variant price references and manufacturer battery-group range",
+    "reviewedOn": "2027-01-02",
+    "charging": "40 kWh: 20–80% in about 26 min with 65 kW DC fast charging (Tata claim)"
   },
   {
     "slug": "tata-sierra-ev",
